@@ -1,0 +1,2659 @@
+{
+  "generated_at": "2026-12-08T11:58:52Z",
+  "overview": {
+    "uniprot_id": "P35354",
+    "entry_id": "PGH2_HUMAN",
+    "symbol": "PTGS2",
+    "synonyms": [
+      "COX2"
+    ],
+    "name": "Prostaglandin G/H synthase 2",
+    "alt_names": [
+      "Cyclooxygenase-2",
+      "PHS II",
+      "Prostaglandin H2 synthase 2",
+      "Prostaglandin-endoperoxide synthase 2"
+    ],
+    "organism": "Homo sapiens",
+    "length": 604,
+    "mass_da": 68996,
+    "function": "Dual cyclooxygenase and peroxidase in the biosynthesis pathway of prostanoids, a class of C20 oxylipins mainly derived from arachidonate ((5Z,8Z,11Z,14Z)-eicosatetraenoate, AA, C20:4(n-6)), with a particular role in the inflammatory response (PubMed:11939906, PubMed:16373578, PubMed:17519235, PubMed:19540099, PubMed:22942274, PubMed:26859324, PubMed:27226593, PubMed:7592599, PubMed:7947975, PubMed:9261177). The cyclooxygenase activity oxygenates AA to the hydroperoxy endoperoxide prostaglandin G2 (PGG2), and the peroxidase activity reduces PGG2 to the hydroxy endoperoxide prostaglandin H2 (PGH2), the precursor of all 2-series prostaglandins and thromboxanes (PubMed:16373578, PubMed:22942274, PubMed:26859324, PubMed:27226593, PubMed:7592599, PubMed:7947975, PubMed:9261177). This complex transformation is initiated by abstraction of hydrogen at carbon 13 (with S-stereochemistry), followed by insertion of molecular O2 to form the endoperoxide bridge between carbon 9 and 11 that defines prostaglandins. The insertion of a second molecule of O2 (bis-oxygenase activity) yields a hydroperoxy group in PGG2 that is then reduced to PGH2 by two electrons (PubMed:16373578, PubMed:22942274, PubMed:26859324, PubMed:27226593, PubMed:7592599, PubMed:7947975, PubMed:9261177). Similarly catalyzes successive cyclooxygenation and peroxidation of dihomo-gamma-linoleate (DGLA, C20:3(n-6)) and eicosapentaenoate (EPA, C20:5(n-3)) to PGH1 and PGH3, the precursors of 1- and 3-series prostaglandins respectively, though arachidonate (AA, C20:4(n-6)) remains the preferred substrate (PubMed:11939906, PubMed:17519235, PubMed:19540099). In an alternative pathway of prostanoid biosynthesis, converts 2-arachidonoyl lysophospholipids to prostanoid lysophospholipids, which are then hydrolyzed by intracellular phospholipases to release free prostanoids (PubMed:27642067). Metabolizes 2-arachidonoyl glycerol yielding the glyceryl ester of PGH2, a process that can contribute to pain response (PubMed:22942274). Generates lipid mediators from n-3 and n-6 polyunsaturated fatty acids (PUFAs) via a lipoxygenase-type mechanism. Oxygenates PUFAs to hydroperoxy compounds and then reduces them to corresponding alcohols (PubMed:11034610, PubMed:11192938, PubMed:9048568, PubMed:9261177). Plays a role in the generation of resolution phase interaction products (resolvins) during both sterile and infectious inflammation (PubMed:12391014). Metabolizes docosahexaenoate (DHA, C22:6(n-3)) to 17R-HDHA, a precursor of the D-series resolvins (RvDs) (PubMed:12391014). As a component of the biosynthetic pathway of E-series resolvins (RvEs), converts eicosapentaenoate (EPA, C20:5(n-3)) primarily to 18S-HEPE that is further metabolized by ALOX5 and LTA4H to generate 18S-RvE1 and 18S-RvE2 (PubMed:21206090). In vascular endothelial cells, converts docosapentaenoate (DPA, C22:5(n-3)) to 13R-HDPA, a precursor for 13-series resolvins (RvTs) shown to activate macrophage phagocytosis during bacterial infection (PubMed:26236990). In activated leukocytes, contributes to oxygenation of hydroxyeicosatetraenoates (HETE) to diHETES (5,15-diHETE and 5,11-diHETE) (PubMed:22068350, PubMed:26282205). Can also use linoleate (LA, (9Z,12Z)-octadecadienoate, C18:2(n-6)) as substrate and produce hydroxyoctadecadienoates (HODEs) in a regio- and stereospecific manner, being (9R)-HODE ((9R)-hydroxy-(10E,12Z)-octadecadienoate) and (13S)-HODE ((13S)-hydroxy-(9Z,11E)-octadecadienoate) its major products (By similarity) (PubMed:7642610). During neuroinflammation, plays a role in neuronal secretion of specialized preresolving mediators (SPMs) 15R-lipoxin A4 that regulates phagocytic microglia (By similarity)",
+    "family": "Belongs to the prostaglandin G/H synthase family",
+    "subcellular_locations": [
+      "Microsome membrane",
+      "Endoplasmic reticulum membrane",
+      "Nucleus inner membrane",
+      "Nucleus outer membrane"
+    ],
+    "ensembl_id": "ENSG00000073756",
+    "chembl_id": "CHEMBL230",
+    "string_id": "9606.ENSP00000356438",
+    "pdb_count": 7,
+    "pdb_ids": [
+      "5F19",
+      "5F1A",
+      "5IKQ",
+      "5IKR",
+      "5IKT",
+      "5IKV",
+      "5KIR"
+    ],
+    "sites": [
+      {
+        "type": "Active site",
+        "start": 193,
+        "end": 193,
+        "description": "Proton acceptor",
+        "ligand": ""
+      },
+      {
+        "type": "Active site",
+        "start": 371,
+        "end": 371,
+        "description": "For cyclooxygenase activity",
+        "ligand": ""
+      },
+      {
+        "type": "Binding site",
+        "start": 106,
+        "end": 106,
+        "description": "",
+        "ligand": "substrate"
+      },
+      {
+        "type": "Binding site",
+        "start": 341,
+        "end": 341,
+        "description": "",
+        "ligand": "substrate"
+      },
+      {
+        "type": "Binding site",
+        "start": 374,
+        "end": 374,
+        "description": "axial binding residue",
+        "ligand": "heme b"
+      }
+    ],
+    "domains": [
+      {
+        "type": "Domain",
+        "start": 18,
+        "end": 55,
+        "description": "EGF-like"
+      }
+    ]
+  },
+  "structures": [
+    {
+      "pdb_id": "5KIR",
+      "title": "The Structure of Vioxx Bound to Human COX-2",
+      "method": "X-ray",
+      "resolution": 2.7,
+      "release_date": "2016-09-28",
+      "ligands": [
+        {
+          "comp_id": "RCX",
+          "name": "Rofecoxib",
+          "formula": "C17 H14 O4 S",
+          "mw": 314.356,
+          "smiles": "CS(=O)(=O)c1ccc(cc1)C2=C(C(=O)OC2)c3ccccc3",
+          "inchikey": "RZJQGNCSTQAWON-UHFFFAOYSA-N"
+        },
+        {
+          "comp_id": "COH",
+          "name": "PROTOPORPHYRIN IX CONTAINING CO",
+          "formula": "C34 H32 Co N4 O4",
+          "mw": 619.575,
+          "smiles": "Cc1c2n3c(c1CCC(=O)O)C=C4C(=C(C5=[N]4[Co]36[N]7=C(C=C8N6C(=C5)C(=C8C=C)C)C(=C(C7=C2)C=C)C)C)CCC(=O)O",
+          "inchikey": "AQTFKGDWFRRIHR-RGGAHWMASA-L"
+        }
+      ],
+      "cif_url": "https://files.rcsb.org/download/5KIR.cif"
+    },
+    {
+      "pdb_id": "5F19",
+      "title": "The Crystal Structure of Aspirin Acetylated Human Cyclooxygenase-2",
+      "method": "X-ray",
+      "resolution": 2.04,
+      "release_date": "2016-03-16",
+      "ligands": [
+        {
+          "comp_id": "COH",
+          "name": "PROTOPORPHYRIN IX CONTAINING CO",
+          "formula": "C34 H32 Co N4 O4",
+          "mw": 619.575,
+          "smiles": "Cc1c2n3c(c1CCC(=O)O)C=C4C(=C(C5=[N]4[Co]36[N]7=C(C=C8N6C(=C5)C(=C8C=C)C)C(=C(C7=C2)C=C)C)C)CCC(=O)O",
+          "inchikey": "AQTFKGDWFRRIHR-RGGAHWMASA-L"
+        },
+        {
+          "comp_id": "AKR",
+          "name": "ACRYLIC ACID",
+          "formula": "C3 H4 O2",
+          "mw": 72.063,
+          "smiles": "C=CC(=O)O",
+          "inchikey": "NIXOWILDQLNWCW-UHFFFAOYSA-N"
+        },
+        {
+          "comp_id": "BOG",
+          "name": "octyl beta-D-glucopyranoside",
+          "formula": "C14 H28 O6",
+          "mw": 292.369,
+          "smiles": "CCCCCCCCO[C@H]1[C@@H]([C@H]([C@@H]([C@H](O1)CO)O)O)O",
+          "inchikey": "HEGSGKPQLMEBJL-RKQHYHRCSA-N"
+        }
+      ],
+      "cif_url": "https://files.rcsb.org/download/5F19.cif"
+    },
+    {
+      "pdb_id": "5IKR",
+      "title": "The Structure of Mefenamic Acid Bound to Human Cyclooxygenase-2",
+      "method": "X-ray",
+      "resolution": 2.34,
+      "release_date": "2016-05-25",
+      "ligands": [
+        {
+          "comp_id": "ID8",
+          "name": "2-[(2,3-DIMETHYLPHENYL)AMINO]BENZOIC ACID",
+          "formula": "C15 H15 N O2",
+          "mw": 241.285,
+          "smiles": "Cc1cccc(c1C)Nc2ccccc2C(=O)O",
+          "inchikey": "HYYBABOKPJLUIN-UHFFFAOYSA-N"
+        },
+        {
+          "comp_id": "COH",
+          "name": "PROTOPORPHYRIN IX CONTAINING CO",
+          "formula": "C34 H32 Co N4 O4",
+          "mw": 619.575,
+          "smiles": "Cc1c2n3c(c1CCC(=O)O)C=C4C(=C(C5=[N]4[Co]36[N]7=C(C=C8N6C(=C5)C(=C8C=C)C)C(=C(C7=C2)C=C)C)C)CCC(=O)O",
+          "inchikey": "AQTFKGDWFRRIHR-RGGAHWMASA-L"
+        },
+        {
+          "comp_id": "BOG",
+          "name": "octyl beta-D-glucopyranoside",
+          "formula": "C14 H28 O6",
+          "mw": 292.369,
+          "smiles": "CCCCCCCCO[C@H]1[C@@H]([C@H]([C@@H]([C@H](O1)CO)O)O)O",
+          "inchikey": "HEGSGKPQLMEBJL-RKQHYHRCSA-N"
+        }
+      ],
+      "cif_url": "https://files.rcsb.org/download/5IKR.cif"
+    },
+    {
+      "pdb_id": "5F1A",
+      "title": "The Crystal Structure of Salicylate Bound to Human Cyclooxygenase-2",
+      "method": "X-ray",
+      "resolution": 2.38,
+      "release_date": "2016-03-16",
+      "ligands": [
+        {
+          "comp_id": "SAL",
+          "name": "2-HYDROXYBENZOIC ACID",
+          "formula": "C7 H6 O3",
+          "mw": 138.121,
+          "smiles": "c1ccc(c(c1)C(=O)O)O",
+          "inchikey": "YGSDEFSMJLZEOE-UHFFFAOYSA-N"
+        },
+        {
+          "comp_id": "COH",
+          "name": "PROTOPORPHYRIN IX CONTAINING CO",
+          "formula": "C34 H32 Co N4 O4",
+          "mw": 619.575,
+          "smiles": "Cc1c2n3c(c1CCC(=O)O)C=C4C(=C(C5=[N]4[Co]36[N]7=C(C=C8N6C(=C5)C(=C8C=C)C)C(=C(C7=C2)C=C)C)C)CCC(=O)O",
+          "inchikey": "AQTFKGDWFRRIHR-RGGAHWMASA-L"
+        },
+        {
+          "comp_id": "AKR",
+          "name": "ACRYLIC ACID",
+          "formula": "C3 H4 O2",
+          "mw": 72.063,
+          "smiles": "C=CC(=O)O",
+          "inchikey": "NIXOWILDQLNWCW-UHFFFAOYSA-N"
+        },
+        {
+          "comp_id": "BOG",
+          "name": "octyl beta-D-glucopyranoside",
+          "formula": "C14 H28 O6",
+          "mw": 292.369,
+          "smiles": "CCCCCCCCO[C@H]1[C@@H]([C@H]([C@@H]([C@H](O1)CO)O)O)O",
+          "inchikey": "HEGSGKPQLMEBJL-RKQHYHRCSA-N"
+        }
+      ],
+      "cif_url": "https://files.rcsb.org/download/5F1A.cif"
+    },
+    {
+      "pdb_id": "5IKQ",
+      "title": "The Structure of Meclofenamic Acid Bound to Human Cyclooxygenase-2",
+      "method": "X-ray",
+      "resolution": 2.41,
+      "release_date": "2016-05-25",
+      "ligands": [
+        {
+          "comp_id": "BOG",
+          "name": "octyl beta-D-glucopyranoside",
+          "formula": "C14 H28 O6",
+          "mw": 292.369,
+          "smiles": "CCCCCCCCO[C@H]1[C@@H]([C@H]([C@@H]([C@H](O1)CO)O)O)O",
+          "inchikey": "HEGSGKPQLMEBJL-RKQHYHRCSA-N"
+        },
+        {
+          "comp_id": "JMS",
+          "name": "2-[(2,6-dichloro-3-methyl-phenyl)amino]benzoic acid",
+          "formula": "C14 H11 Cl2 N O2",
+          "mw": 296.149,
+          "smiles": "Cc1ccc(c(c1Cl)Nc2ccccc2C(=O)O)Cl",
+          "inchikey": "SBDNJUWAMKYJOX-UHFFFAOYSA-N"
+        },
+        {
+          "comp_id": "COH",
+          "name": "PROTOPORPHYRIN IX CONTAINING CO",
+          "formula": "C34 H32 Co N4 O4",
+          "mw": 619.575,
+          "smiles": "Cc1c2n3c(c1CCC(=O)O)C=C4C(=C(C5=[N]4[Co]36[N]7=C(C=C8N6C(=C5)C(=C8C=C)C)C(=C(C7=C2)C=C)C)C)CCC(=O)O",
+          "inchikey": "AQTFKGDWFRRIHR-RGGAHWMASA-L"
+        },
+        {
+          "comp_id": "AKR",
+          "name": "ACRYLIC ACID",
+          "formula": "C3 H4 O2",
+          "mw": 72.063,
+          "smiles": "C=CC(=O)O",
+          "inchikey": "NIXOWILDQLNWCW-UHFFFAOYSA-N"
+        }
+      ],
+      "cif_url": "https://files.rcsb.org/download/5IKQ.cif"
+    },
+    {
+      "pdb_id": "5IKT",
+      "title": "The Structure of Tolfenamic Acid Bound to Human Cyclooxygenase-2",
+      "method": "X-ray",
+      "resolution": 2.45,
+      "release_date": "2016-05-25",
+      "ligands": [
+        {
+          "comp_id": "TLF",
+          "name": "2-[(3-chloro-2-methylphenyl)amino]benzoic acid",
+          "formula": "C14 H12 Cl N O2",
+          "mw": 261.704,
+          "smiles": "Cc1c(cccc1Cl)Nc2ccccc2C(=O)O",
+          "inchikey": "YEZNLOUZAIOMLT-UHFFFAOYSA-N"
+        },
+        {
+          "comp_id": "COH",
+          "name": "PROTOPORPHYRIN IX CONTAINING CO",
+          "formula": "C34 H32 Co N4 O4",
+          "mw": 619.575,
+          "smiles": "Cc1c2n3c(c1CCC(=O)O)C=C4C(=C(C5=[N]4[Co]36[N]7=C(C=C8N6C(=C5)C(=C8C=C)C)C(=C(C7=C2)C=C)C)C)CCC(=O)O",
+          "inchikey": "AQTFKGDWFRRIHR-RGGAHWMASA-L"
+        }
+      ],
+      "cif_url": "https://files.rcsb.org/download/5IKT.cif"
+    },
+    {
+      "pdb_id": "5IKV",
+      "title": "The Structure of Flufenamic Acid Bound to Human Cyclooxygenase-2",
+      "method": "X-ray",
+      "resolution": 2.51,
+      "release_date": "2016-05-25",
+      "ligands": [
+        {
+          "comp_id": "FLF",
+          "name": "2-[[3-(TRIFLUOROMETHYL)PHENYL]AMINO] BENZOIC ACID",
+          "formula": "C14 H10 F3 N O2",
+          "mw": 281.23,
+          "smiles": "c1ccc(c(c1)C(=O)O)Nc2cccc(c2)C(F)(F)F",
+          "inchikey": "LPEPZBJOKDYZAD-UHFFFAOYSA-N"
+        },
+        {
+          "comp_id": "COH",
+          "name": "PROTOPORPHYRIN IX CONTAINING CO",
+          "formula": "C34 H32 Co N4 O4",
+          "mw": 619.575,
+          "smiles": "Cc1c2n3c(c1CCC(=O)O)C=C4C(=C(C5=[N]4[Co]36[N]7=C(C=C8N6C(=C5)C(=C8C=C)C)C(=C(C7=C2)C=C)C)C)CCC(=O)O",
+          "inchikey": "AQTFKGDWFRRIHR-RGGAHWMASA-L"
+        },
+        {
+          "comp_id": "BOG",
+          "name": "octyl beta-D-glucopyranoside",
+          "formula": "C14 H28 O6",
+          "mw": 292.369,
+          "smiles": "CCCCCCCCO[C@H]1[C@@H]([C@H]([C@@H]([C@H](O1)CO)O)O)O",
+          "inchikey": "HEGSGKPQLMEBJL-RKQHYHRCSA-N"
+        }
+      ],
+      "cif_url": "https://files.rcsb.org/download/5IKV.cif"
+    }
+  ],
+  "alphafold": {
+    "entry_id": "AF-P35354-F1",
+    "latest_version": 6,
+    "cif_url": "https://alphafold.ebi.ac.uk/files/AF-P35354-F1-model_v6.cif",
+    "pdb_url": "https://alphafold.ebi.ac.uk/files/AF-P35354-F1-model_v6.pdb",
+    "pae_image_url": "https://alphafold.ebi.ac.uk/files/AF-P35354-F1-predicted_aligned_error_v6.png",
+    "global_plddt": 93.0,
+    "model_created_date": "2025-08-01T00:00:00Z"
+  },
+  "drugs": [
+    {
+      "chembl_id": "CHEMBL93645",
+      "name": "ACECLOFENAC",
+      "molecule_type": "Small molecule",
+      "mechanism": "Cyclooxygenase-2 inhibitor",
+      "action_type": "INHIBITOR",
+      "max_phase": 4.0,
+      "first_approval": null,
+      "synonyms": [],
+      "source_type": "Open Targets + PubChem",
+      "pchembl": null,
+      "smiles": "C1=CC=C(C(=C1)CC(=O)OCC(=O)O)NC2=C(C=CC=C2Cl)Cl",
+      "inchikey": "MNIPYSSQXLZQLJ-UHFFFAOYSA-N",
+      "formula": "C16H13Cl2NO4",
+      "mw": 354.2,
+      "alogp": 4.3,
+      "hbd": 2,
+      "hba": 5,
+      "psa": 75.6,
+      "rtb": 7,
+      "pubchem_cid": 71771,
+      "lipinski": {
+        "passes": true,
+        "violations": 0,
+        "checks": [
+          {
+            "rule": "MW <= 500 Da",
+            "value": 354.2,
+            "pass": true,
+            "unit": "Da"
+          },
+          {
+            "rule": "LogP <= 5",
+            "value": 4.3,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Donors <= 5",
+            "value": 2.0,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Acceptors <= 10",
+            "value": 5.0,
+            "pass": true,
+            "unit": ""
+          }
+        ],
+        "veber_passes": true
+      }
+    },
+    {
+      "chembl_id": "CHEMBL189171",
+      "name": "ACEMETACIN",
+      "molecule_type": "Small molecule",
+      "mechanism": "Cyclooxygenase inhibitor",
+      "action_type": "INHIBITOR",
+      "max_phase": 4.0,
+      "first_approval": null,
+      "synonyms": [],
+      "source_type": "Open Targets + PubChem",
+      "pchembl": null,
+      "smiles": "CC1=C(C2=C(N1C(=O)C3=CC=C(C=C3)Cl)C=CC(=C2)OC)CC(=O)OCC(=O)O",
+      "inchikey": "FSQKKOOTNAMONP-UHFFFAOYSA-N",
+      "formula": "C21H18ClNO6",
+      "mw": 415.8,
+      "alogp": 4.2,
+      "hbd": 1,
+      "hba": 6,
+      "psa": 94.8,
+      "rtb": 7,
+      "pubchem_cid": 1981,
+      "lipinski": {
+        "passes": true,
+        "violations": 0,
+        "checks": [
+          {
+            "rule": "MW <= 500 Da",
+            "value": 415.8,
+            "pass": true,
+            "unit": "Da"
+          },
+          {
+            "rule": "LogP <= 5",
+            "value": 4.2,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Donors <= 5",
+            "value": 1.0,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Acceptors <= 10",
+            "value": 6.0,
+            "pass": true,
+            "unit": ""
+          }
+        ],
+        "veber_passes": true
+      }
+    },
+    {
+      "chembl_id": "CHEMBL112",
+      "name": "ACETAMINOPHEN",
+      "molecule_type": "Small molecule",
+      "mechanism": "Cyclooxygenase inhibitor",
+      "action_type": "INHIBITOR",
+      "max_phase": 4.0,
+      "first_approval": null,
+      "synonyms": [],
+      "source_type": "Open Targets + PubChem",
+      "pchembl": null,
+      "smiles": "CC(=O)NC1=CC=C(C=C1)O",
+      "inchikey": "RZVAJINKPMORJF-UHFFFAOYSA-N",
+      "formula": "C8H9NO2",
+      "mw": 151.16,
+      "alogp": 0.5,
+      "hbd": 2,
+      "hba": 2,
+      "psa": 49.3,
+      "rtb": 1,
+      "pubchem_cid": 1983,
+      "lipinski": {
+        "passes": true,
+        "violations": 0,
+        "checks": [
+          {
+            "rule": "MW <= 500 Da",
+            "value": 151.16,
+            "pass": true,
+            "unit": "Da"
+          },
+          {
+            "rule": "LogP <= 5",
+            "value": 0.5,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Donors <= 5",
+            "value": 2.0,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Acceptors <= 10",
+            "value": 2.0,
+            "pass": true,
+            "unit": ""
+          }
+        ],
+        "veber_passes": true
+      }
+    },
+    {
+      "chembl_id": "CHEMBL2108222",
+      "name": "ALOXIPRIN",
+      "molecule_type": "Unknown",
+      "mechanism": "Cyclooxygenase inhibitor",
+      "action_type": "INHIBITOR",
+      "max_phase": 4.0,
+      "first_approval": null,
+      "synonyms": [],
+      "source_type": "Open Targets + PubChem",
+      "pchembl": null,
+      "lipinski": {
+        "passes": null,
+        "violations": null,
+        "checks": [
+          {
+            "rule": "MW <= 500 Da",
+            "value": null,
+            "pass": null,
+            "unit": "Da"
+          },
+          {
+            "rule": "LogP <= 5",
+            "value": null,
+            "pass": null,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Donors <= 5",
+            "value": null,
+            "pass": null,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Acceptors <= 10",
+            "value": null,
+            "pass": null,
+            "unit": ""
+          }
+        ],
+        "veber_passes": null
+      }
+    },
+    {
+      "chembl_id": "CHEMBL1565476",
+      "name": "APAZONE",
+      "molecule_type": "Small molecule",
+      "mechanism": "Cyclooxygenase inhibitor",
+      "action_type": "INHIBITOR",
+      "max_phase": 4.0,
+      "first_approval": null,
+      "synonyms": [],
+      "source_type": "Open Targets + PubChem",
+      "pchembl": null,
+      "smiles": "CCCC1C(=O)N2C3=C(C=CC(=C3)C)N=C(N2C1=O)N(C)C",
+      "inchikey": "MPHPHYZQRGLTBO-UHFFFAOYSA-N",
+      "formula": "C16H20N4O2",
+      "mw": 300.36,
+      "alogp": 4.0,
+      "hbd": 0,
+      "hba": 3,
+      "psa": 56.2,
+      "rtb": 3,
+      "pubchem_cid": 26098,
+      "lipinski": {
+        "passes": true,
+        "violations": 0,
+        "checks": [
+          {
+            "rule": "MW <= 500 Da",
+            "value": 300.36,
+            "pass": true,
+            "unit": "Da"
+          },
+          {
+            "rule": "LogP <= 5",
+            "value": 4.0,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Donors <= 5",
+            "value": 0.0,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Acceptors <= 10",
+            "value": 3.0,
+            "pass": true,
+            "unit": ""
+          }
+        ],
+        "veber_passes": true
+      }
+    },
+    {
+      "chembl_id": "CHEMBL25",
+      "name": "ASPIRIN",
+      "molecule_type": "Small molecule",
+      "mechanism": "Cyclooxygenase inhibitor",
+      "action_type": "INHIBITOR",
+      "max_phase": 4.0,
+      "first_approval": null,
+      "synonyms": [],
+      "source_type": "Open Targets + PubChem",
+      "pchembl": null,
+      "smiles": "CC(=O)OC1=CC=CC=C1C(=O)O",
+      "inchikey": "BSYNRYMUTXBXSQ-UHFFFAOYSA-N",
+      "formula": "C9H8O4",
+      "mw": 180.16,
+      "alogp": 1.2,
+      "hbd": 1,
+      "hba": 4,
+      "psa": 63.6,
+      "rtb": 3,
+      "pubchem_cid": 2244,
+      "lipinski": {
+        "passes": true,
+        "violations": 0,
+        "checks": [
+          {
+            "rule": "MW <= 500 Da",
+            "value": 180.16,
+            "pass": true,
+            "unit": "Da"
+          },
+          {
+            "rule": "LogP <= 5",
+            "value": 1.2,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Donors <= 5",
+            "value": 1.0,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Acceptors <= 10",
+            "value": 4.0,
+            "pass": true,
+            "unit": ""
+          }
+        ],
+        "veber_passes": true
+      }
+    },
+    {
+      "chembl_id": "CHEMBL1201346",
+      "name": "BALSALAZIDE",
+      "molecule_type": "Small molecule",
+      "mechanism": "Arachidonate 5-lipoxygenase inhibitor",
+      "action_type": "INHIBITOR",
+      "max_phase": 4.0,
+      "first_approval": null,
+      "synonyms": [],
+      "source_type": "Open Targets + PubChem",
+      "pchembl": null,
+      "smiles": "C1=CC(=CC=C1C(=O)NCCC(=O)O)N=NC2=CC(=C(C=C2)O)C(=O)O",
+      "inchikey": "IPOKCKJONYRRHP-UHFFFAOYSA-N",
+      "formula": "C17H15N3O6",
+      "mw": 357.32,
+      "alogp": 2.2,
+      "hbd": 4,
+      "hba": 8,
+      "psa": 149.0,
+      "rtb": 7,
+      "pubchem_cid": 54585,
+      "lipinski": {
+        "passes": true,
+        "violations": 0,
+        "checks": [
+          {
+            "rule": "MW <= 500 Da",
+            "value": 357.32,
+            "pass": true,
+            "unit": "Da"
+          },
+          {
+            "rule": "LogP <= 5",
+            "value": 2.2,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Donors <= 5",
+            "value": 4.0,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Acceptors <= 10",
+            "value": 8.0,
+            "pass": true,
+            "unit": ""
+          }
+        ],
+        "veber_passes": false
+      }
+    },
+    {
+      "chembl_id": "CHEMBL1200760",
+      "name": "BALSALAZIDE DISODIUM",
+      "molecule_type": "Small molecule",
+      "mechanism": "Arachidonate 5-lipoxygenase inhibitor",
+      "action_type": "INHIBITOR",
+      "max_phase": 4.0,
+      "first_approval": null,
+      "synonyms": [],
+      "source_type": "Open Targets + PubChem",
+      "pchembl": null,
+      "smiles": "C1=CC(=CC=C1C(=O)NCCC(=O)[O-])N=NC2=CC(=C(C=C2)[O-])C(=O)O.[Na+].[Na+]",
+      "inchikey": "CKMOQBVBEGCJGW-UHFFFAOYSA-L",
+      "formula": "C17H13N3Na2O6",
+      "mw": 401.28,
+      "alogp": null,
+      "hbd": 2,
+      "hba": 8,
+      "psa": 154.0,
+      "rtb": 6,
+      "pubchem_cid": 135413496,
+      "lipinski": {
+        "passes": true,
+        "violations": 0,
+        "checks": [
+          {
+            "rule": "MW <= 500 Da",
+            "value": 401.28,
+            "pass": true,
+            "unit": "Da"
+          },
+          {
+            "rule": "LogP <= 5",
+            "value": null,
+            "pass": null,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Donors <= 5",
+            "value": 2.0,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Acceptors <= 10",
+            "value": 8.0,
+            "pass": true,
+            "unit": ""
+          }
+        ],
+        "veber_passes": false
+      }
+    },
+    {
+      "chembl_id": "CHEMBL12610",
+      "name": "BENZYDAMINE",
+      "molecule_type": "Small molecule",
+      "mechanism": "Cyclooxygenase inhibitor",
+      "action_type": "INHIBITOR",
+      "max_phase": 4.0,
+      "first_approval": null,
+      "synonyms": [],
+      "source_type": "Open Targets + PubChem",
+      "pchembl": null,
+      "smiles": "CN(C)CCCOC1=NN(C2=CC=CC=C21)CC3=CC=CC=C3",
+      "inchikey": "CNBGNNVCVSKAQZ-UHFFFAOYSA-N",
+      "formula": "C19H23N3O",
+      "mw": 309.4,
+      "alogp": 3.9,
+      "hbd": 0,
+      "hba": 3,
+      "psa": 30.3,
+      "rtb": 7,
+      "pubchem_cid": 12555,
+      "lipinski": {
+        "passes": true,
+        "violations": 0,
+        "checks": [
+          {
+            "rule": "MW <= 500 Da",
+            "value": 309.4,
+            "pass": true,
+            "unit": "Da"
+          },
+          {
+            "rule": "LogP <= 5",
+            "value": 3.9,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Donors <= 5",
+            "value": 0.0,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Acceptors <= 10",
+            "value": 3.0,
+            "pass": true,
+            "unit": ""
+          }
+        ],
+        "veber_passes": true
+      }
+    },
+    {
+      "chembl_id": "CHEMBL1528134",
+      "name": "BENZYDAMINE HYDROCHLORIDE",
+      "molecule_type": "Small molecule",
+      "mechanism": "Cyclooxygenase inhibitor",
+      "action_type": "INHIBITOR",
+      "max_phase": 4.0,
+      "first_approval": null,
+      "synonyms": [],
+      "source_type": "Open Targets + PubChem",
+      "pchembl": null,
+      "smiles": "CN(C)CCCOC1=NN(C2=CC=CC=C21)CC3=CC=CC=C3.Cl",
+      "inchikey": "HNNIWKQLJSNAEQ-UHFFFAOYSA-N",
+      "formula": "C19H24ClN3O",
+      "mw": 345.9,
+      "alogp": null,
+      "hbd": 1,
+      "hba": 3,
+      "psa": 30.3,
+      "rtb": 7,
+      "pubchem_cid": 65464,
+      "lipinski": {
+        "passes": true,
+        "violations": 0,
+        "checks": [
+          {
+            "rule": "MW <= 500 Da",
+            "value": 345.9,
+            "pass": true,
+            "unit": "Da"
+          },
+          {
+            "rule": "LogP <= 5",
+            "value": null,
+            "pass": null,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Donors <= 5",
+            "value": 1.0,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Acceptors <= 10",
+            "value": 3.0,
+            "pass": true,
+            "unit": ""
+          }
+        ],
+        "veber_passes": true
+      }
+    },
+    {
+      "chembl_id": "CHEMBL1120",
+      "name": "BISMUTH SUBSALICYLATE",
+      "molecule_type": "Small molecule",
+      "mechanism": "Cyclooxygenase inhibitor",
+      "action_type": "INHIBITOR",
+      "max_phase": 4.0,
+      "first_approval": null,
+      "synonyms": [],
+      "source_type": "Open Targets + PubChem",
+      "pchembl": null,
+      "smiles": "C1=CC=C(C(=C1)C(=O)[O-])[O-].[OH-].[Bi+3]",
+      "inchikey": "ZREIPSZUJIFJNP-UHFFFAOYSA-K",
+      "formula": "C7H5BiO4",
+      "mw": 362.09,
+      "alogp": null,
+      "hbd": 1,
+      "hba": 4,
+      "psa": 64.2,
+      "rtb": 0,
+      "pubchem_cid": 53629521,
+      "lipinski": {
+        "passes": true,
+        "violations": 0,
+        "checks": [
+          {
+            "rule": "MW <= 500 Da",
+            "value": 362.09,
+            "pass": true,
+            "unit": "Da"
+          },
+          {
+            "rule": "LogP <= 5",
+            "value": null,
+            "pass": null,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Donors <= 5",
+            "value": 1.0,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Acceptors <= 10",
+            "value": 4.0,
+            "pass": true,
+            "unit": ""
+          }
+        ],
+        "veber_passes": true
+      }
+    },
+    {
+      "chembl_id": "CHEMBL1077",
+      "name": "BROMFENAC",
+      "molecule_type": "Small molecule",
+      "mechanism": "Cyclooxygenase inhibitor",
+      "action_type": "INHIBITOR",
+      "max_phase": 4.0,
+      "first_approval": null,
+      "synonyms": [],
+      "source_type": "Open Targets + PubChem",
+      "pchembl": null,
+      "smiles": "C1=CC(=C(C(=C1)C(=O)C2=CC=C(C=C2)Br)N)CC(=O)O",
+      "inchikey": "ZBPLOVFIXSTCRZ-UHFFFAOYSA-N",
+      "formula": "C15H12BrNO3",
+      "mw": 334.16,
+      "alogp": 3.3,
+      "hbd": 2,
+      "hba": 4,
+      "psa": 80.4,
+      "rtb": 4,
+      "pubchem_cid": 60726,
+      "lipinski": {
+        "passes": true,
+        "violations": 0,
+        "checks": [
+          {
+            "rule": "MW <= 500 Da",
+            "value": 334.16,
+            "pass": true,
+            "unit": "Da"
+          },
+          {
+            "rule": "LogP <= 5",
+            "value": 3.3,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Donors <= 5",
+            "value": 2.0,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Acceptors <= 10",
+            "value": 4.0,
+            "pass": true,
+            "unit": ""
+          }
+        ],
+        "veber_passes": true
+      }
+    },
+    {
+      "chembl_id": "CHEMBL3181947",
+      "name": "BROMFENAC SODIUM",
+      "molecule_type": "Small molecule",
+      "mechanism": "Cyclooxygenase inhibitor",
+      "action_type": "INHIBITOR",
+      "max_phase": 4.0,
+      "first_approval": null,
+      "synonyms": [],
+      "source_type": "Open Targets + PubChem",
+      "pchembl": null,
+      "smiles": "C1=CC(=C(C(=C1)C(=O)C2=CC=C(C=C2)Br)N)CC(=O)[O-].C1=CC(=C(C(=C1)C(=O)C2=CC=C(C=C2)Br)N)CC(=O)[O-].O.O.O.[Na+].[Na+]",
+      "inchikey": "PPOSVVJOVKVBPW-UHFFFAOYSA-L",
+      "formula": "C30H28Br2N2Na2O9",
+      "mw": 766.3,
+      "alogp": null,
+      "hbd": 5,
+      "hba": 11,
+      "psa": 169.0,
+      "rtb": 6,
+      "pubchem_cid": 11954316,
+      "lipinski": {
+        "passes": false,
+        "violations": 2,
+        "checks": [
+          {
+            "rule": "MW <= 500 Da",
+            "value": 766.3,
+            "pass": false,
+            "unit": "Da"
+          },
+          {
+            "rule": "LogP <= 5",
+            "value": null,
+            "pass": null,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Donors <= 5",
+            "value": 5.0,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Acceptors <= 10",
+            "value": 11.0,
+            "pass": false,
+            "unit": ""
+          }
+        ],
+        "veber_passes": false
+      }
+    },
+    {
+      "chembl_id": "CHEMBL1316",
+      "name": "CARPROFEN",
+      "molecule_type": "Small molecule",
+      "mechanism": "Cyclooxygenase-2 inhibitor",
+      "action_type": "INHIBITOR",
+      "max_phase": 4.0,
+      "first_approval": null,
+      "synonyms": [],
+      "source_type": "Open Targets + PubChem",
+      "pchembl": null,
+      "smiles": "CC(C1=CC2=C(C=C1)C3=C(N2)C=CC(=C3)Cl)C(=O)O",
+      "inchikey": "PUXBGTOOZJQSKH-UHFFFAOYSA-N",
+      "formula": "C15H12ClNO2",
+      "mw": 273.71,
+      "alogp": 4.0,
+      "hbd": 2,
+      "hba": 2,
+      "psa": 53.1,
+      "rtb": 2,
+      "pubchem_cid": 2581,
+      "lipinski": {
+        "passes": true,
+        "violations": 0,
+        "checks": [
+          {
+            "rule": "MW <= 500 Da",
+            "value": 273.71,
+            "pass": true,
+            "unit": "Da"
+          },
+          {
+            "rule": "LogP <= 5",
+            "value": 4.0,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Donors <= 5",
+            "value": 2.0,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Acceptors <= 10",
+            "value": 2.0,
+            "pass": true,
+            "unit": ""
+          }
+        ],
+        "veber_passes": true
+      }
+    },
+    {
+      "chembl_id": "CHEMBL118",
+      "name": "CELECOXIB",
+      "molecule_type": "Small molecule",
+      "mechanism": "Cyclooxygenase-2 inhibitor",
+      "action_type": "INHIBITOR",
+      "max_phase": 4.0,
+      "first_approval": null,
+      "synonyms": [],
+      "source_type": "Open Targets + PubChem",
+      "pchembl": null,
+      "smiles": "CC1=CC=C(C=C1)C2=CC(=NN2C3=CC=C(C=C3)S(=O)(=O)N)C(F)(F)F",
+      "inchikey": "RZEKVGVHFLEQIL-UHFFFAOYSA-N",
+      "formula": "C17H14F3N3O2S",
+      "mw": 381.4,
+      "alogp": 3.4,
+      "hbd": 1,
+      "hba": 7,
+      "psa": 86.4,
+      "rtb": 3,
+      "pubchem_cid": 2662,
+      "lipinski": {
+        "passes": true,
+        "violations": 0,
+        "checks": [
+          {
+            "rule": "MW <= 500 Da",
+            "value": 381.4,
+            "pass": true,
+            "unit": "Da"
+          },
+          {
+            "rule": "LogP <= 5",
+            "value": 3.4,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Donors <= 5",
+            "value": 1.0,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Acceptors <= 10",
+            "value": 7.0,
+            "pass": true,
+            "unit": ""
+          }
+        ],
+        "veber_passes": true
+      }
+    },
+    {
+      "chembl_id": "CHEMBL13376",
+      "name": "CLOMETACIN",
+      "molecule_type": "Small molecule",
+      "mechanism": "Cyclooxygenase inhibitor",
+      "action_type": "INHIBITOR",
+      "max_phase": 4.0,
+      "first_approval": null,
+      "synonyms": [],
+      "source_type": "Open Targets + PubChem",
+      "pchembl": null,
+      "smiles": "CC1=C(C2=C(N1CC(=O)O)C=C(C=C2)OC)C(=O)C3=CC=C(C=C3)Cl",
+      "inchikey": "DGMZLCLHHVYDIS-UHFFFAOYSA-N",
+      "formula": "C19H16ClNO4",
+      "mw": 357.8,
+      "alogp": 4.0,
+      "hbd": 1,
+      "hba": 4,
+      "psa": 68.5,
+      "rtb": 5,
+      "pubchem_cid": 33176,
+      "lipinski": {
+        "passes": true,
+        "violations": 0,
+        "checks": [
+          {
+            "rule": "MW <= 500 Da",
+            "value": 357.8,
+            "pass": true,
+            "unit": "Da"
+          },
+          {
+            "rule": "LogP <= 5",
+            "value": 4.0,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Donors <= 5",
+            "value": 1.0,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Acceptors <= 10",
+            "value": 4.0,
+            "pass": true,
+            "unit": ""
+          }
+        ],
+        "veber_passes": true
+      }
+    },
+    {
+      "chembl_id": "CHEMBL175",
+      "name": "DEXIBUPROFEN",
+      "molecule_type": "Small molecule",
+      "mechanism": "Cyclooxygenase inhibitor",
+      "action_type": "INHIBITOR",
+      "max_phase": 4.0,
+      "first_approval": null,
+      "synonyms": [],
+      "source_type": "Open Targets + PubChem",
+      "pchembl": null,
+      "smiles": "CC(C)CC1=CC=C(C=C1)C(C)C(=O)O",
+      "inchikey": "HEFNNWSXXWATRW-JTQLQIEISA-N",
+      "formula": "C13H18O2",
+      "mw": 206.28,
+      "alogp": 3.5,
+      "hbd": 1,
+      "hba": 2,
+      "psa": 37.3,
+      "rtb": 4,
+      "pubchem_cid": 39912,
+      "lipinski": {
+        "passes": true,
+        "violations": 0,
+        "checks": [
+          {
+            "rule": "MW <= 500 Da",
+            "value": 206.28,
+            "pass": true,
+            "unit": "Da"
+          },
+          {
+            "rule": "LogP <= 5",
+            "value": 3.5,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Donors <= 5",
+            "value": 1.0,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Acceptors <= 10",
+            "value": 2.0,
+            "pass": true,
+            "unit": ""
+          }
+        ],
+        "veber_passes": true
+      }
+    },
+    {
+      "chembl_id": "CHEMBL75435",
+      "name": "DEXKETOPROFEN",
+      "molecule_type": "Small molecule",
+      "mechanism": "Cyclooxygenase inhibitor",
+      "action_type": "INHIBITOR",
+      "max_phase": 4.0,
+      "first_approval": null,
+      "synonyms": [],
+      "source_type": "Open Targets + PubChem",
+      "pchembl": null,
+      "smiles": "CC(C1=CC(=CC=C1)C(=O)C2=CC=CC=C2)C(=O)O",
+      "inchikey": "DKYWVDODHFEZIM-NSHDSACASA-N",
+      "formula": "C16H14O3",
+      "mw": 254.28,
+      "alogp": 3.1,
+      "hbd": 1,
+      "hba": 3,
+      "psa": 54.4,
+      "rtb": 4,
+      "pubchem_cid": 667550,
+      "lipinski": {
+        "passes": true,
+        "violations": 0,
+        "checks": [
+          {
+            "rule": "MW <= 500 Da",
+            "value": 254.28,
+            "pass": true,
+            "unit": "Da"
+          },
+          {
+            "rule": "LogP <= 5",
+            "value": 3.1,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Donors <= 5",
+            "value": 1.0,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Acceptors <= 10",
+            "value": 3.0,
+            "pass": true,
+            "unit": ""
+          }
+        ],
+        "veber_passes": true
+      }
+    },
+    {
+      "chembl_id": "CHEMBL139",
+      "name": "DICLOFENAC",
+      "molecule_type": "Small molecule",
+      "mechanism": "Cyclooxygenase inhibitor",
+      "action_type": "INHIBITOR",
+      "max_phase": 4.0,
+      "first_approval": null,
+      "synonyms": [],
+      "source_type": "Open Targets + PubChem",
+      "pchembl": null,
+      "smiles": "C1=CC=C(C(=C1)CC(=O)O)NC2=C(C=CC=C2Cl)Cl",
+      "inchikey": "DCOPUUMXTXDBNB-UHFFFAOYSA-N",
+      "formula": "C14H11Cl2NO2",
+      "mw": 296.1,
+      "alogp": 4.4,
+      "hbd": 2,
+      "hba": 3,
+      "psa": 49.3,
+      "rtb": 4,
+      "pubchem_cid": 3033,
+      "lipinski": {
+        "passes": true,
+        "violations": 0,
+        "checks": [
+          {
+            "rule": "MW <= 500 Da",
+            "value": 296.1,
+            "pass": true,
+            "unit": "Da"
+          },
+          {
+            "rule": "LogP <= 5",
+            "value": 4.4,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Donors <= 5",
+            "value": 2.0,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Acceptors <= 10",
+            "value": 3.0,
+            "pass": true,
+            "unit": ""
+          }
+        ],
+        "veber_passes": true
+      }
+    },
+    {
+      "chembl_id": "CHEMBL1201180",
+      "name": "DICLOFENAC EPOLAMINE",
+      "molecule_type": "Small molecule",
+      "mechanism": "Cyclooxygenase inhibitor",
+      "action_type": "INHIBITOR",
+      "max_phase": 4.0,
+      "first_approval": null,
+      "synonyms": [],
+      "source_type": "Open Targets + PubChem",
+      "pchembl": null,
+      "smiles": "C1CCN(C1)CCO.C1=CC=C(C(=C1)CC(=O)O)NC2=C(C=CC=C2Cl)Cl",
+      "inchikey": "DCERVXIINVUMKU-UHFFFAOYSA-N",
+      "formula": "C20H24Cl2N2O3",
+      "mw": 411.3,
+      "alogp": null,
+      "hbd": 3,
+      "hba": 5,
+      "psa": 72.8,
+      "rtb": 6,
+      "pubchem_cid": 114753,
+      "lipinski": {
+        "passes": true,
+        "violations": 0,
+        "checks": [
+          {
+            "rule": "MW <= 500 Da",
+            "value": 411.3,
+            "pass": true,
+            "unit": "Da"
+          },
+          {
+            "rule": "LogP <= 5",
+            "value": null,
+            "pass": null,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Donors <= 5",
+            "value": 3.0,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Acceptors <= 10",
+            "value": 5.0,
+            "pass": true,
+            "unit": ""
+          }
+        ],
+        "veber_passes": true
+      }
+    },
+    {
+      "chembl_id": "CHEMBL4297232",
+      "name": "DICLOFENAC ETALHYALURONATE SODIUM",
+      "molecule_type": "Unknown",
+      "mechanism": "Cyclooxygenase inhibitor",
+      "action_type": "INHIBITOR",
+      "max_phase": 4.0,
+      "first_approval": null,
+      "synonyms": [],
+      "source_type": "Open Targets + PubChem",
+      "pchembl": null,
+      "lipinski": {
+        "passes": null,
+        "violations": null,
+        "checks": [
+          {
+            "rule": "MW <= 500 Da",
+            "value": null,
+            "pass": null,
+            "unit": "Da"
+          },
+          {
+            "rule": "LogP <= 5",
+            "value": null,
+            "pass": null,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Donors <= 5",
+            "value": null,
+            "pass": null,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Acceptors <= 10",
+            "value": null,
+            "pass": null,
+            "unit": ""
+          }
+        ],
+        "veber_passes": null
+      }
+    },
+    {
+      "chembl_id": "CHEMBL1200804",
+      "name": "DICLOFENAC POTASSIUM",
+      "molecule_type": "Small molecule",
+      "mechanism": "Cyclooxygenase inhibitor",
+      "action_type": "INHIBITOR",
+      "max_phase": 4.0,
+      "first_approval": null,
+      "synonyms": [],
+      "source_type": "Open Targets + PubChem",
+      "pchembl": null,
+      "smiles": "C1=CC=C(C(=C1)CC(=O)[O-])NC2=C(C=CC=C2Cl)Cl.[K+]",
+      "inchikey": "KXZOIWWTXOCYKR-UHFFFAOYSA-M",
+      "formula": "C14H10Cl2KNO2",
+      "mw": 334.2,
+      "alogp": null,
+      "hbd": 1,
+      "hba": 3,
+      "psa": 52.2,
+      "rtb": 4,
+      "pubchem_cid": 23667642,
+      "lipinski": {
+        "passes": true,
+        "violations": 0,
+        "checks": [
+          {
+            "rule": "MW <= 500 Da",
+            "value": 334.2,
+            "pass": true,
+            "unit": "Da"
+          },
+          {
+            "rule": "LogP <= 5",
+            "value": null,
+            "pass": null,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Donors <= 5",
+            "value": 1.0,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Acceptors <= 10",
+            "value": 3.0,
+            "pass": true,
+            "unit": ""
+          }
+        ],
+        "veber_passes": true
+      }
+    },
+    {
+      "chembl_id": "CHEMBL1034",
+      "name": "DICLOFENAC SODIUM",
+      "molecule_type": "Small molecule",
+      "mechanism": "Cyclooxygenase inhibitor",
+      "action_type": "INHIBITOR",
+      "max_phase": 4.0,
+      "first_approval": null,
+      "synonyms": [],
+      "source_type": "Open Targets + PubChem",
+      "pchembl": null,
+      "smiles": "C1=CC=C(C(=C1)CC(=O)[O-])NC2=C(C=CC=C2Cl)Cl.[Na+]",
+      "inchikey": "KPHWPUGNDIVLNH-UHFFFAOYSA-M",
+      "formula": "C14H10Cl2NNaO2",
+      "mw": 318.1,
+      "alogp": null,
+      "hbd": 1,
+      "hba": 3,
+      "psa": 52.2,
+      "rtb": 4,
+      "pubchem_cid": 5018304,
+      "lipinski": {
+        "passes": true,
+        "violations": 0,
+        "checks": [
+          {
+            "rule": "MW <= 500 Da",
+            "value": 318.1,
+            "pass": true,
+            "unit": "Da"
+          },
+          {
+            "rule": "LogP <= 5",
+            "value": null,
+            "pass": null,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Donors <= 5",
+            "value": 1.0,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Acceptors <= 10",
+            "value": 3.0,
+            "pass": true,
+            "unit": ""
+          }
+        ],
+        "veber_passes": true
+      }
+    },
+    {
+      "chembl_id": "CHEMBL898",
+      "name": "DIFLUNISAL",
+      "molecule_type": "Small molecule",
+      "mechanism": "Cyclooxygenase inhibitor",
+      "action_type": "INHIBITOR",
+      "max_phase": 4.0,
+      "first_approval": null,
+      "synonyms": [],
+      "source_type": "Open Targets + PubChem",
+      "pchembl": null,
+      "smiles": "C1=CC(=C(C=C1C2=C(C=C(C=C2)F)F)C(=O)O)O",
+      "inchikey": "HUPFGZXOMWLGNK-UHFFFAOYSA-N",
+      "formula": "C13H8F2O3",
+      "mw": 250.2,
+      "alogp": 4.4,
+      "hbd": 2,
+      "hba": 5,
+      "psa": 57.5,
+      "rtb": 2,
+      "pubchem_cid": 3059,
+      "lipinski": {
+        "passes": true,
+        "violations": 0,
+        "checks": [
+          {
+            "rule": "MW <= 500 Da",
+            "value": 250.2,
+            "pass": true,
+            "unit": "Da"
+          },
+          {
+            "rule": "LogP <= 5",
+            "value": 4.4,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Donors <= 5",
+            "value": 2.0,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Acceptors <= 10",
+            "value": 5.0,
+            "pass": true,
+            "unit": ""
+          }
+        ],
+        "veber_passes": true
+      }
+    },
+    {
+      "chembl_id": "CHEMBL3989803",
+      "name": "DIPYRONE",
+      "molecule_type": "Small molecule",
+      "mechanism": "Cyclooxygenase inhibitor",
+      "action_type": "INHIBITOR",
+      "max_phase": 4.0,
+      "first_approval": null,
+      "synonyms": [],
+      "source_type": "Open Targets + PubChem",
+      "pchembl": null,
+      "smiles": "CC1=C(C(=O)N(N1C)C2=CC=CC=C2)N(C)CS(=O)(=O)[O-].[Na+]",
+      "inchikey": "DJGAAPFSPWAYTJ-UHFFFAOYSA-M",
+      "formula": "C13H16N3NaO4S",
+      "mw": 333.34,
+      "alogp": null,
+      "hbd": 0,
+      "hba": 6,
+      "psa": 92.4,
+      "rtb": 4,
+      "pubchem_cid": 522325,
+      "lipinski": {
+        "passes": true,
+        "violations": 0,
+        "checks": [
+          {
+            "rule": "MW <= 500 Da",
+            "value": 333.34,
+            "pass": true,
+            "unit": "Da"
+          },
+          {
+            "rule": "LogP <= 5",
+            "value": null,
+            "pass": null,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Donors <= 5",
+            "value": 0.0,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Acceptors <= 10",
+            "value": 6.0,
+            "pass": true,
+            "unit": ""
+          }
+        ],
+        "veber_passes": true
+      }
+    },
+    {
+      "chembl_id": "CHEMBL435298",
+      "name": "ESFLURBIPROFEN",
+      "molecule_type": "Small molecule",
+      "mechanism": "Cyclooxygenase inhibitor",
+      "action_type": "INHIBITOR",
+      "max_phase": 4.0,
+      "first_approval": null,
+      "synonyms": [],
+      "source_type": "Open Targets + PubChem",
+      "pchembl": null,
+      "smiles": "CC(C1=CC(=C(C=C1)C2=CC=CC=C2)F)C(=O)O",
+      "inchikey": "SYTBZMRGLBWNTM-JTQLQIEISA-N",
+      "formula": "C15H13FO2",
+      "mw": 244.26,
+      "alogp": 4.2,
+      "hbd": 1,
+      "hba": 3,
+      "psa": 37.3,
+      "rtb": 3,
+      "pubchem_cid": 72099,
+      "lipinski": {
+        "passes": true,
+        "violations": 0,
+        "checks": [
+          {
+            "rule": "MW <= 500 Da",
+            "value": 244.26,
+            "pass": true,
+            "unit": "Da"
+          },
+          {
+            "rule": "LogP <= 5",
+            "value": 4.2,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Donors <= 5",
+            "value": 1.0,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Acceptors <= 10",
+            "value": 3.0,
+            "pass": true,
+            "unit": ""
+          }
+        ],
+        "veber_passes": true
+      }
+    },
+    {
+      "chembl_id": "CHEMBL622",
+      "name": "ETODOLAC",
+      "molecule_type": "Small molecule",
+      "mechanism": "Cyclooxygenase-2 inhibitor",
+      "action_type": "INHIBITOR",
+      "max_phase": 4.0,
+      "first_approval": null,
+      "synonyms": [],
+      "source_type": "Open Targets + PubChem",
+      "pchembl": null,
+      "smiles": "CCC1=C2C(=CC=C1)C3=C(N2)C(OCC3)(CC)CC(=O)O",
+      "inchikey": "NNYBQONXHNTVIJ-UHFFFAOYSA-N",
+      "formula": "C17H21NO3",
+      "mw": 287.35,
+      "alogp": 2.8,
+      "hbd": 2,
+      "hba": 3,
+      "psa": 62.3,
+      "rtb": 4,
+      "pubchem_cid": 3308,
+      "lipinski": {
+        "passes": true,
+        "violations": 0,
+        "checks": [
+          {
+            "rule": "MW <= 500 Da",
+            "value": 287.35,
+            "pass": true,
+            "unit": "Da"
+          },
+          {
+            "rule": "LogP <= 5",
+            "value": 2.8,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Donors <= 5",
+            "value": 2.0,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Acceptors <= 10",
+            "value": 3.0,
+            "pass": true,
+            "unit": ""
+          }
+        ],
+        "veber_passes": true
+      }
+    },
+    {
+      "chembl_id": "CHEMBL416146",
+      "name": "ETORICOXIB",
+      "molecule_type": "Small molecule",
+      "mechanism": "Cyclooxygenase-2 inhibitor",
+      "action_type": "INHIBITOR",
+      "max_phase": 4.0,
+      "first_approval": null,
+      "synonyms": [],
+      "source_type": "Open Targets + PubChem",
+      "pchembl": null,
+      "smiles": "CC1=NC=C(C=C1)C2=C(C=C(C=N2)Cl)C3=CC=C(C=C3)S(=O)(=O)C",
+      "inchikey": "MNJVRJDLRVPLFE-UHFFFAOYSA-N",
+      "formula": "C18H15ClN2O2S",
+      "mw": 358.8,
+      "alogp": 3.3,
+      "hbd": 0,
+      "hba": 4,
+      "psa": 68.3,
+      "rtb": 3,
+      "pubchem_cid": 123619,
+      "lipinski": {
+        "passes": true,
+        "violations": 0,
+        "checks": [
+          {
+            "rule": "MW <= 500 Da",
+            "value": 358.8,
+            "pass": true,
+            "unit": "Da"
+          },
+          {
+            "rule": "LogP <= 5",
+            "value": 3.3,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Donors <= 5",
+            "value": 0.0,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Acceptors <= 10",
+            "value": 4.0,
+            "pass": true,
+            "unit": ""
+          }
+        ],
+        "veber_passes": true
+      }
+    },
+    {
+      "chembl_id": "CHEMBL15677",
+      "name": "FENCLOFENAC",
+      "molecule_type": "Small molecule",
+      "mechanism": "Cyclooxygenase inhibitor",
+      "action_type": "INHIBITOR",
+      "max_phase": 4.0,
+      "first_approval": null,
+      "synonyms": [],
+      "source_type": "Open Targets + PubChem",
+      "pchembl": null,
+      "smiles": "C1=CC=C(C(=C1)CC(=O)O)OC2=C(C=C(C=C2)Cl)Cl",
+      "inchikey": "IDKAXRLETRCXKS-UHFFFAOYSA-N",
+      "formula": "C14H10Cl2O3",
+      "mw": 297.1,
+      "alogp": 4.8,
+      "hbd": 1,
+      "hba": 3,
+      "psa": 46.5,
+      "rtb": 4,
+      "pubchem_cid": 65394,
+      "lipinski": {
+        "passes": true,
+        "violations": 0,
+        "checks": [
+          {
+            "rule": "MW <= 500 Da",
+            "value": 297.1,
+            "pass": true,
+            "unit": "Da"
+          },
+          {
+            "rule": "LogP <= 5",
+            "value": 4.8,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Donors <= 5",
+            "value": 1.0,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Acceptors <= 10",
+            "value": 3.0,
+            "pass": true,
+            "unit": ""
+          }
+        ],
+        "veber_passes": true
+      }
+    },
+    {
+      "chembl_id": "CHEMBL1297",
+      "name": "FENOPROFEN",
+      "molecule_type": "Small molecule",
+      "mechanism": "Cyclooxygenase inhibitor",
+      "action_type": "INHIBITOR",
+      "max_phase": 4.0,
+      "first_approval": null,
+      "synonyms": [],
+      "source_type": "Open Targets + PubChem",
+      "pchembl": null,
+      "smiles": "CC(C1=CC(=CC=C1)OC2=CC=CC=C2)C(=O)O",
+      "inchikey": "RDJGLLICXDHJDY-UHFFFAOYSA-N",
+      "formula": "C15H14O3",
+      "mw": 242.27,
+      "alogp": 3.3,
+      "hbd": 1,
+      "hba": 3,
+      "psa": 46.5,
+      "rtb": 4,
+      "pubchem_cid": 3342,
+      "lipinski": {
+        "passes": true,
+        "violations": 0,
+        "checks": [
+          {
+            "rule": "MW <= 500 Da",
+            "value": 242.27,
+            "pass": true,
+            "unit": "Da"
+          },
+          {
+            "rule": "LogP <= 5",
+            "value": 3.3,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Donors <= 5",
+            "value": 1.0,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Acceptors <= 10",
+            "value": 3.0,
+            "pass": true,
+            "unit": ""
+          }
+        ],
+        "veber_passes": true
+      }
+    }
+  ],
+  "drug_source_mode": "opentargets_pubchem",
+  "diseases": [
+    {
+      "disease_id": "MONDO_0005178",
+      "name": "osteoarthritis",
+      "score": 0.635,
+      "therapeutic_areas": [
+        "musculoskeletal or connective tissue disease",
+        "phenotype"
+      ],
+      "evidence": [
+        {
+          "type": "clinical",
+          "score": 0.999
+        },
+        {
+          "type": "literature",
+          "score": 0.878
+        },
+        {
+          "type": "rna_expression",
+          "score": 0.044
+        }
+      ]
+    },
+    {
+      "disease_id": "MONDO_0008383",
+      "name": "rheumatoid arthritis",
+      "score": 0.635,
+      "therapeutic_areas": [
+        "musculoskeletal or connective tissue disease",
+        "immune system disorder"
+      ],
+      "evidence": [
+        {
+          "type": "clinical",
+          "score": 0.999
+        },
+        {
+          "type": "literature",
+          "score": 0.875
+        },
+        {
+          "type": "rna_expression",
+          "score": 0.054
+        }
+      ]
+    },
+    {
+      "disease_id": "MONDO_0005393",
+      "name": "gout",
+      "score": 0.631,
+      "therapeutic_areas": [
+        "nutritional or metabolic disease",
+        "musculoskeletal or connective tissue disease"
+      ],
+      "evidence": [
+        {
+          "type": "clinical",
+          "score": 0.997
+        },
+        {
+          "type": "literature",
+          "score": 0.821
+        }
+      ]
+    },
+    {
+      "disease_id": "MONDO_0005277",
+      "name": "migraine disorder",
+      "score": 0.631,
+      "therapeutic_areas": [
+        "nervous system disorder",
+        "cardiovascular disorder"
+      ],
+      "evidence": [
+        {
+          "type": "clinical",
+          "score": 0.997
+        },
+        {
+          "type": "literature",
+          "score": 0.818
+        }
+      ]
+    },
+    {
+      "disease_id": "MONDO_0005101",
+      "name": "ulcerative colitis",
+      "score": 0.628,
+      "therapeutic_areas": [
+        "immune system disorder",
+        "genetic, familial or congenital disease"
+      ],
+      "evidence": [
+        {
+          "type": "clinical",
+          "score": 0.994
+        },
+        {
+          "type": "literature",
+          "score": 0.673
+        },
+        {
+          "type": "rna_expression",
+          "score": 0.216
+        }
+      ]
+    },
+    {
+      "disease_id": "HP_0002315",
+      "name": "Headache",
+      "score": 0.618,
+      "therapeutic_areas": [
+        "phenotype"
+      ],
+      "evidence": [
+        {
+          "type": "clinical",
+          "score": 0.996
+        },
+        {
+          "type": "literature",
+          "score": 0.425
+        }
+      ]
+    },
+    {
+      "disease_id": "MONDO_0005098",
+      "name": "stroke disorder",
+      "score": 0.613,
+      "therapeutic_areas": [
+        "nervous system disorder",
+        "cardiovascular disorder"
+      ],
+      "evidence": [
+        {
+          "type": "clinical",
+          "score": 0.97
+        },
+        {
+          "type": "literature",
+          "score": 0.762
+        }
+      ]
+    },
+    {
+      "disease_id": "HP_0100607",
+      "name": "Dysmenorrhea",
+      "score": 0.612,
+      "therapeutic_areas": [
+        "phenotype"
+      ],
+      "evidence": [
+        {
+          "type": "clinical",
+          "score": 0.998
+        },
+        {
+          "type": "literature",
+          "score": 0.198
+        }
+      ]
+    },
+    {
+      "disease_id": "HP_0012531",
+      "name": "Pain",
+      "score": 0.609,
+      "therapeutic_areas": [
+        "phenotype"
+      ],
+      "evidence": [
+        {
+          "type": "clinical",
+          "score": 0.999
+        },
+        {
+          "type": "literature",
+          "score": 0.062
+        }
+      ]
+    },
+    {
+      "disease_id": "HP_0001945",
+      "name": "Fever",
+      "score": 0.609,
+      "therapeutic_areas": [
+        "phenotype"
+      ],
+      "evidence": [
+        {
+          "type": "clinical",
+          "score": 0.994
+        },
+        {
+          "type": "literature",
+          "score": 0.167
+        }
+      ]
+    },
+    {
+      "disease_id": "MONDO_0005306",
+      "name": "ankylosing spondylitis",
+      "score": 0.609,
+      "therapeutic_areas": [
+        "immune system disorder",
+        "musculoskeletal or connective tissue disease"
+      ],
+      "evidence": [
+        {
+          "type": "clinical",
+          "score": 0.995
+        },
+        {
+          "type": "literature",
+          "score": 0.128
+        }
+      ]
+    },
+    {
+      "disease_id": "MONDO_0005068",
+      "name": "myocardial infarction",
+      "score": 0.608,
+      "therapeutic_areas": [
+        "cardiovascular disorder"
+      ],
+      "evidence": [
+        {
+          "type": "clinical",
+          "score": 0.976
+        },
+        {
+          "type": "literature",
+          "score": 0.484
+        }
+      ]
+    },
+    {
+      "disease_id": "MONDO_0011429",
+      "name": "juvenile idiopathic arthritis",
+      "score": 0.607,
+      "therapeutic_areas": [
+        "musculoskeletal or connective tissue disease",
+        "phenotype"
+      ],
+      "evidence": [
+        {
+          "type": "clinical",
+          "score": 0.997
+        },
+        {
+          "type": "literature",
+          "score": 0.047
+        }
+      ]
+    },
+    {
+      "disease_id": "MONDO_0005578",
+      "name": "arthritic joint disease",
+      "score": 0.607,
+      "therapeutic_areas": [
+        "musculoskeletal or connective tissue disease",
+        "phenotype"
+      ],
+      "evidence": [
+        {
+          "type": "clinical",
+          "score": 0.979
+        },
+        {
+          "type": "literature",
+          "score": 0.375
+        }
+      ]
+    },
+    {
+      "disease_id": "MONDO_0002258",
+      "name": "pharyngitis",
+      "score": 0.605,
+      "therapeutic_areas": [
+        "respiratory or thoracic disease"
+      ],
+      "evidence": [
+        {
+          "type": "clinical",
+          "score": 0.986
+        },
+        {
+          "type": "literature",
+          "score": 0.164
+        }
+      ]
+    }
+  ],
+  "network": {
+    "center": "PTGS2",
+    "uniprot_id": "P35354",
+    "partners": [
+      {
+        "symbol": "TP53",
+        "string_id": "9606.ENSP00000269305",
+        "score": 0.999,
+        "escore": 0.999,
+        "dscore": 0.0,
+        "tscore": 0.719,
+        "uniprot_id": "P04637"
+      },
+      {
+        "symbol": "CAV1",
+        "string_id": "9606.ENSP00000339191",
+        "score": 0.985,
+        "escore": 0.976,
+        "dscore": 0.0,
+        "tscore": 0.419,
+        "uniprot_id": "Q03135"
+      },
+      {
+        "symbol": "PTGES",
+        "string_id": "9606.ENSP00000342385",
+        "score": 0.982,
+        "escore": 0.0,
+        "dscore": 0.9,
+        "tscore": 0.814,
+        "uniprot_id": "O14684"
+      },
+      {
+        "symbol": "PTGIS",
+        "string_id": "9606.ENSP00000244043",
+        "score": 0.977,
+        "escore": 0.508,
+        "dscore": 0.9,
+        "tscore": 0.571,
+        "uniprot_id": "Q16647"
+      },
+      {
+        "symbol": "IL1B",
+        "string_id": "9606.ENSP00000263341",
+        "score": 0.977,
+        "escore": 0.0,
+        "dscore": 0.0,
+        "tscore": 0.93,
+        "uniprot_id": "P01584"
+      },
+      {
+        "symbol": "ALOX5",
+        "string_id": "9606.ENSP00000363512",
+        "score": 0.971,
+        "escore": 0.0,
+        "dscore": 0.9,
+        "tscore": 0.72,
+        "uniprot_id": "P09917"
+      },
+      {
+        "symbol": "PTGES2",
+        "string_id": "9606.ENSP00000345341",
+        "score": 0.962,
+        "escore": 0.0,
+        "dscore": 0.9,
+        "tscore": 0.645,
+        "uniprot_id": "Q9H7Z7"
+      },
+      {
+        "symbol": "PTGS1",
+        "string_id": "9606.ENSP00000354612",
+        "score": 0.962,
+        "escore": 0.457,
+        "dscore": 0.9,
+        "tscore": 0.183,
+        "uniprot_id": "P23219"
+      },
+      {
+        "symbol": "NFKB1",
+        "string_id": "9606.ENSP00000226574",
+        "score": 0.961,
+        "escore": 0.797,
+        "dscore": 0.0,
+        "tscore": 0.803,
+        "uniprot_id": "P19838"
+      },
+      {
+        "symbol": "IL6",
+        "string_id": "9606.ENSP00000385675",
+        "score": 0.959,
+        "escore": 0.0,
+        "dscore": 0.0,
+        "tscore": 0.928,
+        "uniprot_id": "P05231"
+      },
+      {
+        "symbol": "ALOX15",
+        "string_id": "9606.ENSP00000293761",
+        "score": 0.958,
+        "escore": 0.044,
+        "dscore": 0.9,
+        "tscore": 0.597,
+        "uniprot_id": "P16050"
+      },
+      {
+        "symbol": "PTGES3",
+        "string_id": "9606.ENSP00000482075",
+        "score": 0.952,
+        "escore": 0.0,
+        "dscore": 0.9,
+        "tscore": 0.531,
+        "uniprot_id": "Q15185"
+      },
+      {
+        "symbol": "STAT3",
+        "string_id": "9606.ENSP00000264657",
+        "score": 0.949,
+        "escore": 0.27,
+        "dscore": 0.75,
+        "tscore": 0.735,
+        "uniprot_id": "P40763"
+      },
+      {
+        "symbol": "CXCL8",
+        "string_id": "9606.ENSP00000306512",
+        "score": 0.948,
+        "escore": 0.0,
+        "dscore": 0.0,
+        "tscore": 0.838,
+        "uniprot_id": "P10145"
+      },
+      {
+        "symbol": "PLA2G4A",
+        "string_id": "9606.ENSP00000356436",
+        "score": 0.947,
+        "escore": 0.0,
+        "dscore": 0.65,
+        "tscore": 0.732,
+        "uniprot_id": "P47712"
+      },
+      {
+        "symbol": "CYP4F3",
+        "string_id": "9606.ENSP00000221307",
+        "score": 0.945,
+        "escore": 0.0,
+        "dscore": 0.9,
+        "tscore": 0.462,
+        "uniprot_id": "Q08477"
+      },
+      {
+        "symbol": "ALOX12",
+        "string_id": "9606.ENSP00000251535",
+        "score": 0.944,
+        "escore": 0.0,
+        "dscore": 0.9,
+        "tscore": 0.472,
+        "uniprot_id": "P18054"
+      },
+      {
+        "symbol": "PTGDS",
+        "string_id": "9606.ENSP00000360687",
+        "score": 0.943,
+        "escore": 0.0,
+        "dscore": 0.9,
+        "tscore": 0.441,
+        "uniprot_id": "P41222"
+      },
+      {
+        "symbol": "TBXAS1",
+        "string_id": "9606.ENSP00000389414",
+        "score": 0.943,
+        "escore": 0.0,
+        "dscore": 0.9,
+        "tscore": 0.441,
+        "uniprot_id": "P24557"
+      },
+      {
+        "symbol": "CYP2C8",
+        "string_id": "9606.ENSP00000360317",
+        "score": 0.942,
+        "escore": 0.0,
+        "dscore": 0.9,
+        "tscore": 0.446,
+        "uniprot_id": "P10632"
+      },
+      {
+        "symbol": "CYP4F8",
+        "string_id": "9606.ENSP00000477567",
+        "score": 0.942,
+        "escore": 0.0,
+        "dscore": 0.9,
+        "tscore": 0.431,
+        "uniprot_id": "P98187"
+      },
+      {
+        "symbol": "CYP2E1",
+        "string_id": "9606.ENSP00000440689",
+        "score": 0.941,
+        "escore": 0.0,
+        "dscore": 0.9,
+        "tscore": 0.436,
+        "uniprot_id": "P05181"
+      },
+      {
+        "symbol": "CYP4F2",
+        "string_id": "9606.ENSP00000221700",
+        "score": 0.94,
+        "escore": 0.0,
+        "dscore": 0.9,
+        "tscore": 0.432,
+        "uniprot_id": "P78329"
+      },
+      {
+        "symbol": "HPGDS",
+        "string_id": "9606.ENSP00000295256",
+        "score": 0.94,
+        "escore": 0.0,
+        "dscore": 0.9,
+        "tscore": 0.429,
+        "uniprot_id": "O60760"
+      },
+      {
+        "symbol": "ALOX15B",
+        "string_id": "9606.ENSP00000369530",
+        "score": 0.939,
+        "escore": 0.044,
+        "dscore": 0.9,
+        "tscore": 0.394,
+        "uniprot_id": "O15296"
+      },
+      {
+        "symbol": "CYP2C9",
+        "string_id": "9606.ENSP00000260682",
+        "score": 0.933,
+        "escore": 0.0,
+        "dscore": 0.9,
+        "tscore": 0.36,
+        "uniprot_id": null
+      },
+      {
+        "symbol": "PRXL2B",
+        "string_id": "9606.ENSP00000413218",
+        "score": 0.928,
+        "escore": 0.0,
+        "dscore": 0.9,
+        "tscore": 0.317,
+        "uniprot_id": null
+      },
+      {
+        "symbol": "CYP2C19",
+        "string_id": "9606.ENSP00000360372",
+        "score": 0.927,
+        "escore": 0.0,
+        "dscore": 0.9,
+        "tscore": 0.296,
+        "uniprot_id": null
+      },
+      {
+        "symbol": "TNF",
+        "string_id": "9606.ENSP00000398698",
+        "score": 0.919,
+        "escore": 0.0,
+        "dscore": 0.0,
+        "tscore": 0.91,
+        "uniprot_id": null
+      },
+      {
+        "symbol": "CYP2J2",
+        "string_id": "9606.ENSP00000360247",
+        "score": 0.917,
+        "escore": 0.0,
+        "dscore": 0.9,
+        "tscore": 0.202,
+        "uniprot_id": null
+      },
+      {
+        "symbol": "ALOX12B",
+        "string_id": "9606.ENSP00000497784",
+        "score": 0.917,
+        "escore": 0.044,
+        "dscore": 0.9,
+        "tscore": 0.208,
+        "uniprot_id": null
+      },
+      {
+        "symbol": "CYP2B6",
+        "string_id": "9606.ENSP00000324648",
+        "score": 0.916,
+        "escore": 0.0,
+        "dscore": 0.9,
+        "tscore": 0.197,
+        "uniprot_id": null
+      },
+      {
+        "symbol": "RELA",
+        "string_id": "9606.ENSP00000384273",
+        "score": 0.912,
+        "escore": 0.791,
+        "dscore": 0.0,
+        "tscore": 0.586,
+        "uniprot_id": null
+      },
+      {
+        "symbol": "JUN",
+        "string_id": "9606.ENSP00000360266",
+        "score": 0.909,
+        "escore": 0.615,
+        "dscore": 0.0,
+        "tscore": 0.748,
+        "uniprot_id": null
+      },
+      {
+        "symbol": "CYP2U1",
+        "string_id": "9606.ENSP00000333212",
+        "score": 0.901,
+        "escore": 0.0,
+        "dscore": 0.9,
+        "tscore": 0.054,
+        "uniprot_id": null
+      },
+      {
+        "symbol": "EP300",
+        "string_id": "9606.ENSP00000263253",
+        "score": 0.897,
+        "escore": 0.803,
+        "dscore": 0.0,
+        "tscore": 0.493,
+        "uniprot_id": null
+      },
+      {
+        "symbol": "PLA2G10",
+        "string_id": "9606.ENSP00000393847",
+        "score": 0.88,
+        "escore": 0.0,
+        "dscore": 0.65,
+        "tscore": 0.672,
+        "uniprot_id": null
+      },
+      {
+        "symbol": "PLA2G2A",
+        "string_id": "9606.ENSP00000383364",
+        "score": 0.874,
+        "escore": 0.0,
+        "dscore": 0.65,
+        "tscore": 0.655,
+        "uniprot_id": null
+      },
+      {
+        "symbol": "NOS2",
+        "string_id": "9606.ENSP00000327251",
+        "score": 0.869,
+        "escore": 0.125,
+        "dscore": 0.0,
+        "tscore": 0.857,
+        "uniprot_id": null
+      },
+      {
+        "symbol": "FOS",
+        "string_id": "9606.ENSP00000306245",
+        "score": 0.864,
+        "escore": 0.523,
+        "dscore": 0.0,
+        "tscore": 0.674,
+        "uniprot_id": null
+      },
+      {
+        "symbol": "NFKBIA",
+        "string_id": "9606.ENSP00000216797",
+        "score": 0.853,
+        "escore": 0.069,
+        "dscore": 0.0,
+        "tscore": 0.834,
+        "uniprot_id": null
+      },
+      {
+        "symbol": "PTGER4",
+        "string_id": "9606.ENSP00000302846",
+        "score": 0.853,
+        "escore": 0.0,
+        "dscore": 0.0,
+        "tscore": 0.838,
+        "uniprot_id": null
+      },
+      {
+        "symbol": "CXCL1",
+        "string_id": "9606.ENSP00000379110",
+        "score": 0.851,
+        "escore": 0.0,
+        "dscore": 0.0,
+        "tscore": 0.722,
+        "uniprot_id": null
+      },
+      {
+        "symbol": "PPARG",
+        "string_id": "9606.ENSP00000287820",
+        "score": 0.849,
+        "escore": 0.452,
+        "dscore": 0.0,
+        "tscore": 0.735,
+        "uniprot_id": null
+      },
+      {
+        "symbol": "IL1A",
+        "string_id": "9606.ENSP00000263339",
+        "score": 0.836,
+        "escore": 0.0,
+        "dscore": 0.0,
+        "tscore": 0.767,
+        "uniprot_id": null
+      },
+      {
+        "symbol": "APC",
+        "string_id": "9606.ENSP00000257430",
+        "score": 0.832,
+        "escore": 0.754,
+        "dscore": 0.0,
+        "tscore": 0.346,
+        "uniprot_id": null
+      },
+      {
+        "symbol": "SUMO1",
+        "string_id": "9606.ENSP00000376077",
+        "score": 0.828,
+        "escore": 0.802,
+        "dscore": 0.0,
+        "tscore": 0.138,
+        "uniprot_id": null
+      },
+      {
+        "symbol": "CXCL2",
+        "string_id": "9606.ENSP00000427279",
+        "score": 0.827,
+        "escore": 0.0,
+        "dscore": 0.0,
+        "tscore": 0.675,
+        "uniprot_id": null
+      },
+      {
+        "symbol": "MAPK3",
+        "string_id": "9606.ENSP00000263025",
+        "score": 0.822,
+        "escore": 0.459,
+        "dscore": 0.0,
+        "tscore": 0.675,
+        "uniprot_id": null
+      },
+      {
+        "symbol": "IL4",
+        "string_id": "9606.ENSP00000231449",
+        "score": 0.82,
+        "escore": 0.426,
+        "dscore": 0.0,
+        "tscore": 0.693,
+        "uniprot_id": null
+      }
+    ]
+  },
+  "tag": "COX-2 Enzyme \u2022 Classic NSAID medicinal chemistry"
+}

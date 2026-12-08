@@ -1,0 +1,1234 @@
+{
+  "generated_at": "2026-12-08T11:58:16Z",
+  "overview": {
+    "uniprot_id": "Q9BYF1",
+    "entry_id": "ACE2_HUMAN",
+    "symbol": "ACE2",
+    "synonyms": [],
+    "name": "Angiotensin-converting enzyme 2",
+    "alt_names": [
+      "Angiotensin-converting enzyme homolog",
+      "Angiotensin-converting enzyme-related carboxypeptidase",
+      "Metalloprotease MPROT15"
+    ],
+    "organism": "Homo sapiens",
+    "length": 805,
+    "mass_da": 92463,
+    "function": "Essential counter-regulatory carboxypeptidase of the renin-angiotensin hormone system that is a critical regulator of blood volume, systemic vascular resistance, and thus cardiovascular homeostasis (PubMed:27217402). Converts angiotensin I to angiotensin 1-9, a nine-amino acid peptide with anti-hypertrophic effects in cardiomyocytes, and angiotensin II to angiotensin 1-7, which then acts as a beneficial vasodilator and anti-proliferation agent, counterbalancing the actions of the vasoconstrictor angiotensin II (PubMed:10924499, PubMed:10969042, PubMed:11815627, PubMed:14504186, PubMed:19021774). Also removes the C-terminal residue from three other vasoactive peptides, neurotensin, kinetensin, and des-Arg bradykinin, but is not active on bradykinin (PubMed:10969042, PubMed:11815627). Also cleaves other biological peptides, such as apelins (apelin-13, [Pyr1]apelin-13, apelin-17, apelin-36), casomorphins (beta-casomorphin-7, neocasomorphin) and dynorphin A with high efficiency (PubMed:11815627, PubMed:27217402, PubMed:28293165). In addition, ACE2 C-terminus is homologous to collectrin and is responsible for the trafficking of the neutral amino acid transporter SL6A19 to the plasma membrane of gut epithelial cells via direct interaction, regulating its expression on the cell surface and its catalytic activity (PubMed:18424768, PubMed:19185582) (Microbial infection) Acts as a receptor for human coronaviruses SARS-CoV and SARS-CoV-2, as well as human coronavirus NL63/HCoV-NL63",
+    "family": "Belongs to the peptidase M2 family",
+    "subcellular_locations": [
+      "Secreted",
+      "Cell membrane",
+      "Cytoplasm",
+      "Cell projection, cilium",
+      "Apical cell membrane"
+    ],
+    "ensembl_id": "ENSG00000130234",
+    "chembl_id": "CHEMBL3736",
+    "string_id": "9606.ENSP00000389326",
+    "pdb_count": 348,
+    "pdb_ids": [
+      "1R42",
+      "1R4L",
+      "28KD",
+      "2AJF",
+      "3D0G",
+      "3D0H",
+      "3D0I",
+      "3KBH",
+      "3SCI",
+      "3SCJ",
+      "3SCK",
+      "3SCL",
+      "6ACG",
+      "6ACJ",
+      "6ACK",
+      "6CS2",
+      "6LZG",
+      "6M0J",
+      "6M17",
+      "6M18",
+      "6M1D",
+      "6VW1",
+      "7A91",
+      "7A92",
+      "7A94",
+      "7A95",
+      "7A96",
+      "7A97",
+      "7A98",
+      "7BH9"
+    ],
+    "sites": [
+      {
+        "type": "Active site",
+        "start": 375,
+        "end": 375,
+        "description": "Proton acceptor",
+        "ligand": ""
+      },
+      {
+        "type": "Active site",
+        "start": 505,
+        "end": 505,
+        "description": "Proton donor",
+        "ligand": ""
+      },
+      {
+        "type": "Binding site",
+        "start": 169,
+        "end": 169,
+        "description": "",
+        "ligand": "chloride"
+      },
+      {
+        "type": "Binding site",
+        "start": 273,
+        "end": 273,
+        "description": "",
+        "ligand": "substrate"
+      },
+      {
+        "type": "Binding site",
+        "start": 345,
+        "end": 346,
+        "description": "",
+        "ligand": "substrate"
+      },
+      {
+        "type": "Binding site",
+        "start": 374,
+        "end": 374,
+        "description": "",
+        "ligand": "Zn(2+)"
+      },
+      {
+        "type": "Binding site",
+        "start": 378,
+        "end": 378,
+        "description": "",
+        "ligand": "Zn(2+)"
+      },
+      {
+        "type": "Binding site",
+        "start": 402,
+        "end": 402,
+        "description": "",
+        "ligand": "Zn(2+)"
+      },
+      {
+        "type": "Binding site",
+        "start": 477,
+        "end": 477,
+        "description": "",
+        "ligand": "chloride"
+      },
+      {
+        "type": "Binding site",
+        "start": 481,
+        "end": 481,
+        "description": "",
+        "ligand": "chloride"
+      },
+      {
+        "type": "Binding site",
+        "start": 515,
+        "end": 515,
+        "description": "",
+        "ligand": "substrate"
+      }
+    ],
+    "domains": [
+      {
+        "type": "Transmembrane",
+        "start": 741,
+        "end": 761,
+        "description": "Helical"
+      },
+      {
+        "type": "Domain",
+        "start": 19,
+        "end": 607,
+        "description": "Peptidase M2"
+      },
+      {
+        "type": "Domain",
+        "start": 614,
+        "end": 805,
+        "description": "Collectrin-like"
+      },
+      {
+        "type": "Region",
+        "start": 30,
+        "end": 41,
+        "description": "Interaction with SARS-CoV spike glycoprotein"
+      },
+      {
+        "type": "Region",
+        "start": 82,
+        "end": 84,
+        "description": "Interaction with SARS-CoV spike glycoprotein"
+      },
+      {
+        "type": "Region",
+        "start": 353,
+        "end": 357,
+        "description": "Interaction with SARS-CoV spike glycoprotein"
+      },
+      {
+        "type": "Region",
+        "start": 652,
+        "end": 659,
+        "description": "Essential for cleavage by ADAM17"
+      },
+      {
+        "type": "Region",
+        "start": 697,
+        "end": 716,
+        "description": "Essential for cleavage by TMPRSS11D and TMPRSS2"
+      },
+      {
+        "type": "Region",
+        "start": 772,
+        "end": 805,
+        "description": "Disordered"
+      }
+    ]
+  },
+  "structures": [
+    {
+      "pdb_id": "1R42",
+      "title": "Native Human Angiotensin Converting Enzyme-Related Carboxypeptidase (ACE2)",
+      "method": "X-ray",
+      "resolution": 2.2,
+      "release_date": "2004-02-03",
+      "ligands": [],
+      "cif_url": "https://files.rcsb.org/download/1R42.cif"
+    },
+    {
+      "pdb_id": "3D0G",
+      "title": "Crystal structure of spike protein receptor-binding domain from the 2002-2003 SARS coronavirus human strain complexed with human-civet chimeric receptor ACE2",
+      "method": "X-ray",
+      "resolution": 2.8,
+      "release_date": "2008-07-08",
+      "ligands": [
+        {
+          "comp_id": "NDG",
+          "name": "2-acetamido-2-deoxy-alpha-D-glucopyranose",
+          "formula": "C8 H15 N O6",
+          "mw": 221.208,
+          "smiles": "CC(=O)N[C@@H]1[C@H]([C@@H]([C@H](O[C@@H]1O)CO)O)O",
+          "inchikey": "OVRNDRQMDRJTHS-PVFLNQBWSA-N"
+        }
+      ],
+      "cif_url": "https://files.rcsb.org/download/3D0G.cif"
+    },
+    {
+      "pdb_id": "3D0I",
+      "title": "Crystal structure of spike protein receptor-binding domain from the 2005-2006 SARS coronavirus civet strain complexed with human-civet chimeric receptor ACE2",
+      "method": "X-ray",
+      "resolution": 2.9,
+      "release_date": "2008-07-08",
+      "ligands": [
+        {
+          "comp_id": "NDG",
+          "name": "2-acetamido-2-deoxy-alpha-D-glucopyranose",
+          "formula": "C8 H15 N O6",
+          "mw": 221.208,
+          "smiles": "CC(=O)N[C@@H]1[C@H]([C@@H]([C@H](O[C@@H]1O)CO)O)O",
+          "inchikey": "OVRNDRQMDRJTHS-PVFLNQBWSA-N"
+        }
+      ],
+      "cif_url": "https://files.rcsb.org/download/3D0I.cif"
+    },
+    {
+      "pdb_id": "1R4L",
+      "title": "Inhibitor Bound Human Angiotensin Converting Enzyme-Related Carboxypeptidase (ACE2)",
+      "method": "X-ray",
+      "resolution": 3.0,
+      "release_date": "2004-02-03",
+      "ligands": [
+        {
+          "comp_id": "XX5",
+          "name": "(S,S)-2-{1-CARBOXY-2-[3-(3,5-DICHLORO-BENZYL)-3H-IMIDAZOL-4-YL]-ETHYLAMINO}-4-METHYL-PENTANOIC ACID",
+          "formula": "C19 H23 Cl2 N3 O4",
+          "mw": 428.31,
+          "smiles": "CC(C)C[C@@H](C(=O)O)N[C@@H](Cc1cncn1Cc2cc(cc(c2)Cl)Cl)C(=O)O",
+          "inchikey": "NTCCRGGIJNDEAB-IRXDYDNUSA-N"
+        }
+      ],
+      "cif_url": "https://files.rcsb.org/download/1R4L.cif"
+    },
+    {
+      "pdb_id": "3D0H",
+      "title": "Crystal structure of spike protein receptor-binding domain from the 2002-2003 SARS coronavirus civet strain complexed with human-civet chimeric receptor ACE2",
+      "method": "X-ray",
+      "resolution": 3.1,
+      "release_date": "2008-07-08",
+      "ligands": [
+        {
+          "comp_id": "NDG",
+          "name": "2-acetamido-2-deoxy-alpha-D-glucopyranose",
+          "formula": "C8 H15 N O6",
+          "mw": 221.208,
+          "smiles": "CC(=O)N[C@@H]1[C@H]([C@@H]([C@H](O[C@@H]1O)CO)O)O",
+          "inchikey": "OVRNDRQMDRJTHS-PVFLNQBWSA-N"
+        }
+      ],
+      "cif_url": "https://files.rcsb.org/download/3D0H.cif"
+    },
+    {
+      "pdb_id": "28KD",
+      "title": "ACE2 extracellular domain in complex with the macrocyclic peptide GR3.1.2",
+      "method": "X-ray",
+      "resolution": 2.02,
+      "release_date": "2026-04-08",
+      "ligands": [],
+      "cif_url": "https://files.rcsb.org/download/28KD.cif"
+    },
+    {
+      "pdb_id": "6M0J",
+      "title": "Crystal structure of SARS-CoV-2 spike receptor-binding domain bound with ACE2",
+      "method": "X-ray",
+      "resolution": 2.45,
+      "release_date": "2020-03-18",
+      "ligands": [],
+      "cif_url": "https://files.rcsb.org/download/6M0J.cif"
+    },
+    {
+      "pdb_id": "6LZG",
+      "title": "Structure of novel coronavirus spike receptor-binding domain complexed with its receptor ACE2",
+      "method": "X-ray",
+      "resolution": 2.5,
+      "release_date": "2020-03-18",
+      "ligands": [],
+      "cif_url": "https://files.rcsb.org/download/6LZG.cif"
+    },
+    {
+      "pdb_id": "2AJF",
+      "title": "Structure of SARS coronavirus spike receptor-binding domain complexed with its receptor",
+      "method": "X-ray",
+      "resolution": 2.9,
+      "release_date": "2005-09-20",
+      "ligands": [],
+      "cif_url": "https://files.rcsb.org/download/2AJF.cif"
+    },
+    {
+      "pdb_id": "3SCI",
+      "title": "Crystal structure of spike protein receptor-binding domain from a predicted SARS coronavirus human strain complexed with human receptor ACE2",
+      "method": "X-ray",
+      "resolution": 2.9,
+      "release_date": "2012-02-08",
+      "ligands": [],
+      "cif_url": "https://files.rcsb.org/download/3SCI.cif"
+    },
+    {
+      "pdb_id": "3SCJ",
+      "title": "Crystal structure of spike protein receptor-binding domain from a predicted SARS coronavirus civet strain complexed with human receptor ACE2",
+      "method": "X-ray",
+      "resolution": 3.0,
+      "release_date": "2012-02-08",
+      "ligands": [],
+      "cif_url": "https://files.rcsb.org/download/3SCJ.cif"
+    },
+    {
+      "pdb_id": "3SCK",
+      "title": "Crystal structure of spike protein receptor-binding domain from a predicted SARS coronavirus civet strain complexed with human-civet chimeric receptor ACE2",
+      "method": "X-ray",
+      "resolution": 3.0,
+      "release_date": "2012-02-08",
+      "ligands": [],
+      "cif_url": "https://files.rcsb.org/download/3SCK.cif"
+    },
+    {
+      "pdb_id": "3SCL",
+      "title": "Crystal structure of spike protein receptor-binding domain from SARS coronavirus epidemic strain complexed with human-civet chimeric receptor ACE2",
+      "method": "X-ray",
+      "resolution": 3.0,
+      "release_date": "2012-02-08",
+      "ligands": [],
+      "cif_url": "https://files.rcsb.org/download/3SCL.cif"
+    },
+    {
+      "pdb_id": "3KBH",
+      "title": "Crystal structure of NL63 respiratory coronavirus receptor-binding domain complexed with its human receptor",
+      "method": "X-ray",
+      "resolution": 3.31,
+      "release_date": "2009-12-15",
+      "ligands": [],
+      "cif_url": "https://files.rcsb.org/download/3KBH.cif"
+    },
+    {
+      "pdb_id": "6ACJ",
+      "title": "Trypsin-cleaved and low pH-treated SARS-CoV spike glycoprotein and ACE2 complex, ACE2-bound conformation 2",
+      "method": "EM",
+      "resolution": 4.2,
+      "release_date": "2018-08-08",
+      "ligands": [],
+      "cif_url": "https://files.rcsb.org/download/6ACJ.cif"
+    },
+    {
+      "pdb_id": "6CS2",
+      "title": "SARS Spike Glycoprotein - human ACE2 complex, Stabilized variant, all ACE2-bound particles",
+      "method": "EM",
+      "resolution": 4.4,
+      "release_date": "2018-04-11",
+      "ligands": [],
+      "cif_url": "https://files.rcsb.org/download/6CS2.cif"
+    },
+    {
+      "pdb_id": "6ACK",
+      "title": "Trypsin-cleaved and low pH-treated SARS-CoV spike glycoprotein and ACE2 complex, ACE2-bound conformation 3",
+      "method": "EM",
+      "resolution": 4.5,
+      "release_date": "2018-08-08",
+      "ligands": [],
+      "cif_url": "https://files.rcsb.org/download/6ACK.cif"
+    },
+    {
+      "pdb_id": "6ACG",
+      "title": "Trypsin-cleaved and low pH-treated SARS-CoV spike glycoprotein and ACE2 complex, ACE2-bound conformation 1",
+      "method": "EM",
+      "resolution": 5.4,
+      "release_date": "2018-08-08",
+      "ligands": [],
+      "cif_url": "https://files.rcsb.org/download/6ACG.cif"
+    }
+  ],
+  "alphafold": {
+    "entry_id": "AF-Q9BYF1-F1",
+    "latest_version": 6,
+    "cif_url": "https://alphafold.ebi.ac.uk/files/AF-Q9BYF1-F1-model_v6.cif",
+    "pdb_url": "https://alphafold.ebi.ac.uk/files/AF-Q9BYF1-F1-model_v6.pdb",
+    "pae_image_url": "https://alphafold.ebi.ac.uk/files/AF-Q9BYF1-F1-predicted_aligned_error_v6.png",
+    "global_plddt": 90.69,
+    "model_created_date": "2025-08-01T00:00:00Z"
+  },
+  "drugs": [
+    {
+      "chembl_id": "PDB:NDG",
+      "name": "2-acetamido-2-deoxy-alpha-D-glucopyranose",
+      "molecule_type": "Small molecule",
+      "mechanism": "Co-crystallized PDB Ligand (3D0G)",
+      "action_type": "INHIBITOR",
+      "max_phase": 0,
+      "smiles": "CC(=O)N[C@@H]1[C@H]([C@@H]([C@H](O[C@@H]1O)CO)O)O",
+      "inchikey": "OVRNDRQMDRJTHS-PVFLNQBWSA-N",
+      "formula": "C8H15NO6",
+      "mw": 221.21,
+      "alogp": -1.7,
+      "hbd": 5,
+      "hba": 6,
+      "psa": 119.0,
+      "rtb": 2,
+      "pubchem_cid": 82313,
+      "source_type": "RCSB PDB Ligand + PubChem",
+      "pchembl": null,
+      "lipinski": {
+        "passes": true,
+        "violations": 0,
+        "checks": [
+          {
+            "rule": "MW <= 500 Da",
+            "value": 221.21,
+            "pass": true,
+            "unit": "Da"
+          },
+          {
+            "rule": "LogP <= 5",
+            "value": -1.7,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Donors <= 5",
+            "value": 5.0,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Acceptors <= 10",
+            "value": 6.0,
+            "pass": true,
+            "unit": ""
+          }
+        ],
+        "veber_passes": true
+      }
+    },
+    {
+      "chembl_id": "PDB:XX5",
+      "name": "(S,S)-2-{1-CARBOXY-2-[3-(3,5-DICHLORO-BENZYL)-3H-IMIDAZOL-4-YL]-ETHYLAMINO}-4-METHYL-PENTANOIC ACID",
+      "molecule_type": "Small molecule",
+      "mechanism": "Co-crystallized PDB Ligand (1R4L)",
+      "action_type": "INHIBITOR",
+      "max_phase": 0,
+      "smiles": "CC(C)C[C@@H](C(=O)O)N[C@@H](Cc1cncn1Cc2cc(cc(c2)Cl)Cl)C(=O)O",
+      "inchikey": "NTCCRGGIJNDEAB-IRXDYDNUSA-N",
+      "formula": "C19H23Cl2N3O4",
+      "mw": 428.3,
+      "alogp": 1.4,
+      "hbd": 3,
+      "hba": 6,
+      "psa": 104.0,
+      "rtb": 10,
+      "pubchem_cid": 448281,
+      "source_type": "RCSB PDB Ligand + PubChem",
+      "pchembl": null,
+      "lipinski": {
+        "passes": true,
+        "violations": 0,
+        "checks": [
+          {
+            "rule": "MW <= 500 Da",
+            "value": 428.3,
+            "pass": true,
+            "unit": "Da"
+          },
+          {
+            "rule": "LogP <= 5",
+            "value": 1.4,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Donors <= 5",
+            "value": 3.0,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Acceptors <= 10",
+            "value": 6.0,
+            "pass": true,
+            "unit": ""
+          }
+        ],
+        "veber_passes": true
+      }
+    }
+  ],
+  "drug_source_mode": "pdb_ligands",
+  "diseases": [
+    {
+      "disease_id": "MONDO_0100096",
+      "name": "COVID-19",
+      "score": 0.684,
+      "therapeutic_areas": [
+        "infectious disease"
+      ],
+      "evidence": [
+        {
+          "type": "literature",
+          "score": 0.994
+        },
+        {
+          "type": "affected_pathway",
+          "score": 0.936
+        },
+        {
+          "type": "genetic_association",
+          "score": 0.668
+        }
+      ]
+    },
+    {
+      "disease_id": "MONDO_0005091",
+      "name": "severe acute respiratory syndrome",
+      "score": 0.556,
+      "therapeutic_areas": [
+        "respiratory or thoracic disease",
+        "infectious disease"
+      ],
+      "evidence": [
+        {
+          "type": "affected_pathway",
+          "score": 0.865
+        },
+        {
+          "type": "literature",
+          "score": 0.769
+        },
+        {
+          "type": "animal_model",
+          "score": 0.499
+        }
+      ]
+    },
+    {
+      "disease_id": "MONDO_0005559",
+      "name": "neurodegenerative disease",
+      "score": 0.422,
+      "therapeutic_areas": [
+        "nervous system disorder"
+      ],
+      "evidence": [
+        {
+          "type": "affected_pathway",
+          "score": 0.682
+        },
+        {
+          "type": "literature",
+          "score": 0.236
+        }
+      ]
+    },
+    {
+      "disease_id": "MONDO_0004975",
+      "name": "Alzheimer disease",
+      "score": 0.209,
+      "therapeutic_areas": [
+        "psychiatric disorder",
+        "nervous system disorder"
+      ],
+      "evidence": [
+        {
+          "type": "literature",
+          "score": 0.95
+        },
+        {
+          "type": "affected_pathway",
+          "score": 0.296
+        }
+      ]
+    },
+    {
+      "disease_id": "MONDO_0005180",
+      "name": "Parkinson disease",
+      "score": 0.206,
+      "therapeutic_areas": [
+        "nervous system disorder",
+        "genetic, familial or congenital disease"
+      ],
+      "evidence": [
+        {
+          "type": "literature",
+          "score": 0.877
+        },
+        {
+          "type": "affected_pathway",
+          "score": 0.296
+        }
+      ]
+    },
+    {
+      "disease_id": "MONDO_0002561",
+      "name": "lysosomal storage disease",
+      "score": 0.18,
+      "therapeutic_areas": [
+        "genetic, familial or congenital disease",
+        "nutritional or metabolic disease"
+      ],
+      "evidence": [
+        {
+          "type": "affected_pathway",
+          "score": 0.296
+        }
+      ]
+    },
+    {
+      "disease_id": "MONDO_0000568",
+      "name": "autoimmune disorder of central nervous system",
+      "score": 0.14,
+      "therapeutic_areas": [
+        "nervous system disorder",
+        "immune system disorder"
+      ],
+      "evidence": [
+        {
+          "type": "affected_pathway",
+          "score": 0.231
+        }
+      ]
+    },
+    {
+      "disease_id": "MONDO_0005138",
+      "name": "lung carcinoma",
+      "score": 0.126,
+      "therapeutic_areas": [
+        "respiratory or thoracic disease",
+        "cancer or benign tumor"
+      ],
+      "evidence": [
+        {
+          "type": "literature",
+          "score": 0.914
+        },
+        {
+          "type": "animal_model",
+          "score": 0.484
+        }
+      ]
+    },
+    {
+      "disease_id": "MONDO_0008903",
+      "name": "lung cancer",
+      "score": 0.126,
+      "therapeutic_areas": [
+        "respiratory or thoracic disease",
+        "cancer or benign tumor"
+      ],
+      "evidence": [
+        {
+          "type": "literature",
+          "score": 0.913
+        },
+        {
+          "type": "animal_model",
+          "score": 0.484
+        }
+      ]
+    },
+    {
+      "disease_id": "MONDO_0005045",
+      "name": "hypertrophic cardiomyopathy",
+      "score": 0.123,
+      "therapeutic_areas": [
+        "cardiovascular disorder",
+        "musculoskeletal or connective tissue disease"
+      ],
+      "evidence": [
+        {
+          "type": "literature",
+          "score": 0.834
+        },
+        {
+          "type": "animal_model",
+          "score": 0.706
+        }
+      ]
+    },
+    {
+      "disease_id": "MONDO_0015924",
+      "name": "pulmonary arterial hypertension",
+      "score": 0.122,
+      "therapeutic_areas": [
+        "cardiovascular disorder",
+        "phenotype"
+      ],
+      "evidence": [
+        {
+          "type": "literature",
+          "score": 0.874
+        },
+        {
+          "type": "animal_model",
+          "score": 0.508
+        }
+      ]
+    },
+    {
+      "disease_id": "EFO_0000544",
+      "name": "infection",
+      "score": 0.12,
+      "therapeutic_areas": [
+        "biological_process"
+      ],
+      "evidence": [
+        {
+          "type": "literature",
+          "score": 0.986
+        }
+      ]
+    },
+    {
+      "disease_id": "MONDO_0005070",
+      "name": "neoplasm",
+      "score": 0.118,
+      "therapeutic_areas": [
+        "cancer or benign tumor"
+      ],
+      "evidence": [
+        {
+          "type": "literature",
+          "score": 0.974
+        }
+      ]
+    },
+    {
+      "disease_id": "MONDO_0004992",
+      "name": "cancer",
+      "score": 0.117,
+      "therapeutic_areas": [
+        "cancer or benign tumor"
+      ],
+      "evidence": [
+        {
+          "type": "literature",
+          "score": 0.962
+        }
+      ]
+    },
+    {
+      "disease_id": "MONDO_0005002",
+      "name": "chronic obstructive pulmonary disease",
+      "score": 0.115,
+      "therapeutic_areas": [
+        "respiratory or thoracic disease"
+      ],
+      "evidence": [
+        {
+          "type": "literature",
+          "score": 0.948
+        }
+      ]
+    }
+  ],
+  "network": {
+    "center": "ACE2",
+    "uniprot_id": "Q9BYF1",
+    "partners": [
+      {
+        "symbol": "SLC6A19",
+        "string_id": "9606.ENSP00000305302",
+        "score": 0.999,
+        "escore": 0.999,
+        "dscore": 0.0,
+        "tscore": 0.75,
+        "uniprot_id": "Q695T7"
+      },
+      {
+        "symbol": "AGT",
+        "string_id": "9606.ENSP00000355627",
+        "score": 0.999,
+        "escore": 0.976,
+        "dscore": 0.75,
+        "tscore": 0.939,
+        "uniprot_id": "P01019"
+      },
+      {
+        "symbol": "REN",
+        "string_id": "9606.ENSP00000272190",
+        "score": 0.995,
+        "escore": 0.0,
+        "dscore": 0.9,
+        "tscore": 0.958,
+        "uniprot_id": "P00797"
+      },
+      {
+        "symbol": "TMPRSS2",
+        "string_id": "9606.ENSP00000381588",
+        "score": 0.995,
+        "escore": 0.918,
+        "dscore": 0.0,
+        "tscore": 0.949,
+        "uniprot_id": "O15393"
+      },
+      {
+        "symbol": "AGTR1",
+        "string_id": "9606.ENSP00000398832",
+        "score": 0.992,
+        "escore": 0.911,
+        "dscore": 0.0,
+        "tscore": 0.916,
+        "uniprot_id": "P30556"
+      },
+      {
+        "symbol": "SLC6A20",
+        "string_id": "9606.ENSP00000346298",
+        "score": 0.989,
+        "escore": 0.971,
+        "dscore": 0.0,
+        "tscore": 0.618,
+        "uniprot_id": "Q9NP91"
+      },
+      {
+        "symbol": "KNG1",
+        "string_id": "9606.ENSP00000493985",
+        "score": 0.988,
+        "escore": 0.918,
+        "dscore": 0.0,
+        "tscore": 0.867,
+        "uniprot_id": "P01042"
+      },
+      {
+        "symbol": "DPP4",
+        "string_id": "9606.ENSP00000353731",
+        "score": 0.985,
+        "escore": 0.0,
+        "dscore": 0.9,
+        "tscore": 0.853,
+        "uniprot_id": "P27487"
+      },
+      {
+        "symbol": "ACE",
+        "string_id": "9606.ENSP00000290866",
+        "score": 0.977,
+        "escore": 0.0,
+        "dscore": 0.9,
+        "tscore": 0.741,
+        "uniprot_id": "P12821"
+      },
+      {
+        "symbol": "MME",
+        "string_id": "9606.ENSP00000418525",
+        "score": 0.966,
+        "escore": 0.0,
+        "dscore": 0.9,
+        "tscore": 0.659,
+        "uniprot_id": "P08473"
+      },
+      {
+        "symbol": "CMA1",
+        "string_id": "9606.ENSP00000250378",
+        "score": 0.961,
+        "escore": 0.0,
+        "dscore": 0.9,
+        "tscore": 0.631,
+        "uniprot_id": "P23946"
+      },
+      {
+        "symbol": "AGTR2",
+        "string_id": "9606.ENSP00000360973",
+        "score": 0.959,
+        "escore": 0.51,
+        "dscore": 0.0,
+        "tscore": 0.917,
+        "uniprot_id": "P50052"
+      },
+      {
+        "symbol": "APOE",
+        "string_id": "9606.ENSP00000252486",
+        "score": 0.952,
+        "escore": 0.918,
+        "dscore": 0.0,
+        "tscore": 0.44,
+        "uniprot_id": "P02649"
+      },
+      {
+        "symbol": "MEP1A",
+        "string_id": "9606.ENSP00000230588",
+        "score": 0.949,
+        "escore": 0.0,
+        "dscore": 0.9,
+        "tscore": 0.41,
+        "uniprot_id": "Q16819"
+      },
+      {
+        "symbol": "PRCP",
+        "string_id": "9606.ENSP00000377055",
+        "score": 0.949,
+        "escore": 0.0,
+        "dscore": 0.9,
+        "tscore": 0.511,
+        "uniprot_id": "P42785"
+      },
+      {
+        "symbol": "SNX27",
+        "string_id": "9606.ENSP00000400333",
+        "score": 0.949,
+        "escore": 0.933,
+        "dscore": 0.0,
+        "tscore": 0.281,
+        "uniprot_id": "Q96L92"
+      },
+      {
+        "symbol": "CLEC4M",
+        "string_id": "9606.ENSP00000316228",
+        "score": 0.943,
+        "escore": 0.456,
+        "dscore": 0.0,
+        "tscore": 0.901,
+        "uniprot_id": "Q9H2X3"
+      },
+      {
+        "symbol": "XPNPEP2",
+        "string_id": "9606.ENSP00000360147",
+        "score": 0.942,
+        "escore": 0.0,
+        "dscore": 0.9,
+        "tscore": 0.221,
+        "uniprot_id": "O43895"
+      },
+      {
+        "symbol": "MEP1B",
+        "string_id": "9606.ENSP00000269202",
+        "score": 0.937,
+        "escore": 0.0,
+        "dscore": 0.9,
+        "tscore": 0.315,
+        "uniprot_id": "Q16820"
+      },
+      {
+        "symbol": "CTSG",
+        "string_id": "9606.ENSP00000216336",
+        "score": 0.933,
+        "escore": 0.0,
+        "dscore": 0.9,
+        "tscore": 0.358,
+        "uniprot_id": "P08311"
+      },
+      {
+        "symbol": "HSPA5",
+        "string_id": "9606.ENSP00000324173",
+        "score": 0.926,
+        "escore": 0.842,
+        "dscore": 0.0,
+        "tscore": 0.552,
+        "uniprot_id": "P11021"
+      },
+      {
+        "symbol": "KLK1",
+        "string_id": "9606.ENSP00000301420",
+        "score": 0.923,
+        "escore": 0.0,
+        "dscore": 0.9,
+        "tscore": 0.263,
+        "uniprot_id": "P06870"
+      },
+      {
+        "symbol": "KLK2",
+        "string_id": "9606.ENSP00000313581",
+        "score": 0.918,
+        "escore": 0.0,
+        "dscore": 0.9,
+        "tscore": 0.219,
+        "uniprot_id": "P20151"
+      },
+      {
+        "symbol": "DEFA5",
+        "string_id": "9606.ENSP00000329890",
+        "score": 0.902,
+        "escore": 0.852,
+        "dscore": 0.0,
+        "tscore": 0.303,
+        "uniprot_id": "Q01523"
+      },
+      {
+        "symbol": "ADAM17",
+        "string_id": "9606.ENSP00000309968",
+        "score": 0.901,
+        "escore": 0.457,
+        "dscore": 0.0,
+        "tscore": 0.826,
+        "uniprot_id": "P78536"
+      },
+      {
+        "symbol": "VIM",
+        "string_id": "9606.ENSP00000446007",
+        "score": 0.896,
+        "escore": 0.884,
+        "dscore": 0.0,
+        "tscore": 0.146,
+        "uniprot_id": null
+      },
+      {
+        "symbol": "FURIN",
+        "string_id": "9606.ENSP00000483552",
+        "score": 0.896,
+        "escore": 0.0,
+        "dscore": 0.0,
+        "tscore": 0.896,
+        "uniprot_id": null
+      },
+      {
+        "symbol": "NTS",
+        "string_id": "9606.ENSP00000256010",
+        "score": 0.887,
+        "escore": 0.802,
+        "dscore": 0.0,
+        "tscore": 0.433,
+        "uniprot_id": null
+      },
+      {
+        "symbol": "AAMP",
+        "string_id": "9606.ENSP00000403343",
+        "score": 0.884,
+        "escore": 0.884,
+        "dscore": 0.0,
+        "tscore": 0.047,
+        "uniprot_id": null
+      },
+      {
+        "symbol": "PDZK1",
+        "string_id": "9606.ENSP00000342143",
+        "score": 0.871,
+        "escore": 0.828,
+        "dscore": 0.0,
+        "tscore": 0.18,
+        "uniprot_id": null
+      },
+      {
+        "symbol": "CFTR",
+        "string_id": "9606.ENSP00000003084",
+        "score": 0.867,
+        "escore": 0.802,
+        "dscore": 0.0,
+        "tscore": 0.316,
+        "uniprot_id": null
+      },
+      {
+        "symbol": "SFTPD",
+        "string_id": "9606.ENSP00000361366",
+        "score": 0.864,
+        "escore": 0.782,
+        "dscore": 0.0,
+        "tscore": 0.389,
+        "uniprot_id": null
+      },
+      {
+        "symbol": "IL6",
+        "string_id": "9606.ENSP00000385675",
+        "score": 0.858,
+        "escore": 0.0,
+        "dscore": 0.0,
+        "tscore": 0.858,
+        "uniprot_id": null
+      },
+      {
+        "symbol": "ANPEP",
+        "string_id": "9606.ENSP00000300060",
+        "score": 0.853,
+        "escore": 0.0,
+        "dscore": 0.0,
+        "tscore": 0.845,
+        "uniprot_id": null
+      },
+      {
+        "symbol": "SWI5",
+        "string_id": "9606.ENSP00000316609",
+        "score": 0.852,
+        "escore": 0.0,
+        "dscore": 0.0,
+        "tscore": 0.852,
+        "uniprot_id": null
+      },
+      {
+        "symbol": "SLC9A3R1",
+        "string_id": "9606.ENSP00000262613",
+        "score": 0.849,
+        "escore": 0.802,
+        "dscore": 0.0,
+        "tscore": 0.219,
+        "uniprot_id": null
+      },
+      {
+        "symbol": "ALB",
+        "string_id": "9606.ENSP00000295897",
+        "score": 0.841,
+        "escore": 0.457,
+        "dscore": 0.0,
+        "tscore": 0.713,
+        "uniprot_id": null
+      },
+      {
+        "symbol": "CD8A",
+        "string_id": "9606.ENSP00000386559",
+        "score": 0.84,
+        "escore": 0.457,
+        "dscore": 0.0,
+        "tscore": 0.719,
+        "uniprot_id": null
+      },
+      {
+        "symbol": "MAS1",
+        "string_id": "9606.ENSP00000501180",
+        "score": 0.829,
+        "escore": 0.508,
+        "dscore": 0.0,
+        "tscore": 0.668,
+        "uniprot_id": null
+      },
+      {
+        "symbol": "CALM1",
+        "string_id": "9606.ENSP00000499717",
+        "score": 0.824,
+        "escore": 0.802,
+        "dscore": 0.0,
+        "tscore": 0.148,
+        "uniprot_id": null
+      },
+      {
+        "symbol": "CTSL",
+        "string_id": "9606.ENSP00000345344",
+        "score": 0.82,
+        "escore": 0.0,
+        "dscore": 0.0,
+        "tscore": 0.82,
+        "uniprot_id": null
+      },
+      {
+        "symbol": "DEFA1B",
+        "string_id": "9606.ENSP00000372136",
+        "score": 0.816,
+        "escore": 0.797,
+        "dscore": 0.0,
+        "tscore": 0.133,
+        "uniprot_id": null
+      },
+      {
+        "symbol": "TTR",
+        "string_id": "9606.ENSP00000237014",
+        "score": 0.813,
+        "escore": 0.0,
+        "dscore": 0.0,
+        "tscore": 0.799,
+        "uniprot_id": null
+      },
+      {
+        "symbol": "CRP",
+        "string_id": "9606.ENSP00000255030",
+        "score": 0.795,
+        "escore": 0.0,
+        "dscore": 0.0,
+        "tscore": 0.794,
+        "uniprot_id": null
+      },
+      {
+        "symbol": "TMPRSS11D",
+        "string_id": "9606.ENSP00000283916",
+        "score": 0.79,
+        "escore": 0.457,
+        "dscore": 0.0,
+        "tscore": 0.623,
+        "uniprot_id": null
+      },
+      {
+        "symbol": "BSG",
+        "string_id": "9606.ENSP00000333769",
+        "score": 0.782,
+        "escore": 0.058,
+        "dscore": 0.0,
+        "tscore": 0.779,
+        "uniprot_id": null
+      },
+      {
+        "symbol": "APLN",
+        "string_id": "9606.ENSP00000391800",
+        "score": 0.78,
+        "escore": 0.457,
+        "dscore": 0.0,
+        "tscore": 0.599,
+        "uniprot_id": null
+      },
+      {
+        "symbol": "MAS1L",
+        "string_id": "9606.ENSP00000366331",
+        "score": 0.772,
+        "escore": 0.0,
+        "dscore": 0.0,
+        "tscore": 0.772,
+        "uniprot_id": null
+      },
+      {
+        "symbol": "TNF",
+        "string_id": "9606.ENSP00000398698",
+        "score": 0.763,
+        "escore": 0.0,
+        "dscore": 0.0,
+        "tscore": 0.763,
+        "uniprot_id": null
+      },
+      {
+        "symbol": "CD4",
+        "string_id": "9606.ENSP00000011653",
+        "score": 0.758,
+        "escore": 0.0,
+        "dscore": 0.0,
+        "tscore": 0.758,
+        "uniprot_id": null
+      }
+    ]
+  },
+  "tag": "Metalloprotease \u2022 Bioactivity fallback example"
+}

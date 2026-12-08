@@ -1,0 +1,2785 @@
+{
+  "generated_at": "2026-12-08T11:59:07Z",
+  "overview": {
+    "uniprot_id": "P22303",
+    "entry_id": "ACES_HUMAN",
+    "symbol": "ACHE",
+    "synonyms": [],
+    "name": "Acetylcholinesterase",
+    "alt_names": [],
+    "organism": "Homo sapiens",
+    "length": 614,
+    "mass_da": 67796,
+    "function": "Hydrolyzes rapidly the acetylcholine neurotransmitter released into the synaptic cleft allowing to terminate the signal transduction at the neuromuscular junction. Role in neuronal apoptosis",
+    "family": "Belongs to the type-B carboxylesterase/lipase family",
+    "subcellular_locations": [
+      "Synapse",
+      "Secreted",
+      "Cell membrane",
+      "Nucleus"
+    ],
+    "ensembl_id": "ENSG00000087085",
+    "chembl_id": "CHEMBL220",
+    "string_id": "9606.ENSP00000303211",
+    "pdb_count": 79,
+    "pdb_ids": [
+      "1B41",
+      "1F8U",
+      "1VZJ",
+      "2X8B",
+      "3LII",
+      "4BDT",
+      "4EY4",
+      "4EY5",
+      "4EY6",
+      "4EY7",
+      "4EY8",
+      "4M0E",
+      "4M0F",
+      "4PQE",
+      "5FOQ",
+      "5FPQ",
+      "5HF5",
+      "5HF6",
+      "5HF8",
+      "5HF9",
+      "5HFA",
+      "5HQ3",
+      "6CQT",
+      "6CQU",
+      "6CQV",
+      "6CQW",
+      "6CQX",
+      "6CQY",
+      "6CQZ",
+      "6F25"
+    ],
+    "sites": [
+      {
+        "type": "Active site",
+        "start": 234,
+        "end": 234,
+        "description": "Acyl-ester intermediate",
+        "ligand": ""
+      },
+      {
+        "type": "Active site",
+        "start": 365,
+        "end": 365,
+        "description": "Charge relay system",
+        "ligand": ""
+      },
+      {
+        "type": "Active site",
+        "start": 478,
+        "end": 478,
+        "description": "Charge relay system",
+        "ligand": ""
+      },
+      {
+        "type": "Binding site",
+        "start": 117,
+        "end": 117,
+        "description": "",
+        "ligand": "galanthamine"
+      },
+      {
+        "type": "Binding site",
+        "start": 117,
+        "end": 117,
+        "description": "",
+        "ligand": "huperzine A"
+      },
+      {
+        "type": "Binding site",
+        "start": 153,
+        "end": 153,
+        "description": "",
+        "ligand": "huprine W"
+      },
+      {
+        "type": "Binding site",
+        "start": 164,
+        "end": 164,
+        "description": "",
+        "ligand": "huperzine A"
+      },
+      {
+        "type": "Binding site",
+        "start": 233,
+        "end": 234,
+        "description": "",
+        "ligand": "galanthamine"
+      },
+      {
+        "type": "Binding site",
+        "start": 234,
+        "end": 234,
+        "description": "",
+        "ligand": "huprine W"
+      },
+      {
+        "type": "Binding site",
+        "start": 368,
+        "end": 368,
+        "description": "",
+        "ligand": "galanthamine"
+      },
+      {
+        "type": "Binding site",
+        "start": 368,
+        "end": 368,
+        "description": "",
+        "ligand": "huperzine A"
+      },
+      {
+        "type": "Binding site",
+        "start": 470,
+        "end": 470,
+        "description": "",
+        "ligand": "huprine W"
+      },
+      {
+        "type": "Binding site",
+        "start": 478,
+        "end": 478,
+        "description": "",
+        "ligand": "huprine W"
+      }
+    ],
+    "domains": []
+  },
+  "structures": [
+    {
+      "pdb_id": "4EY7",
+      "title": "Crystal Structure of Recombinant Human Acetylcholinesterase in Complex with Donepezil",
+      "method": "X-ray",
+      "resolution": 2.35,
+      "release_date": "2012-10-17",
+      "ligands": [
+        {
+          "comp_id": "E20",
+          "name": "1-BENZYL-4-[(5,6-DIMETHOXY-1-INDANON-2-YL)METHYL]PIPERIDINE",
+          "formula": "C24 H29 N O3",
+          "mw": 379.492,
+          "smiles": "COc1cc2c(cc1OC)C(=O)[C@@H](C2)CC3CCN(CC3)Cc4ccccc4",
+          "inchikey": "ADEBPBSSDYVVLD-HXUWFJFHSA-N"
+        }
+      ],
+      "cif_url": "https://files.rcsb.org/download/4EY7.cif"
+    },
+    {
+      "pdb_id": "4M0E",
+      "title": "Structure of human acetylcholinesterase in complex with dihydrotanshinone I",
+      "method": "X-ray",
+      "resolution": 2.0,
+      "release_date": "2013-10-16",
+      "ligands": [
+        {
+          "comp_id": "1YL",
+          "name": "Dihydrotanshinone I",
+          "formula": "C18 H14 O3",
+          "mw": 278.302,
+          "smiles": "Cc1cccc2c1ccc3c2C(=O)C(=O)C4=C3OC[C@@H]4C",
+          "inchikey": "HARGZZNYNSYSGJ-JTQLQIEISA-N"
+        }
+      ],
+      "cif_url": "https://files.rcsb.org/download/4M0E.cif"
+    },
+    {
+      "pdb_id": "5HF5",
+      "title": "Crystal structure of human acetylcholinesterase in complex with paraoxon in the unaged state (predominant acyl loop conformation)",
+      "method": "X-ray",
+      "resolution": 2.15,
+      "release_date": "2016-07-27",
+      "ligands": [
+        {
+          "comp_id": "PE8",
+          "name": "3,6,9,12,15,18,21-HEPTAOXATRICOSANE-1,23-DIOL",
+          "formula": "C16 H34 O9",
+          "mw": 370.436,
+          "smiles": "C(COCCOCCOCCOCCOCCOCCOCCO)O",
+          "inchikey": "GLZWNFNQMJAZGY-UHFFFAOYSA-N"
+        },
+        {
+          "comp_id": "DEP",
+          "name": "DIETHYL PHOSPHONATE",
+          "formula": "C4 H11 O3 P",
+          "mw": 138.102,
+          "smiles": "CCOP(=O)OCC",
+          "inchikey": "MJUJXFBTEFXVKU-UHFFFAOYSA-N"
+        }
+      ],
+      "cif_url": "https://files.rcsb.org/download/5HF5.cif"
+    },
+    {
+      "pdb_id": "4EY4",
+      "title": "Crystal Structure of Recombinant Human Acetylcholinesterase in the Apo state",
+      "method": "X-ray",
+      "resolution": 2.16,
+      "release_date": "2012-10-17",
+      "ligands": [
+        {
+          "comp_id": "PE8",
+          "name": "3,6,9,12,15,18,21-HEPTAOXATRICOSANE-1,23-DIOL",
+          "formula": "C16 H34 O9",
+          "mw": 370.436,
+          "smiles": "C(COCCOCCOCCOCCOCCOCCOCCO)O",
+          "inchikey": "GLZWNFNQMJAZGY-UHFFFAOYSA-N"
+        }
+      ],
+      "cif_url": "https://files.rcsb.org/download/4EY4.cif"
+    },
+    {
+      "pdb_id": "4EY5",
+      "title": "Crystal Structure of Recombinant Human Acetylcholinesterase in Complex with (-)-huperzine A",
+      "method": "X-ray",
+      "resolution": 2.3,
+      "release_date": "2012-10-17",
+      "ligands": [
+        {
+          "comp_id": "HUP",
+          "name": "Huperzine A",
+          "formula": "C15 H18 N2 O",
+          "mw": 242.316,
+          "smiles": "C/C=C/1\\[C@@H]2CC3=C([C@]1(CC(=C2)C)N)C=CC(=O)N3",
+          "inchikey": "ZRJBHWIHUMBLCN-YQEJDHNASA-N"
+        }
+      ],
+      "cif_url": "https://files.rcsb.org/download/4EY5.cif"
+    },
+    {
+      "pdb_id": "4M0F",
+      "title": "Structure of human acetylcholinesterase in complex with territrem B",
+      "method": "X-ray",
+      "resolution": 2.3,
+      "release_date": "2013-10-16",
+      "ligands": [
+        {
+          "comp_id": "1YK",
+          "name": "territrem B",
+          "formula": "C29 H34 O9",
+          "mw": 526.575,
+          "smiles": "C[C@@]12CC[C@@]3([C@@]([C@]1(CC4=C(O2)C=C(OC4=O)c5cc(c(c(c5)OC)OC)OC)O)(C(=O)C=CC3(C)C)C)O",
+          "inchikey": "PBXNNDFKPQPJBB-VJLHXPKFSA-N"
+        }
+      ],
+      "cif_url": "https://files.rcsb.org/download/4M0F.cif"
+    },
+    {
+      "pdb_id": "5FOQ",
+      "title": "Acetylcholinesterase in complex with C7653",
+      "method": "X-ray",
+      "resolution": 2.3,
+      "release_date": "2016-03-02",
+      "ligands": [
+        {
+          "comp_id": "GC8",
+          "name": "2-(2,4-dichlorophenoxy)-N-[4-(1-piperidinylmethyl)phenyl]acetamide",
+          "formula": "C20 H22 Cl2 N2 O2",
+          "mw": 393.307,
+          "smiles": "c1cc(ccc1CN2CCCCC2)NC(=O)COc3ccc(cc3Cl)Cl",
+          "inchikey": "KHNVQJDWUHRVDK-UHFFFAOYSA-N"
+        },
+        {
+          "comp_id": "P15",
+          "name": "2,5,8,11,14,17-HEXAOXANONADECAN-19-OL",
+          "formula": "C13 H28 O7",
+          "mw": 296.357,
+          "smiles": "COCCOCCOCCOCCOCCOCCO",
+          "inchikey": "FHHGCKHKTAJLOM-UHFFFAOYSA-N"
+        },
+        {
+          "comp_id": "PG0",
+          "name": "2-(2-METHOXYETHOXY)ETHANOL",
+          "formula": "C5 H12 O3",
+          "mw": 120.147,
+          "smiles": "COCCOCCO",
+          "inchikey": "SBASXUCJHJRPEV-UHFFFAOYSA-N"
+        }
+      ],
+      "cif_url": "https://files.rcsb.org/download/5FOQ.cif"
+    },
+    {
+      "pdb_id": "5HF6",
+      "title": "Crystal structure of human acetylcholinesterase in complex with paraoxon in the aged state",
+      "method": "X-ray",
+      "resolution": 2.3,
+      "release_date": "2016-06-22",
+      "ligands": [
+        {
+          "comp_id": "EFS",
+          "name": "ETHYL DIHYDROGEN PHOSPHATE",
+          "formula": "C2 H7 O4 P",
+          "mw": 126.048,
+          "smiles": "CCOP(=O)(O)O",
+          "inchikey": "ZJXZSIYSNXKHEA-UHFFFAOYSA-N"
+        }
+      ],
+      "cif_url": "https://files.rcsb.org/download/5HF6.cif"
+    },
+    {
+      "pdb_id": "4EY6",
+      "title": "Crystal Structure of Recombinant Human Acetylcholinesterase in Complex with (-)-galantamine",
+      "method": "X-ray",
+      "resolution": 2.4,
+      "release_date": "2012-10-17",
+      "ligands": [
+        {
+          "comp_id": "GNT",
+          "name": "(-)-GALANTHAMINE",
+          "formula": "C17 H21 N O3",
+          "mw": 287.354,
+          "smiles": "C[N@@]1CC[C@@]23C=C[C@@H](C[C@@H]2Oc4c3c(ccc4OC)C1)O",
+          "inchikey": "ASUTZQLVASHGKV-JDFRZJQESA-N"
+        },
+        {
+          "comp_id": "PE8",
+          "name": "3,6,9,12,15,18,21-HEPTAOXATRICOSANE-1,23-DIOL",
+          "formula": "C16 H34 O9",
+          "mw": 370.436,
+          "smiles": "C(COCCOCCOCCOCCOCCOCCOCCO)O",
+          "inchikey": "GLZWNFNQMJAZGY-UHFFFAOYSA-N"
+        }
+      ],
+      "cif_url": "https://files.rcsb.org/download/4EY6.cif"
+    },
+    {
+      "pdb_id": "5FPQ",
+      "title": "Structure of Homo sapiens acetylcholinesterase phosphonylated by sarin.",
+      "method": "X-ray",
+      "resolution": 2.4,
+      "release_date": "2016-05-11",
+      "ligands": [
+        {
+          "comp_id": "1PE",
+          "name": "PENTAETHYLENE GLYCOL",
+          "formula": "C10 H22 O6",
+          "mw": 238.278,
+          "smiles": "C(COCCOCCOCCOCCO)O",
+          "inchikey": "JLFNLZLINWHATN-UHFFFAOYSA-N"
+        }
+      ],
+      "cif_url": "https://files.rcsb.org/download/5FPQ.cif"
+    },
+    {
+      "pdb_id": "4BDT",
+      "title": "Human acetylcholinesterase in complex with huprine W and fasciculin 2",
+      "method": "X-ray",
+      "resolution": 3.1,
+      "release_date": "2013-05-29",
+      "ligands": [
+        {
+          "comp_id": "HUW",
+          "name": "HUPRINE W",
+          "formula": "C18 H19 Cl N2 O",
+          "mw": 314.809,
+          "smiles": "c1cc2c(cc1Cl)nc3c(c2N)[C@H]4C[C@@H](C3)C=C(C4)CCO",
+          "inchikey": "GAOPELPOAHCRBF-NWDGAFQWSA-N"
+        }
+      ],
+      "cif_url": "https://files.rcsb.org/download/4BDT.cif"
+    },
+    {
+      "pdb_id": "1VZJ",
+      "title": "Structure of the tetramerization domain of acetylcholinesterase: four-fold interaction of a WWW motif with a left-handed polyproline helix",
+      "method": "X-ray",
+      "resolution": 2.35,
+      "release_date": "2005-01-10",
+      "ligands": [],
+      "cif_url": "https://files.rcsb.org/download/1VZJ.cif"
+    },
+    {
+      "pdb_id": "4EY8",
+      "title": "Crystal structure of recombinant human acetylcholinesterase in complex with fasciculin-2",
+      "method": "X-ray",
+      "resolution": 2.6,
+      "release_date": "2012-10-17",
+      "ligands": [],
+      "cif_url": "https://files.rcsb.org/download/4EY8.cif"
+    },
+    {
+      "pdb_id": "1B41",
+      "title": "HUMAN ACETYLCHOLINESTERASE COMPLEXED WITH FASCICULIN-II, GLYCOSYLATED PROTEIN",
+      "method": "X-ray",
+      "resolution": 2.76,
+      "release_date": "2001-01-17",
+      "ligands": [],
+      "cif_url": "https://files.rcsb.org/download/1B41.cif"
+    },
+    {
+      "pdb_id": "1F8U",
+      "title": "CRYSTAL STRUCTURE OF MUTANT E202Q OF HUMAN ACETYLCHOLINESTERASE COMPLEXED WITH GREEN MAMBA VENOM PEPTIDE FASCICULIN-II",
+      "method": "X-ray",
+      "resolution": 2.9,
+      "release_date": "2001-01-17",
+      "ligands": [],
+      "cif_url": "https://files.rcsb.org/download/1F8U.cif"
+    },
+    {
+      "pdb_id": "4PQE",
+      "title": "Crystal Structure of Human Acetylcholinesterase",
+      "method": "X-ray",
+      "resolution": 2.9,
+      "release_date": "2015-04-08",
+      "ligands": [],
+      "cif_url": "https://files.rcsb.org/download/4PQE.cif"
+    },
+    {
+      "pdb_id": "2X8B",
+      "title": "Crystal structure of human acetylcholinesterase inhibited by aged tabun and complexed with fasciculin-II",
+      "method": "X-ray",
+      "resolution": 2.95,
+      "release_date": "2010-04-28",
+      "ligands": [],
+      "cif_url": "https://files.rcsb.org/download/2X8B.cif"
+    },
+    {
+      "pdb_id": "3LII",
+      "title": "Recombinant human acetylcholinesterase",
+      "method": "X-ray",
+      "resolution": 3.2,
+      "release_date": "2010-03-16",
+      "ligands": [],
+      "cif_url": "https://files.rcsb.org/download/3LII.cif"
+    }
+  ],
+  "alphafold": {
+    "entry_id": "AF-P22303-F1",
+    "latest_version": 6,
+    "cif_url": "https://alphafold.ebi.ac.uk/files/AF-P22303-F1-model_v6.cif",
+    "pdb_url": "https://alphafold.ebi.ac.uk/files/AF-P22303-F1-model_v6.pdb",
+    "pae_image_url": "https://alphafold.ebi.ac.uk/files/AF-P22303-F1-predicted_aligned_error_v6.png",
+    "global_plddt": 92.94,
+    "model_created_date": "2025-08-01T00:00:00Z"
+  },
+  "drugs": [
+    {
+      "chembl_id": "CHEMBL2107723",
+      "name": "ACOTIAMIDE",
+      "molecule_type": "Small molecule",
+      "mechanism": "Acetylcholinesterase inhibitor",
+      "action_type": "INHIBITOR",
+      "max_phase": 4.0,
+      "first_approval": null,
+      "synonyms": [],
+      "source_type": "Open Targets + PubChem",
+      "pchembl": null,
+      "smiles": "CC(C)N(CCNC(=O)C1=CSC(=N1)NC(=O)C2=CC(=C(C=C2O)OC)OC)C(C)C",
+      "inchikey": "TWHZNAUBXFZMCA-UHFFFAOYSA-N",
+      "formula": "C21H30N4O5S",
+      "mw": 450.6,
+      "alogp": 3.5,
+      "hbd": 3,
+      "hba": 8,
+      "psa": 141.0,
+      "rtb": 10,
+      "pubchem_cid": 5282338,
+      "lipinski": {
+        "passes": true,
+        "violations": 0,
+        "checks": [
+          {
+            "rule": "MW <= 500 Da",
+            "value": 450.6,
+            "pass": true,
+            "unit": "Da"
+          },
+          {
+            "rule": "LogP <= 5",
+            "value": 3.5,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Donors <= 5",
+            "value": 3.0,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Acceptors <= 10",
+            "value": 8.0,
+            "pass": true,
+            "unit": ""
+          }
+        ],
+        "veber_passes": false
+      }
+    },
+    {
+      "chembl_id": "CHEMBL2107308",
+      "name": "ACOTIAMIDE HYDROCHLORIDE",
+      "molecule_type": "Small molecule",
+      "mechanism": "Acetylcholinesterase inhibitor",
+      "action_type": "INHIBITOR",
+      "max_phase": 4.0,
+      "first_approval": null,
+      "synonyms": [],
+      "source_type": "Open Targets + PubChem",
+      "pchembl": null,
+      "smiles": "CC(C)N(CCNC(=O)C1=CSC(=N1)NC(=O)C2=CC(=C(C=C2O)OC)OC)C(C)C.O.O.O.Cl",
+      "inchikey": "NPTDXIXCQCFGKC-UHFFFAOYSA-N",
+      "formula": "C21H37ClN4O8S",
+      "mw": 541.1,
+      "alogp": null,
+      "hbd": 7,
+      "hba": 11,
+      "psa": 144.0,
+      "rtb": 10,
+      "pubchem_cid": 6918406,
+      "lipinski": {
+        "passes": false,
+        "violations": 3,
+        "checks": [
+          {
+            "rule": "MW <= 500 Da",
+            "value": 541.1,
+            "pass": false,
+            "unit": "Da"
+          },
+          {
+            "rule": "LogP <= 5",
+            "value": null,
+            "pass": null,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Donors <= 5",
+            "value": 7.0,
+            "pass": false,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Acceptors <= 10",
+            "value": 11.0,
+            "pass": false,
+            "unit": ""
+          }
+        ],
+        "veber_passes": false
+      }
+    },
+    {
+      "chembl_id": "CHEMBL1652",
+      "name": "AMBENONIUM",
+      "molecule_type": "Small molecule",
+      "mechanism": "Acetylcholinesterase inhibitor",
+      "action_type": "INHIBITOR",
+      "max_phase": 4.0,
+      "first_approval": null,
+      "synonyms": [],
+      "source_type": "Open Targets + PubChem",
+      "pchembl": null,
+      "smiles": "CC[N+](CC)(CCNC(=O)C(=O)NCC[N+](CC)(CC)CC1=CC=CC=C1Cl)CC2=CC=CC=C2Cl",
+      "inchikey": "OMHBPUNFVFNHJK-UHFFFAOYSA-P",
+      "formula": "C28H42Cl2N4O2+2",
+      "mw": 537.6,
+      "alogp": 5.1,
+      "hbd": 2,
+      "hba": 2,
+      "psa": 58.2,
+      "rtb": 14,
+      "pubchem_cid": 2131,
+      "lipinski": {
+        "passes": false,
+        "violations": 2,
+        "checks": [
+          {
+            "rule": "MW <= 500 Da",
+            "value": 537.6,
+            "pass": false,
+            "unit": "Da"
+          },
+          {
+            "rule": "LogP <= 5",
+            "value": 5.1,
+            "pass": false,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Donors <= 5",
+            "value": 2.0,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Acceptors <= 10",
+            "value": 2.0,
+            "pass": true,
+            "unit": ""
+          }
+        ],
+        "veber_passes": false
+      }
+    },
+    {
+      "chembl_id": "CHEMBL6068431",
+      "name": "BENZGALANTAMINE GLUCONATE",
+      "molecule_type": "Small molecule",
+      "mechanism": "Acetylcholinesterase inhibitor",
+      "action_type": "INHIBITOR",
+      "max_phase": 4.0,
+      "first_approval": null,
+      "synonyms": [],
+      "source_type": "Open Targets + PubChem",
+      "pchembl": null,
+      "smiles": "CN1CCC23C=CC(CC2OC4=C(C=CC(=C34)C1)OC)OC(=O)C5=CC=CC=C5.C(C(C(C(C(C(=O)O)O)O)O)O)O",
+      "inchikey": "YOMFDYFCNHSIAU-MXJKWOHVSA-N",
+      "formula": "C30H37NO11",
+      "mw": 587.6,
+      "alogp": null,
+      "hbd": 6,
+      "hba": 12,
+      "psa": 186.0,
+      "rtb": 9,
+      "pubchem_cid": 155491118,
+      "lipinski": {
+        "passes": false,
+        "violations": 3,
+        "checks": [
+          {
+            "rule": "MW <= 500 Da",
+            "value": 587.6,
+            "pass": false,
+            "unit": "Da"
+          },
+          {
+            "rule": "LogP <= 5",
+            "value": null,
+            "pass": null,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Donors <= 5",
+            "value": 6.0,
+            "pass": false,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Acceptors <= 10",
+            "value": 12.0,
+            "pass": false,
+            "unit": ""
+          }
+        ],
+        "veber_passes": false
+      }
+    },
+    {
+      "chembl_id": "CHEMBL1201229",
+      "name": "DEMECARIUM",
+      "molecule_type": "Small molecule",
+      "mechanism": "Acetylcholinesterase inhibitor",
+      "action_type": "INHIBITOR",
+      "max_phase": 4.0,
+      "first_approval": null,
+      "synonyms": [],
+      "source_type": "Open Targets + PubChem",
+      "pchembl": null,
+      "smiles": "CN(CCCCCCCCCCN(C)C(=O)OC1=CC=CC(=C1)[N+](C)(C)C)C(=O)OC2=CC=CC(=C2)[N+](C)(C)C",
+      "inchikey": "RWZVPVOZTJJMNU-UHFFFAOYSA-N",
+      "formula": "C32H52N4O4+2",
+      "mw": 556.8,
+      "alogp": 6.6,
+      "hbd": 0,
+      "hba": 4,
+      "psa": 59.1,
+      "rtb": 17,
+      "pubchem_cid": 5966,
+      "lipinski": {
+        "passes": false,
+        "violations": 2,
+        "checks": [
+          {
+            "rule": "MW <= 500 Da",
+            "value": 556.8,
+            "pass": false,
+            "unit": "Da"
+          },
+          {
+            "rule": "LogP <= 5",
+            "value": 6.6,
+            "pass": false,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Donors <= 5",
+            "value": 0.0,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Acceptors <= 10",
+            "value": 4.0,
+            "pass": true,
+            "unit": ""
+          }
+        ],
+        "veber_passes": false
+      }
+    },
+    {
+      "chembl_id": "CHEMBL1200514",
+      "name": "DEMECARIUM BROMIDE",
+      "molecule_type": "Small molecule",
+      "mechanism": "Acetylcholinesterase inhibitor",
+      "action_type": "INHIBITOR",
+      "max_phase": 4.0,
+      "first_approval": null,
+      "synonyms": [],
+      "source_type": "Open Targets + PubChem",
+      "pchembl": null,
+      "smiles": "CN(CCCCCCCCCCN(C)C(=O)OC1=CC=CC(=C1)[N+](C)(C)C)C(=O)OC2=CC=CC(=C2)[N+](C)(C)C.[Br-].[Br-]",
+      "inchikey": "YHKBUDZECQDYBR-UHFFFAOYSA-L",
+      "formula": "C32H52Br2N4O4",
+      "mw": 716.6,
+      "alogp": null,
+      "hbd": 0,
+      "hba": 6,
+      "psa": 59.1,
+      "rtb": 17,
+      "pubchem_cid": 5965,
+      "lipinski": {
+        "passes": true,
+        "violations": 1,
+        "checks": [
+          {
+            "rule": "MW <= 500 Da",
+            "value": 716.6,
+            "pass": false,
+            "unit": "Da"
+          },
+          {
+            "rule": "LogP <= 5",
+            "value": null,
+            "pass": null,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Donors <= 5",
+            "value": 0.0,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Acceptors <= 10",
+            "value": 6.0,
+            "pass": true,
+            "unit": ""
+          }
+        ],
+        "veber_passes": false
+      }
+    },
+    {
+      "chembl_id": "CHEMBL502",
+      "name": "DONEPEZIL",
+      "molecule_type": "Small molecule",
+      "mechanism": "Acetylcholinesterase inhibitor",
+      "action_type": "INHIBITOR",
+      "max_phase": 4.0,
+      "first_approval": null,
+      "synonyms": [],
+      "source_type": "Open Targets + PubChem",
+      "pchembl": null,
+      "smiles": "COC1=C(C=C2C(=C1)CC(C2=O)CC3CCN(CC3)CC4=CC=CC=C4)OC",
+      "inchikey": "ADEBPBSSDYVVLD-UHFFFAOYSA-N",
+      "formula": "C24H29NO3",
+      "mw": 379.5,
+      "alogp": 4.3,
+      "hbd": 0,
+      "hba": 4,
+      "psa": 38.8,
+      "rtb": 6,
+      "pubchem_cid": 3152,
+      "lipinski": {
+        "passes": true,
+        "violations": 0,
+        "checks": [
+          {
+            "rule": "MW <= 500 Da",
+            "value": 379.5,
+            "pass": true,
+            "unit": "Da"
+          },
+          {
+            "rule": "LogP <= 5",
+            "value": 4.3,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Donors <= 5",
+            "value": 0.0,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Acceptors <= 10",
+            "value": 4.0,
+            "pass": true,
+            "unit": ""
+          }
+        ],
+        "veber_passes": true
+      }
+    },
+    {
+      "chembl_id": "CHEMBL1678",
+      "name": "DONEPEZIL HYDROCHLORIDE",
+      "molecule_type": "Small molecule",
+      "mechanism": "Acetylcholinesterase inhibitor",
+      "action_type": "INHIBITOR",
+      "max_phase": 4.0,
+      "first_approval": null,
+      "synonyms": [],
+      "source_type": "Open Targets + PubChem",
+      "pchembl": null,
+      "smiles": "COC1=C(C=C2C(=C1)CC(C2=O)CC3CCN(CC3)CC4=CC=CC=C4)OC.Cl",
+      "inchikey": "XWAIAVWHZJNZQQ-UHFFFAOYSA-N",
+      "formula": "C24H30ClNO3",
+      "mw": 416.0,
+      "alogp": null,
+      "hbd": 1,
+      "hba": 4,
+      "psa": 38.8,
+      "rtb": 6,
+      "pubchem_cid": 5741,
+      "lipinski": {
+        "passes": true,
+        "violations": 0,
+        "checks": [
+          {
+            "rule": "MW <= 500 Da",
+            "value": 416.0,
+            "pass": true,
+            "unit": "Da"
+          },
+          {
+            "rule": "LogP <= 5",
+            "value": null,
+            "pass": null,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Donors <= 5",
+            "value": 1.0,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Acceptors <= 10",
+            "value": 4.0,
+            "pass": true,
+            "unit": ""
+          }
+        ],
+        "veber_passes": true
+      }
+    },
+    {
+      "chembl_id": "CHEMBL1201341",
+      "name": "ECHOTHIOPHATE",
+      "molecule_type": "Small molecule",
+      "mechanism": "Acetylcholinesterase inhibitor",
+      "action_type": "INHIBITOR",
+      "max_phase": 4.0,
+      "first_approval": null,
+      "synonyms": [],
+      "source_type": "Open Targets + PubChem",
+      "pchembl": null,
+      "smiles": "CCOP(=O)(OCC)SCC[N+](C)(C)C",
+      "inchikey": "BJOLKYGKSZKIGU-UHFFFAOYSA-N",
+      "formula": "C9H23NO3PS+",
+      "mw": 256.33,
+      "alogp": 1.0,
+      "hbd": 0,
+      "hba": 4,
+      "psa": 60.8,
+      "rtb": 8,
+      "pubchem_cid": 10548,
+      "lipinski": {
+        "passes": true,
+        "violations": 0,
+        "checks": [
+          {
+            "rule": "MW <= 500 Da",
+            "value": 256.33,
+            "pass": true,
+            "unit": "Da"
+          },
+          {
+            "rule": "LogP <= 5",
+            "value": 1.0,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Donors <= 5",
+            "value": 0.0,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Acceptors <= 10",
+            "value": 4.0,
+            "pass": true,
+            "unit": ""
+          }
+        ],
+        "veber_passes": true
+      }
+    },
+    {
+      "chembl_id": "CHEMBL1200367",
+      "name": "ECHOTHIOPHATE IODIDE",
+      "molecule_type": "Small molecule",
+      "mechanism": "Acetylcholinesterase inhibitor",
+      "action_type": "INHIBITOR",
+      "max_phase": 4.0,
+      "first_approval": null,
+      "synonyms": [],
+      "source_type": "Open Targets + PubChem",
+      "pchembl": null,
+      "smiles": "CCOP(=O)(OCC)SCC[N+](C)(C)C.[I-]",
+      "inchikey": "OVXQHPWHMXOFRD-UHFFFAOYSA-M",
+      "formula": "C9H23INO3PS",
+      "mw": 383.23,
+      "alogp": null,
+      "hbd": 0,
+      "hba": 5,
+      "psa": 60.8,
+      "rtb": 8,
+      "pubchem_cid": 10547,
+      "lipinski": {
+        "passes": true,
+        "violations": 0,
+        "checks": [
+          {
+            "rule": "MW <= 500 Da",
+            "value": 383.23,
+            "pass": true,
+            "unit": "Da"
+          },
+          {
+            "rule": "LogP <= 5",
+            "value": null,
+            "pass": null,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Donors <= 5",
+            "value": 0.0,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Acceptors <= 10",
+            "value": 5.0,
+            "pass": true,
+            "unit": ""
+          }
+        ],
+        "veber_passes": true
+      }
+    },
+    {
+      "chembl_id": "CHEMBL1104",
+      "name": "EDROPHONIUM",
+      "molecule_type": "Small molecule",
+      "mechanism": "Acetylcholinesterase inhibitor",
+      "action_type": "INHIBITOR",
+      "max_phase": 4.0,
+      "first_approval": null,
+      "synonyms": [],
+      "source_type": "Open Targets + PubChem",
+      "pchembl": null,
+      "smiles": "CC[N+](C)(C)C1=CC(=CC=C1)O",
+      "inchikey": "VWLHWLSRQJQWRG-UHFFFAOYSA-O",
+      "formula": "C10H16NO+",
+      "mw": 166.24,
+      "alogp": 1.8,
+      "hbd": 1,
+      "hba": 1,
+      "psa": 20.2,
+      "rtb": 2,
+      "pubchem_cid": 3202,
+      "lipinski": {
+        "passes": true,
+        "violations": 0,
+        "checks": [
+          {
+            "rule": "MW <= 500 Da",
+            "value": 166.24,
+            "pass": true,
+            "unit": "Da"
+          },
+          {
+            "rule": "LogP <= 5",
+            "value": 1.8,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Donors <= 5",
+            "value": 1.0,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Acceptors <= 10",
+            "value": 1.0,
+            "pass": true,
+            "unit": ""
+          }
+        ],
+        "veber_passes": true
+      }
+    },
+    {
+      "chembl_id": "CHEMBL659",
+      "name": "GALANTAMINE",
+      "molecule_type": "Small molecule",
+      "mechanism": "Acetylcholinesterase inhibitor",
+      "action_type": "INHIBITOR",
+      "max_phase": 4.0,
+      "first_approval": null,
+      "synonyms": [],
+      "source_type": "Open Targets + PubChem",
+      "pchembl": null,
+      "smiles": "CN1CCC23C=CC(CC2OC4=C(C=CC(=C34)C1)OC)O",
+      "inchikey": "ASUTZQLVASHGKV-JDFRZJQESA-N",
+      "formula": "C17H21NO3",
+      "mw": 287.35,
+      "alogp": 1.8,
+      "hbd": 1,
+      "hba": 4,
+      "psa": 41.9,
+      "rtb": 1,
+      "pubchem_cid": 9651,
+      "lipinski": {
+        "passes": true,
+        "violations": 0,
+        "checks": [
+          {
+            "rule": "MW <= 500 Da",
+            "value": 287.35,
+            "pass": true,
+            "unit": "Da"
+          },
+          {
+            "rule": "LogP <= 5",
+            "value": 1.8,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Donors <= 5",
+            "value": 1.0,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Acceptors <= 10",
+            "value": 4.0,
+            "pass": true,
+            "unit": ""
+          }
+        ],
+        "veber_passes": true
+      }
+    },
+    {
+      "chembl_id": "CHEMBL1555",
+      "name": "GALANTAMINE HYDROBROMIDE",
+      "molecule_type": "Small molecule",
+      "mechanism": "Acetylcholinesterase inhibitor",
+      "action_type": "INHIBITOR",
+      "max_phase": 4.0,
+      "first_approval": null,
+      "synonyms": [],
+      "source_type": "Open Targets + PubChem",
+      "pchembl": null,
+      "smiles": "CN1CCC23C=CC(CC2OC4=C(C=CC(=C34)C1)OC)O.Br",
+      "inchikey": "QORVDGQLPPAFRS-XPSHAMGMSA-N",
+      "formula": "C17H22BrNO3",
+      "mw": 368.3,
+      "alogp": null,
+      "hbd": 2,
+      "hba": 4,
+      "psa": 41.9,
+      "rtb": 1,
+      "pubchem_cid": 121587,
+      "lipinski": {
+        "passes": true,
+        "violations": 0,
+        "checks": [
+          {
+            "rule": "MW <= 500 Da",
+            "value": 368.3,
+            "pass": true,
+            "unit": "Da"
+          },
+          {
+            "rule": "LogP <= 5",
+            "value": null,
+            "pass": null,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Donors <= 5",
+            "value": 2.0,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Acceptors <= 10",
+            "value": 4.0,
+            "pass": true,
+            "unit": ""
+          }
+        ],
+        "veber_passes": true
+      }
+    },
+    {
+      "chembl_id": "CHEMBL1200933",
+      "name": "HEXAFLUORENIUM BROMIDE",
+      "molecule_type": "Small molecule",
+      "mechanism": "Acetylcholinesterase inhibitor",
+      "action_type": "INHIBITOR",
+      "max_phase": 4.0,
+      "first_approval": null,
+      "synonyms": [],
+      "source_type": "Open Targets + PubChem",
+      "pchembl": null,
+      "smiles": "C[N+](C)(CCCCCC[N+](C)(C)C1C2=CC=CC=C2C3=CC=CC=C13)C4C5=CC=CC=C5C6=CC=CC=C46.[Br-].[Br-]",
+      "inchikey": "WDEFPRUEZRUYNW-UHFFFAOYSA-L",
+      "formula": "C36H42Br2N2",
+      "mw": 662.5,
+      "alogp": null,
+      "hbd": 0,
+      "hba": 2,
+      "psa": 0.0,
+      "rtb": 9,
+      "pubchem_cid": 9434,
+      "lipinski": {
+        "passes": true,
+        "violations": 1,
+        "checks": [
+          {
+            "rule": "MW <= 500 Da",
+            "value": 662.5,
+            "pass": false,
+            "unit": "Da"
+          },
+          {
+            "rule": "LogP <= 5",
+            "value": null,
+            "pass": null,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Donors <= 5",
+            "value": 0.0,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Acceptors <= 10",
+            "value": 2.0,
+            "pass": true,
+            "unit": ""
+          }
+        ],
+        "veber_passes": true
+      }
+    },
+    {
+      "chembl_id": "CHEMBL395280",
+      "name": "HUPERZINE A",
+      "molecule_type": "Small molecule",
+      "mechanism": "Acetylcholinesterase inhibitor",
+      "action_type": "INHIBITOR",
+      "max_phase": 4.0,
+      "first_approval": null,
+      "synonyms": [],
+      "source_type": "Open Targets + PubChem",
+      "pchembl": null,
+      "smiles": "CC=C1C2CC3=C(C1(CC(=C2)C)N)C=CC(=O)N3",
+      "inchikey": "ZRJBHWIHUMBLCN-YQEJDHNASA-N",
+      "formula": "C15H18N2O",
+      "mw": 242.32,
+      "alogp": 0.0,
+      "hbd": 2,
+      "hba": 2,
+      "psa": 55.1,
+      "rtb": 0,
+      "pubchem_cid": 854026,
+      "lipinski": {
+        "passes": true,
+        "violations": 0,
+        "checks": [
+          {
+            "rule": "MW <= 500 Da",
+            "value": 242.32,
+            "pass": true,
+            "unit": "Da"
+          },
+          {
+            "rule": "LogP <= 5",
+            "value": 0.0,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Donors <= 5",
+            "value": 2.0,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Acceptors <= 10",
+            "value": 2.0,
+            "pass": true,
+            "unit": ""
+          }
+        ],
+        "veber_passes": true
+      }
+    },
+    {
+      "chembl_id": "CHEMBL1025",
+      "name": "ISOFLUROPHATE",
+      "molecule_type": "Small molecule",
+      "mechanism": "Acetylcholinesterase inhibitor",
+      "action_type": "INHIBITOR",
+      "max_phase": 4.0,
+      "first_approval": null,
+      "synonyms": [],
+      "source_type": "Open Targets + PubChem",
+      "pchembl": null,
+      "smiles": "CC(C)OP(=O)(OC(C)C)F",
+      "inchikey": "MUCZHBLJLSDCSD-UHFFFAOYSA-N",
+      "formula": "C6H14FO3P",
+      "mw": 184.15,
+      "alogp": 1.2,
+      "hbd": 0,
+      "hba": 4,
+      "psa": 35.5,
+      "rtb": 4,
+      "pubchem_cid": 5936,
+      "lipinski": {
+        "passes": true,
+        "violations": 0,
+        "checks": [
+          {
+            "rule": "MW <= 500 Da",
+            "value": 184.15,
+            "pass": true,
+            "unit": "Da"
+          },
+          {
+            "rule": "LogP <= 5",
+            "value": 1.2,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Donors <= 5",
+            "value": 0.0,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Acceptors <= 10",
+            "value": 4.0,
+            "pass": true,
+            "unit": ""
+          }
+        ],
+        "veber_passes": true
+      }
+    },
+    {
+      "chembl_id": "CHEMBL2107457",
+      "name": "ITOPRIDE",
+      "molecule_type": "Small molecule",
+      "mechanism": "Dopamine D2 receptor antagonist",
+      "action_type": "ANTAGONIST",
+      "max_phase": 4.0,
+      "first_approval": null,
+      "synonyms": [],
+      "source_type": "Open Targets + PubChem",
+      "pchembl": null,
+      "smiles": "CN(C)CCOC1=CC=C(C=C1)CNC(=O)C2=CC(=C(C=C2)OC)OC",
+      "inchikey": "QQQIECGTIMUVDS-UHFFFAOYSA-N",
+      "formula": "C20H26N2O4",
+      "mw": 358.4,
+      "alogp": 2.3,
+      "hbd": 1,
+      "hba": 5,
+      "psa": 60.0,
+      "rtb": 9,
+      "pubchem_cid": 3792,
+      "lipinski": {
+        "passes": true,
+        "violations": 0,
+        "checks": [
+          {
+            "rule": "MW <= 500 Da",
+            "value": 358.4,
+            "pass": true,
+            "unit": "Da"
+          },
+          {
+            "rule": "LogP <= 5",
+            "value": 2.3,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Donors <= 5",
+            "value": 1.0,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Acceptors <= 10",
+            "value": 5.0,
+            "pass": true,
+            "unit": ""
+          }
+        ],
+        "veber_passes": true
+      }
+    },
+    {
+      "chembl_id": "CHEMBL278819",
+      "name": "MINAPRINE",
+      "molecule_type": "Small molecule",
+      "mechanism": "Acetylcholinesterase inhibitor",
+      "action_type": "INHIBITOR",
+      "max_phase": 4.0,
+      "first_approval": null,
+      "synonyms": [],
+      "source_type": "Open Targets + PubChem",
+      "pchembl": null,
+      "smiles": "CC1=CC(=NN=C1NCCN2CCOCC2)C3=CC=CC=C3",
+      "inchikey": "LDMWSLGGVTVJPG-UHFFFAOYSA-N",
+      "formula": "C17H22N4O",
+      "mw": 298.4,
+      "alogp": 2.0,
+      "hbd": 1,
+      "hba": 5,
+      "psa": 50.3,
+      "rtb": 5,
+      "pubchem_cid": 4199,
+      "lipinski": {
+        "passes": true,
+        "violations": 0,
+        "checks": [
+          {
+            "rule": "MW <= 500 Da",
+            "value": 298.4,
+            "pass": true,
+            "unit": "Da"
+          },
+          {
+            "rule": "LogP <= 5",
+            "value": 2.0,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Donors <= 5",
+            "value": 1.0,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Acceptors <= 10",
+            "value": 5.0,
+            "pass": true,
+            "unit": ""
+          }
+        ],
+        "veber_passes": true
+      }
+    },
+    {
+      "chembl_id": "CHEMBL1364551",
+      "name": "MINAPRINE HYDROCHLORIDE",
+      "molecule_type": "Small molecule",
+      "mechanism": "Acetylcholinesterase inhibitor",
+      "action_type": "INHIBITOR",
+      "max_phase": 4.0,
+      "first_approval": null,
+      "synonyms": [],
+      "source_type": "Open Targets + PubChem",
+      "pchembl": null,
+      "smiles": "CC1=CC(=NN=C1NCCN2CCOCC2)C3=CC=CC=C3.Cl.Cl",
+      "inchikey": "GNUCGROXDZMCJI-UHFFFAOYSA-N",
+      "formula": "C17H24Cl2N4O",
+      "mw": 371.3,
+      "alogp": null,
+      "hbd": 3,
+      "hba": 5,
+      "psa": 50.3,
+      "rtb": 5,
+      "pubchem_cid": 33254,
+      "lipinski": {
+        "passes": true,
+        "violations": 0,
+        "checks": [
+          {
+            "rule": "MW <= 500 Da",
+            "value": 371.3,
+            "pass": true,
+            "unit": "Da"
+          },
+          {
+            "rule": "LogP <= 5",
+            "value": null,
+            "pass": null,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Donors <= 5",
+            "value": 3.0,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Acceptors <= 10",
+            "value": 5.0,
+            "pass": true,
+            "unit": ""
+          }
+        ],
+        "veber_passes": true
+      }
+    },
+    {
+      "chembl_id": "CHEMBL278020",
+      "name": "NEOSTIGMINE",
+      "molecule_type": "Small molecule",
+      "mechanism": "Acetylcholinesterase inhibitor",
+      "action_type": "INHIBITOR",
+      "max_phase": 4.0,
+      "first_approval": null,
+      "synonyms": [],
+      "source_type": "Open Targets + PubChem",
+      "pchembl": null,
+      "smiles": "CN(C)C(=O)OC1=CC=CC(=C1)[N+](C)(C)C",
+      "inchikey": "ALWKGYPQUAPLQC-UHFFFAOYSA-N",
+      "formula": "C12H19N2O2+",
+      "mw": 223.29,
+      "alogp": 1.5,
+      "hbd": 0,
+      "hba": 2,
+      "psa": 29.5,
+      "rtb": 3,
+      "pubchem_cid": 4456,
+      "lipinski": {
+        "passes": true,
+        "violations": 0,
+        "checks": [
+          {
+            "rule": "MW <= 500 Da",
+            "value": 223.29,
+            "pass": true,
+            "unit": "Da"
+          },
+          {
+            "rule": "LogP <= 5",
+            "value": 1.5,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Donors <= 5",
+            "value": 0.0,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Acceptors <= 10",
+            "value": 2.0,
+            "pass": true,
+            "unit": ""
+          }
+        ],
+        "veber_passes": true
+      }
+    },
+    {
+      "chembl_id": "CHEMBL211471",
+      "name": "NEOSTIGMINE METHYLSULFATE",
+      "molecule_type": "Small molecule",
+      "mechanism": "Acetylcholinesterase inhibitor",
+      "action_type": "INHIBITOR",
+      "max_phase": 4.0,
+      "first_approval": null,
+      "synonyms": [],
+      "source_type": "Open Targets + PubChem",
+      "pchembl": null,
+      "smiles": "CN(C)C(=O)OC1=CC=CC(=C1)[N+](C)(C)C.COS(=O)(=O)[O-]",
+      "inchikey": "OSZNNLWOYWAHSS-UHFFFAOYSA-M",
+      "formula": "C13H22N2O6S",
+      "mw": 334.39,
+      "alogp": null,
+      "hbd": 0,
+      "hba": 6,
+      "psa": 104.0,
+      "rtb": 3,
+      "pubchem_cid": 5824,
+      "lipinski": {
+        "passes": true,
+        "violations": 0,
+        "checks": [
+          {
+            "rule": "MW <= 500 Da",
+            "value": 334.39,
+            "pass": true,
+            "unit": "Da"
+          },
+          {
+            "rule": "LogP <= 5",
+            "value": null,
+            "pass": null,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Donors <= 5",
+            "value": 0.0,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Acceptors <= 10",
+            "value": 6.0,
+            "pass": true,
+            "unit": ""
+          }
+        ],
+        "veber_passes": true
+      }
+    },
+    {
+      "chembl_id": "CHEMBL94",
+      "name": "PHYSOSTIGMINE",
+      "molecule_type": "Small molecule",
+      "mechanism": "Acetylcholinesterase inhibitor",
+      "action_type": "INHIBITOR",
+      "max_phase": 4.0,
+      "first_approval": null,
+      "synonyms": [],
+      "source_type": "Open Targets + PubChem",
+      "pchembl": null,
+      "smiles": "CC12CCN(C1N(C3=C2C=C(C=C3)OC(=O)NC)C)C",
+      "inchikey": "PIJVFDBKTWXHHD-HIFRSBDPSA-N",
+      "formula": "C15H21N3O2",
+      "mw": 275.35,
+      "alogp": 0.7,
+      "hbd": 1,
+      "hba": 4,
+      "psa": 44.8,
+      "rtb": 2,
+      "pubchem_cid": 5983,
+      "lipinski": {
+        "passes": true,
+        "violations": 0,
+        "checks": [
+          {
+            "rule": "MW <= 500 Da",
+            "value": 275.35,
+            "pass": true,
+            "unit": "Da"
+          },
+          {
+            "rule": "LogP <= 5",
+            "value": 0.7,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Donors <= 5",
+            "value": 1.0,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Acceptors <= 10",
+            "value": 4.0,
+            "pass": true,
+            "unit": ""
+          }
+        ],
+        "veber_passes": true
+      }
+    },
+    {
+      "chembl_id": "CHEMBL748",
+      "name": "PRALIDOXIME CHLORIDE",
+      "molecule_type": "Small molecule",
+      "mechanism": "Acetylcholinesterase activator",
+      "action_type": "ACTIVATOR",
+      "max_phase": 4.0,
+      "first_approval": null,
+      "synonyms": [],
+      "source_type": "Open Targets + PubChem",
+      "pchembl": null,
+      "smiles": "C[N+]1=CC=CC=C1C=NO.[Cl-]",
+      "inchikey": "HIGSLXSBYYMVKI-UHFFFAOYSA-N",
+      "formula": "C7H9ClN2O",
+      "mw": 172.61,
+      "alogp": null,
+      "hbd": 1,
+      "hba": 3,
+      "psa": 36.5,
+      "rtb": 1,
+      "pubchem_cid": 135445761,
+      "lipinski": {
+        "passes": true,
+        "violations": 0,
+        "checks": [
+          {
+            "rule": "MW <= 500 Da",
+            "value": 172.61,
+            "pass": true,
+            "unit": "Da"
+          },
+          {
+            "rule": "LogP <= 5",
+            "value": null,
+            "pass": null,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Donors <= 5",
+            "value": 1.0,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Acceptors <= 10",
+            "value": 3.0,
+            "pass": true,
+            "unit": ""
+          }
+        ],
+        "veber_passes": true
+      }
+    },
+    {
+      "chembl_id": "CHEMBL2105345",
+      "name": "PROPANIDID",
+      "molecule_type": "Small molecule",
+      "mechanism": "Butyrylcholinesterase inhibitor",
+      "action_type": "INHIBITOR",
+      "max_phase": 4.0,
+      "first_approval": null,
+      "synonyms": [],
+      "source_type": "Open Targets + PubChem",
+      "pchembl": null,
+      "smiles": "CCCOC(=O)CC1=CC(=C(C=C1)OCC(=O)N(CC)CC)OC",
+      "inchikey": "KEJXLQUPYHWCNM-UHFFFAOYSA-N",
+      "formula": "C18H27NO5",
+      "mw": 337.4,
+      "alogp": 2.8,
+      "hbd": 0,
+      "hba": 5,
+      "psa": 65.1,
+      "rtb": 11,
+      "pubchem_cid": 15004,
+      "lipinski": {
+        "passes": true,
+        "violations": 0,
+        "checks": [
+          {
+            "rule": "MW <= 500 Da",
+            "value": 337.4,
+            "pass": true,
+            "unit": "Da"
+          },
+          {
+            "rule": "LogP <= 5",
+            "value": 2.8,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Donors <= 5",
+            "value": 0.0,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Acceptors <= 10",
+            "value": 5.0,
+            "pass": true,
+            "unit": ""
+          }
+        ],
+        "veber_passes": false
+      }
+    },
+    {
+      "chembl_id": "CHEMBL1115",
+      "name": "PYRIDOSTIGMINE",
+      "molecule_type": "Small molecule",
+      "mechanism": "Acetylcholinesterase inhibitor",
+      "action_type": "INHIBITOR",
+      "max_phase": 4.0,
+      "first_approval": null,
+      "synonyms": [],
+      "source_type": "Open Targets + PubChem",
+      "pchembl": null,
+      "smiles": "C[N+]1=CC=CC(=C1)OC(=O)N(C)C",
+      "inchikey": "RVOLLAQWKVFTGE-UHFFFAOYSA-N",
+      "formula": "C9H13N2O2+",
+      "mw": 181.21,
+      "alogp": 0.7,
+      "hbd": 0,
+      "hba": 2,
+      "psa": 33.4,
+      "rtb": 2,
+      "pubchem_cid": 4991,
+      "lipinski": {
+        "passes": true,
+        "violations": 0,
+        "checks": [
+          {
+            "rule": "MW <= 500 Da",
+            "value": 181.21,
+            "pass": true,
+            "unit": "Da"
+          },
+          {
+            "rule": "LogP <= 5",
+            "value": 0.7,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Donors <= 5",
+            "value": 0.0,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Acceptors <= 10",
+            "value": 2.0,
+            "pass": true,
+            "unit": ""
+          }
+        ],
+        "veber_passes": true
+      }
+    },
+    {
+      "chembl_id": "CHEMBL812",
+      "name": "PYRIDOSTIGMINE BROMIDE",
+      "molecule_type": "Small molecule",
+      "mechanism": "Acetylcholinesterase inhibitor",
+      "action_type": "INHIBITOR",
+      "max_phase": 4.0,
+      "first_approval": null,
+      "synonyms": [],
+      "source_type": "Open Targets + PubChem",
+      "pchembl": null,
+      "smiles": "C[N+]1=CC=CC(=C1)OC(=O)N(C)C.[Br-]",
+      "inchikey": "VNYBTNPBYXSMOO-UHFFFAOYSA-M",
+      "formula": "C9H13BrN2O2",
+      "mw": 261.12,
+      "alogp": null,
+      "hbd": 0,
+      "hba": 3,
+      "psa": 33.4,
+      "rtb": 2,
+      "pubchem_cid": 7550,
+      "lipinski": {
+        "passes": true,
+        "violations": 0,
+        "checks": [
+          {
+            "rule": "MW <= 500 Da",
+            "value": 261.12,
+            "pass": true,
+            "unit": "Da"
+          },
+          {
+            "rule": "LogP <= 5",
+            "value": null,
+            "pass": null,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Donors <= 5",
+            "value": 0.0,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Acceptors <= 10",
+            "value": 3.0,
+            "pass": true,
+            "unit": ""
+          }
+        ],
+        "veber_passes": true
+      }
+    },
+    {
+      "chembl_id": "CHEMBL636",
+      "name": "RIVASTIGMINE",
+      "molecule_type": "Small molecule",
+      "mechanism": "Cholinesterases; ACHE & BCHE inhibitor",
+      "action_type": "INHIBITOR",
+      "max_phase": 4.0,
+      "first_approval": null,
+      "synonyms": [],
+      "source_type": "Open Targets + PubChem",
+      "pchembl": null,
+      "smiles": "CCN(C)C(=O)OC1=CC=CC(=C1)C(C)N(C)C",
+      "inchikey": "XSVMFMHYUFZWBK-NSHDSACASA-N",
+      "formula": "C14H22N2O2",
+      "mw": 250.34,
+      "alogp": 2.3,
+      "hbd": 0,
+      "hba": 3,
+      "psa": 32.8,
+      "rtb": 5,
+      "pubchem_cid": 77991,
+      "lipinski": {
+        "passes": true,
+        "violations": 0,
+        "checks": [
+          {
+            "rule": "MW <= 500 Da",
+            "value": 250.34,
+            "pass": true,
+            "unit": "Da"
+          },
+          {
+            "rule": "LogP <= 5",
+            "value": 2.3,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Donors <= 5",
+            "value": 0.0,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Acceptors <= 10",
+            "value": 3.0,
+            "pass": true,
+            "unit": ""
+          }
+        ],
+        "veber_passes": true
+      }
+    },
+    {
+      "chembl_id": "CHEMBL1201092",
+      "name": "RIVASTIGMINE TARTRATE",
+      "molecule_type": "Small molecule",
+      "mechanism": "Cholinesterases; ACHE & BCHE inhibitor",
+      "action_type": "INHIBITOR",
+      "max_phase": 4.0,
+      "first_approval": null,
+      "synonyms": [],
+      "source_type": "Open Targets + PubChem",
+      "pchembl": null,
+      "smiles": "CCN(C)C(=O)OC1=CC=CC(=C1)C(C)N(C)C.C(C(C(=O)O)O)(C(=O)O)O",
+      "inchikey": "GWHQHAUAXRMMOT-MBANBULQSA-N",
+      "formula": "C18H28N2O8",
+      "mw": 400.4,
+      "alogp": null,
+      "hbd": 4,
+      "hba": 9,
+      "psa": 148.0,
+      "rtb": 8,
+      "pubchem_cid": 6918078,
+      "lipinski": {
+        "passes": true,
+        "violations": 0,
+        "checks": [
+          {
+            "rule": "MW <= 500 Da",
+            "value": 400.4,
+            "pass": true,
+            "unit": "Da"
+          },
+          {
+            "rule": "LogP <= 5",
+            "value": null,
+            "pass": null,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Donors <= 5",
+            "value": 4.0,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Acceptors <= 10",
+            "value": 9.0,
+            "pass": true,
+            "unit": ""
+          }
+        ],
+        "veber_passes": false
+      }
+    },
+    {
+      "chembl_id": "CHEMBL95",
+      "name": "TACRINE",
+      "molecule_type": "Small molecule",
+      "mechanism": "Cholinesterases; ACHE & BCHE inhibitor",
+      "action_type": "INHIBITOR",
+      "max_phase": 4.0,
+      "first_approval": null,
+      "synonyms": [],
+      "source_type": "Open Targets + PubChem",
+      "pchembl": null,
+      "smiles": "C1CCC2=NC3=CC=CC=C3C(=C2C1)N",
+      "inchikey": "YLJREFDVOIBQDA-UHFFFAOYSA-N",
+      "formula": "C13H14N2",
+      "mw": 198.26,
+      "alogp": 2.7,
+      "hbd": 1,
+      "hba": 2,
+      "psa": 38.9,
+      "rtb": 0,
+      "pubchem_cid": 1935,
+      "lipinski": {
+        "passes": true,
+        "violations": 0,
+        "checks": [
+          {
+            "rule": "MW <= 500 Da",
+            "value": 198.26,
+            "pass": true,
+            "unit": "Da"
+          },
+          {
+            "rule": "LogP <= 5",
+            "value": 2.7,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Donors <= 5",
+            "value": 1.0,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Acceptors <= 10",
+            "value": 2.0,
+            "pass": true,
+            "unit": ""
+          }
+        ],
+        "veber_passes": true
+      }
+    },
+    {
+      "chembl_id": "CHEMBL1420",
+      "name": "PRALIDOXIME",
+      "molecule_type": "Small molecule",
+      "mechanism": "Acetylcholinesterase activator",
+      "action_type": "ACTIVATOR",
+      "max_phase": 2.0,
+      "first_approval": null,
+      "synonyms": [],
+      "source_type": "Open Targets + PubChem",
+      "pchembl": null,
+      "smiles": "C[N+]1=CC=CC=C1C=NO",
+      "inchikey": "JBKPUQTUERUYQE-UHFFFAOYSA-O",
+      "formula": "C7H9N2O+",
+      "mw": 137.16,
+      "alogp": 1.0,
+      "hbd": 1,
+      "hba": 2,
+      "psa": 36.5,
+      "rtb": 1,
+      "pubchem_cid": 135398747,
+      "lipinski": {
+        "passes": true,
+        "violations": 0,
+        "checks": [
+          {
+            "rule": "MW <= 500 Da",
+            "value": 137.16,
+            "pass": true,
+            "unit": "Da"
+          },
+          {
+            "rule": "LogP <= 5",
+            "value": 1.0,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Donors <= 5",
+            "value": 1.0,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Acceptors <= 10",
+            "value": 2.0,
+            "pass": true,
+            "unit": ""
+          }
+        ],
+        "veber_passes": true
+      }
+    }
+  ],
+  "drug_source_mode": "opentargets_pubchem",
+  "diseases": [
+    {
+      "disease_id": "MONDO_0004975",
+      "name": "Alzheimer disease",
+      "score": 0.634,
+      "therapeutic_areas": [
+        "psychiatric disorder",
+        "nervous system disorder"
+      ],
+      "evidence": [
+        {
+          "type": "clinical",
+          "score": 0.996
+        },
+        {
+          "type": "literature",
+          "score": 0.957
+        }
+      ]
+    },
+    {
+      "disease_id": "MONDO_0001627",
+      "name": "dementia",
+      "score": 0.626,
+      "therapeutic_areas": [
+        "psychiatric disorder",
+        "nervous system disorder"
+      ],
+      "evidence": [
+        {
+          "type": "clinical",
+          "score": 0.993
+        },
+        {
+          "type": "literature",
+          "score": 0.746
+        }
+      ]
+    },
+    {
+      "disease_id": "MONDO_0005180",
+      "name": "Parkinson disease",
+      "score": 0.617,
+      "therapeutic_areas": [
+        "nervous system disorder",
+        "genetic, familial or congenital disease"
+      ],
+      "evidence": [
+        {
+          "type": "clinical",
+          "score": 0.961
+        },
+        {
+          "type": "literature",
+          "score": 0.809
+        },
+        {
+          "type": "animal_model",
+          "score": 0.58
+        }
+      ]
+    },
+    {
+      "disease_id": "MONDO_0009688",
+      "name": "myasthenia gravis",
+      "score": 0.605,
+      "therapeutic_areas": [
+        "nervous system disorder",
+        "immune system disorder"
+      ],
+      "evidence": [
+        {
+          "type": "clinical",
+          "score": 0.965
+        },
+        {
+          "type": "animal_model",
+          "score": 0.47
+        },
+        {
+          "type": "literature",
+          "score": 0.323
+        }
+      ]
+    },
+    {
+      "disease_id": "MONDO_0005041",
+      "name": "glaucoma",
+      "score": 0.546,
+      "therapeutic_areas": [
+        "disorder of visual system"
+      ],
+      "evidence": [
+        {
+          "type": "clinical",
+          "score": 0.89
+        },
+        {
+          "type": "literature",
+          "score": 0.157
+        }
+      ]
+    },
+    {
+      "disease_id": "MONDO_0005559",
+      "name": "neurodegenerative disease",
+      "score": 0.535,
+      "therapeutic_areas": [
+        "nervous system disorder"
+      ],
+      "evidence": [
+        {
+          "type": "affected_pathway",
+          "score": 0.864
+        },
+        {
+          "type": "literature",
+          "score": 0.32
+        }
+      ]
+    },
+    {
+      "disease_id": "MONDO_0029000",
+      "name": "poisoning",
+      "score": 0.506,
+      "therapeutic_areas": [
+        "injury, poisoning or other complication"
+      ],
+      "evidence": [
+        {
+          "type": "clinical",
+          "score": 0.827
+        },
+        {
+          "type": "literature",
+          "score": 0.097
+        }
+      ]
+    },
+    {
+      "disease_id": "MONDO_0002268",
+      "name": "dyspepsia",
+      "score": 0.494,
+      "therapeutic_areas": [
+        "gastrointestinal disease"
+      ],
+      "evidence": [
+        {
+          "type": "clinical",
+          "score": 0.806
+        },
+        {
+          "type": "literature",
+          "score": 0.12
+        }
+      ]
+    },
+    {
+      "disease_id": "EFO_0003924",
+      "name": "hair color",
+      "score": 0.483,
+      "therapeutic_areas": [
+        "phenotype"
+      ],
+      "evidence": [
+        {
+          "type": "genetic_association",
+          "score": 0.794
+        }
+      ]
+    },
+    {
+      "disease_id": "MONDO_0002009",
+      "name": "major depressive disorder",
+      "score": 0.471,
+      "therapeutic_areas": [
+        "psychiatric disorder",
+        "nervous system disorder"
+      ],
+      "evidence": [
+        {
+          "type": "clinical",
+          "score": 0.76
+        },
+        {
+          "type": "literature",
+          "score": 0.295
+        }
+      ]
+    },
+    {
+      "disease_id": "HP_0000924",
+      "name": "Abnormality of the skeletal system",
+      "score": 0.463,
+      "therapeutic_areas": [
+        "phenotype"
+      ],
+      "evidence": [
+        {
+          "type": "genetic_association",
+          "score": 0.762
+        }
+      ]
+    },
+    {
+      "disease_id": "EFO_0010282",
+      "name": "gastrointestinal disease",
+      "score": 0.463,
+      "therapeutic_areas": [
+        "gastrointestinal disease"
+      ],
+      "evidence": [
+        {
+          "type": "clinical",
+          "score": 0.76
+        },
+        {
+          "type": "literature",
+          "score": 0.036
+        }
+      ]
+    },
+    {
+      "disease_id": "MONDO_0004648",
+      "name": "vascular dementia",
+      "score": 0.392,
+      "therapeutic_areas": [
+        "nervous system disorder",
+        "psychiatric disorder"
+      ],
+      "evidence": [
+        {
+          "type": "clinical",
+          "score": 0.636
+        },
+        {
+          "type": "literature",
+          "score": 0.175
+        }
+      ]
+    },
+    {
+      "disease_id": "HP_0100543",
+      "name": "Cognitive impairment",
+      "score": 0.388,
+      "therapeutic_areas": [
+        "phenotype"
+      ],
+      "evidence": [
+        {
+          "type": "clinical",
+          "score": 0.624
+        },
+        {
+          "type": "literature",
+          "score": 0.271
+        }
+      ]
+    },
+    {
+      "disease_id": "MONDO_0002050",
+      "name": "depressive disorder",
+      "score": 0.378,
+      "therapeutic_areas": [
+        "psychiatric disorder",
+        "nervous system disorder"
+      ],
+      "evidence": [
+        {
+          "type": "clinical",
+          "score": 0.608
+        },
+        {
+          "type": "literature",
+          "score": 0.28
+        }
+      ]
+    }
+  ],
+  "network": {
+    "center": "ACHE",
+    "uniprot_id": "P22303",
+    "partners": [
+      {
+        "symbol": "APP",
+        "string_id": "9606.ENSP00000284981",
+        "score": 0.994,
+        "escore": 0.979,
+        "dscore": 0.0,
+        "tscore": 0.759,
+        "uniprot_id": "P05067"
+      },
+      {
+        "symbol": "COLQ",
+        "string_id": "9606.ENSP00000373298",
+        "score": 0.989,
+        "escore": 0.794,
+        "dscore": 0.0,
+        "tscore": 0.95,
+        "uniprot_id": "Q9Y215"
+      },
+      {
+        "symbol": "CHAT",
+        "string_id": "9606.ENSP00000337103",
+        "score": 0.987,
+        "escore": 0.0,
+        "dscore": 0.9,
+        "tscore": 0.882,
+        "uniprot_id": "P28329"
+      },
+      {
+        "symbol": "CHKA",
+        "string_id": "9606.ENSP00000265689",
+        "score": 0.912,
+        "escore": 0.0,
+        "dscore": 0.9,
+        "tscore": 0.158,
+        "uniprot_id": "P35790"
+      },
+      {
+        "symbol": "CHKB",
+        "string_id": "9606.ENSP00000384400",
+        "score": 0.91,
+        "escore": 0.0,
+        "dscore": 0.9,
+        "tscore": 0.137,
+        "uniprot_id": "Q9Y259"
+      },
+      {
+        "symbol": "GPCPD1",
+        "string_id": "9606.ENSP00000368305",
+        "score": 0.909,
+        "escore": 0.0,
+        "dscore": 0.9,
+        "tscore": 0.134,
+        "uniprot_id": "Q9NPB8"
+      },
+      {
+        "symbol": "PHOSPHO1",
+        "string_id": "9606.ENSP00000406909",
+        "score": 0.903,
+        "escore": 0.0,
+        "dscore": 0.9,
+        "tscore": 0.0,
+        "uniprot_id": "Q8TCT1"
+      },
+      {
+        "symbol": "DOK7",
+        "string_id": "9606.ENSP00000344432",
+        "score": 0.855,
+        "escore": 0.0,
+        "dscore": 0.0,
+        "tscore": 0.851,
+        "uniprot_id": "Q18PE1"
+      },
+      {
+        "symbol": "PNPLA6",
+        "string_id": "9606.ENSP00000407509",
+        "score": 0.846,
+        "escore": 0.081,
+        "dscore": 0.0,
+        "tscore": 0.832,
+        "uniprot_id": "Q8IY17"
+      },
+      {
+        "symbol": "GHRL",
+        "string_id": "9606.ENSP00000335074",
+        "score": 0.815,
+        "escore": 0.0,
+        "dscore": 0.75,
+        "tscore": 0.285,
+        "uniprot_id": "Q9UBU3"
+      },
+      {
+        "symbol": "MAOB",
+        "string_id": "9606.ENSP00000367309",
+        "score": 0.78,
+        "escore": 0.0,
+        "dscore": 0.0,
+        "tscore": 0.769,
+        "uniprot_id": "P27338"
+      },
+      {
+        "symbol": "SLC18A3",
+        "string_id": "9606.ENSP00000363229",
+        "score": 0.77,
+        "escore": 0.0,
+        "dscore": 0.0,
+        "tscore": 0.763,
+        "uniprot_id": "Q16572"
+      },
+      {
+        "symbol": "SOD2-2",
+        "string_id": "9606.ENSP00000442920",
+        "score": 0.763,
+        "escore": 0.0,
+        "dscore": 0.0,
+        "tscore": 0.763,
+        "uniprot_id": null
+      },
+      {
+        "symbol": "MAOA",
+        "string_id": "9606.ENSP00000340684",
+        "score": 0.758,
+        "escore": 0.0,
+        "dscore": 0.0,
+        "tscore": 0.746,
+        "uniprot_id": "P21397"
+      },
+      {
+        "symbol": "BACE1",
+        "string_id": "9606.ENSP00000318585",
+        "score": 0.749,
+        "escore": 0.0,
+        "dscore": 0.0,
+        "tscore": 0.749,
+        "uniprot_id": "P56817"
+      },
+      {
+        "symbol": "RAPSN",
+        "string_id": "9606.ENSP00000298854",
+        "score": 0.731,
+        "escore": 0.0,
+        "dscore": 0.0,
+        "tscore": 0.722,
+        "uniprot_id": "Q13702"
+      },
+      {
+        "symbol": "NGF",
+        "string_id": "9606.ENSP00000358525",
+        "score": 0.728,
+        "escore": 0.0,
+        "dscore": 0.0,
+        "tscore": 0.723,
+        "uniprot_id": "P01138"
+      },
+      {
+        "symbol": "MUSK",
+        "string_id": "9606.ENSP00000363571",
+        "score": 0.722,
+        "escore": 0.0,
+        "dscore": 0.0,
+        "tscore": 0.712,
+        "uniprot_id": "O15146"
+      },
+      {
+        "symbol": "AGRN",
+        "string_id": "9606.ENSP00000368678",
+        "score": 0.719,
+        "escore": 0.0,
+        "dscore": 0.0,
+        "tscore": 0.705,
+        "uniprot_id": "O00468"
+      },
+      {
+        "symbol": "TH",
+        "string_id": "9606.ENSP00000370571",
+        "score": 0.718,
+        "escore": 0.0,
+        "dscore": 0.0,
+        "tscore": 0.713,
+        "uniprot_id": "P07101"
+      },
+      {
+        "symbol": "BDNF",
+        "string_id": "9606.ENSP00000414303",
+        "score": 0.704,
+        "escore": 0.0,
+        "dscore": 0.0,
+        "tscore": 0.694,
+        "uniprot_id": "P23560"
+      },
+      {
+        "symbol": "GPX7",
+        "string_id": "9606.ENSP00000354677",
+        "score": 0.696,
+        "escore": 0.0,
+        "dscore": 0.0,
+        "tscore": 0.696,
+        "uniprot_id": "Q96SL4"
+      },
+      {
+        "symbol": "GPX8",
+        "string_id": "9606.ENSP00000423822",
+        "score": 0.696,
+        "escore": 0.0,
+        "dscore": 0.0,
+        "tscore": 0.696,
+        "uniprot_id": "Q8TED1"
+      },
+      {
+        "symbol": "PSEN1",
+        "string_id": "9606.ENSP00000326366",
+        "score": 0.694,
+        "escore": 0.0,
+        "dscore": 0.0,
+        "tscore": 0.694,
+        "uniprot_id": "P49768"
+      },
+      {
+        "symbol": "GPX6",
+        "string_id": "9606.ENSP00000354581",
+        "score": 0.687,
+        "escore": 0.0,
+        "dscore": 0.0,
+        "tscore": 0.687,
+        "uniprot_id": "P59796"
+      },
+      {
+        "symbol": "GPX5",
+        "string_id": "9606.ENSP00000392398",
+        "score": 0.686,
+        "escore": 0.0,
+        "dscore": 0.0,
+        "tscore": 0.686,
+        "uniprot_id": null
+      },
+      {
+        "symbol": "GPT",
+        "string_id": "9606.ENSP00000378408",
+        "score": 0.682,
+        "escore": 0.046,
+        "dscore": 0.0,
+        "tscore": 0.668,
+        "uniprot_id": null
+      },
+      {
+        "symbol": "SI",
+        "string_id": "9606.ENSP00000264382",
+        "score": 0.681,
+        "escore": 0.0,
+        "dscore": 0.0,
+        "tscore": 0.676,
+        "uniprot_id": null
+      },
+      {
+        "symbol": "MGAM",
+        "string_id": "9606.ENSP00000447378",
+        "score": 0.681,
+        "escore": 0.0,
+        "dscore": 0.0,
+        "tscore": 0.676,
+        "uniprot_id": null
+      },
+      {
+        "symbol": "GPX2",
+        "string_id": "9606.ENSP00000374265",
+        "score": 0.673,
+        "escore": 0.0,
+        "dscore": 0.0,
+        "tscore": 0.673,
+        "uniprot_id": null
+      },
+      {
+        "symbol": "GPX3",
+        "string_id": "9606.ENSP00000373477",
+        "score": 0.669,
+        "escore": 0.0,
+        "dscore": 0.0,
+        "tscore": 0.669,
+        "uniprot_id": null
+      },
+      {
+        "symbol": "CES4A",
+        "string_id": "9606.ENSP00000444052",
+        "score": 0.665,
+        "escore": 0.056,
+        "dscore": 0.0,
+        "tscore": 0.113,
+        "uniprot_id": null
+      },
+      {
+        "symbol": "PRIMA1",
+        "string_id": "9606.ENSP00000376848",
+        "score": 0.66,
+        "escore": 0.0,
+        "dscore": 0.0,
+        "tscore": 0.648,
+        "uniprot_id": null
+      },
+      {
+        "symbol": "CANX",
+        "string_id": "9606.ENSP00000247461",
+        "score": 0.632,
+        "escore": 0.566,
+        "dscore": 0.0,
+        "tscore": 0.182,
+        "uniprot_id": null
+      },
+      {
+        "symbol": "AMY2A",
+        "string_id": "9606.ENSP00000481450",
+        "score": 0.632,
+        "escore": 0.0,
+        "dscore": 0.0,
+        "tscore": 0.632,
+        "uniprot_id": null
+      },
+      {
+        "symbol": "AMY1B",
+        "string_id": "9606.ENSP00000330484",
+        "score": 0.631,
+        "escore": 0.0,
+        "dscore": 0.0,
+        "tscore": 0.631,
+        "uniprot_id": null
+      },
+      {
+        "symbol": "AMY2B",
+        "string_id": "9606.ENSP00000354610",
+        "score": 0.631,
+        "escore": 0.0,
+        "dscore": 0.0,
+        "tscore": 0.631,
+        "uniprot_id": null
+      },
+      {
+        "symbol": "APOE",
+        "string_id": "9606.ENSP00000252486",
+        "score": 0.622,
+        "escore": 0.0,
+        "dscore": 0.0,
+        "tscore": 0.609,
+        "uniprot_id": null
+      },
+      {
+        "symbol": "MAPT",
+        "string_id": "9606.ENSP00000340820",
+        "score": 0.62,
+        "escore": 0.0,
+        "dscore": 0.0,
+        "tscore": 0.607,
+        "uniprot_id": null
+      },
+      {
+        "symbol": "GAL",
+        "string_id": "9606.ENSP00000265643",
+        "score": 0.616,
+        "escore": 0.0,
+        "dscore": 0.0,
+        "tscore": 0.616,
+        "uniprot_id": null
+      },
+      {
+        "symbol": "PVALB",
+        "string_id": "9606.ENSP00000216200",
+        "score": 0.612,
+        "escore": 0.063,
+        "dscore": 0.0,
+        "tscore": 0.588,
+        "uniprot_id": null
+      },
+      {
+        "symbol": "AFP",
+        "string_id": "9606.ENSP00000379138",
+        "score": 0.606,
+        "escore": 0.0,
+        "dscore": 0.0,
+        "tscore": 0.606,
+        "uniprot_id": null
+      },
+      {
+        "symbol": "GSR",
+        "string_id": "9606.ENSP00000221130",
+        "score": 0.6,
+        "escore": 0.0,
+        "dscore": 0.0,
+        "tscore": 0.6,
+        "uniprot_id": null
+      },
+      {
+        "symbol": "IL1B",
+        "string_id": "9606.ENSP00000263341",
+        "score": 0.595,
+        "escore": 0.0,
+        "dscore": 0.0,
+        "tscore": 0.595,
+        "uniprot_id": null
+      },
+      {
+        "symbol": "TAC1",
+        "string_id": "9606.ENSP00000321106",
+        "score": 0.585,
+        "escore": 0.0,
+        "dscore": 0.0,
+        "tscore": 0.57,
+        "uniprot_id": null
+      },
+      {
+        "symbol": "IL6",
+        "string_id": "9606.ENSP00000385675",
+        "score": 0.585,
+        "escore": 0.0,
+        "dscore": 0.0,
+        "tscore": 0.585,
+        "uniprot_id": null
+      },
+      {
+        "symbol": "ACE",
+        "string_id": "9606.ENSP00000290866",
+        "score": 0.582,
+        "escore": 0.0,
+        "dscore": 0.0,
+        "tscore": 0.567,
+        "uniprot_id": null
+      },
+      {
+        "symbol": "CHRNB2",
+        "string_id": "9606.ENSP00000357461",
+        "score": 0.579,
+        "escore": 0.0,
+        "dscore": 0.0,
+        "tscore": 0.564,
+        "uniprot_id": null
+      },
+      {
+        "symbol": "TYR",
+        "string_id": "9606.ENSP00000263321",
+        "score": 0.578,
+        "escore": 0.0,
+        "dscore": 0.0,
+        "tscore": 0.578,
+        "uniprot_id": null
+      },
+      {
+        "symbol": "PON1",
+        "string_id": "9606.ENSP00000222381",
+        "score": 0.576,
+        "escore": 0.0,
+        "dscore": 0.0,
+        "tscore": 0.57,
+        "uniprot_id": null
+      }
+    ]
+  },
+  "tag": "Alzheimer's Target \u2022 Acetylcholinesterase"
+}
