@@ -9,16 +9,11 @@ export function renderAboutPage(container) {
   container.innerHTML = `
     <div style="max-width:880px;margin:0 auto;display:flex;flex-direction:column;gap:22px;">
       <div>
-        <span class="section-kicker">Academic Architecture &amp; Deployment</span>
+        <span class="section-kicker">Architecture &amp; Deployment</span>
         <h1 class="font-serif" style="font-size:2.4rem;margin-bottom:8px;">About Drug Target Visualizer</h1>
         <p class="prose-measure" style="margin:0;color:var(--text-secondary);">
-          Built as a zero-backend, GitHub Pages&ndash;ready structural bioinformatics and medicinal chemistry workbench for
-          <strong>B.Sc. Chemistry</strong> students at <strong>JAIN (Deemed-to-be University), School of Sciences, Bengaluru</strong>.
+          Built as a zero-backend, GitHub Pages&ndash;ready structural bioinformatics and medicinal chemistry workbench.
         </p>
-      </div>
-
-      <div class="warning-banner" style="margin-bottom:0;">
-        <strong>Educational Disclaimer:</strong> For education and research use only. This application is not medical advice and must not be used for clinical diagnosis or treatment decisions.
       </div>
 
       <section class="panel">

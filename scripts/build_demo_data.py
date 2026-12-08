@@ -20,7 +20,7 @@ TARGETS_DIR = os.path.join(OUT_DIR, "targets")
 os.makedirs(STRUCT_DIR, exist_ok=True)
 os.makedirs(TARGETS_DIR, exist_ok=True)
 
-HEADERS = {"User-Agent": "DrugTargetVisualizer-JainUniv/1.0 (Educational)"}
+HEADERS = {"User-Agent": "DrugTargetVisualizer/1.0"}
 
 SOLVENT_IDS = {
     "HOH", "DOD", "SO4", "PO4", "GOL", "EDO", "PEG", "PGE", "PG4", "MPD",

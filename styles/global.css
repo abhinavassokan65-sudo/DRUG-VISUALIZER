@@ -90,32 +90,6 @@ button, input, select, textarea {
   color: inherit;
 }
 
-/* Disclaimer Banner */
-.disclaimer-strip {
-  background: var(--bg-subtle);
-  border-bottom: 1px solid var(--border-subtle);
-  font-size: 0.78rem;
-  color: var(--text-secondary);
-  padding: 6px 20px;
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  align-items: center;
-  gap: 8px;
-}
-
-.disclaimer-strip strong {
-  color: var(--text-primary);
-}
-
-.univ-pill {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  font-weight: 600;
-  color: var(--accent-primary);
-}
-
 /* Top Navigation */
 .site-header {
   position: sticky;

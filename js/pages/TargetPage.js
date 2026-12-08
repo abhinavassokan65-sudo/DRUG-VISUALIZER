@@ -125,7 +125,7 @@ export async function renderTargetPage(container, { uniprotId, queryParams, onNa
         </div>
 
         <div class="panel" style="padding:14px;font-size:0.8rem;color:var(--text-secondary);">
-          <strong>B.Sc. Chemistry Tip:</strong> Hover over any atom in the 3D canvas to read its amino acid residue number &amp; chain, or click <strong>.cif</strong> in the toolbar to download coordinates for <strong>Avogadro2</strong> or <strong>AutoDock MGLTools</strong>.
+          <strong>Modeling Tip:</strong> Hover over any atom in the 3D canvas to read its amino acid residue number &amp; chain, or click <strong>.cif</strong> in the toolbar to download coordinates for <strong>Avogadro2</strong> or <strong>AutoDock MGLTools</strong>.
         </div>
       </aside>
 

@@ -1,6 +1,6 @@
 /**
  * Medicinal Chemistry & Lipinski's Rule of Five / Veber's Rule Helpers
- * Tailored for B.Sc. Chemistry & Drug Discovery education.
+ * Tailored for Medicinal Chemistry & Drug Discovery education.
  */
 
 export function evaluateLipinski({ mw, alogp, hbd, hba, psa, rtb }) {

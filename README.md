@@ -1,8 +1,6 @@
 # Drug Target Visualizer — Structural Biology & Medicinal Chemistry
 
-> **Educational Disclaimer:** For education and research use only. This application is not medical advice.
-
-An open-access, static-first **Drug Target Visualizer** crafted for **B.Sc. Chemistry** students at **JAIN (Deemed-to-be University), School of Sciences, Bengaluru**. Engineered to deploy directly on **GitHub Pages** with zero server or build tools required.
+An open-access, static-first **Drug Target Visualizer** engineered to deploy directly on **GitHub Pages** with zero server or build tools required.
 
 ## Key Features
 

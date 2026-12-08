@@ -1,6 +1,5 @@
 /**
- * B.Sc. Chemistry Study Lab (#/chemistry)
- * Crafted for Jain University School of Sciences B.Sc. Chemistry students:
+ * Medicinal Chemistry Study Lab (#/chemistry)
  *  - Live SMILES -> RDKit WebAssembly 2D SVG + live Molecular Descriptors
  *  - Interactive Lipinski's Rule of Five & Veber Oral Bioavailability Evaluator
  *  - pChEMBL <-> IC50 / Ki Molar Affinity Converter
@@ -30,7 +29,7 @@ export async function renderChemistryLabPage(container, { queryParams }) {
 
   container.innerHTML = `
     <div style="margin-bottom:20px;">
-      <span class="section-kicker">JAIN (Deemed-to-be University) • School of Sciences • B.Sc. Chemistry</span>
+      <span class="section-kicker">Cheminformatics &amp; Molecular Modeling</span>
       <h1 class="font-serif" style="font-size:2.3rem;margin-bottom:8px;">Medicinal Chemistry &amp; SMILES Lab</h1>
       <p class="prose-measure" style="margin:0;color:var(--text-secondary);">
         Test any organic drug molecule using <strong>RDKit WebAssembly</strong> directly in your browser. Inspect 2D skeletal structures,

@@ -19,7 +19,7 @@ export async function renderHomePage(container, { onNavigate }) {
   container.innerHTML = `
     <section class="home-hero">
       <div>
-        <span class="section-kicker">B.Sc. Chemistry • Molecular Modeling &amp; Drug Discovery</span>
+        <span class="section-kicker">Molecular Modeling &amp; Drug Discovery</span>
         <h1 class="hero-display">Inspect protein drug targets in 3D, chemistry &amp; clinical evidence.</h1>
         <p class="hero-lead prose-measure">
           Search any human protein or disease to explore X-ray &amp; AlphaFold structures, highlight 5 Å drug-binding pockets,
