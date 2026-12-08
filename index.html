@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Drug Target Visualizer — Structural Biology &amp; Medicinal Chemistry</title>
+  <meta name="description" content="Interactive 3D drug-target visualizer, Lipinski Rule of Five evaluator, RDKit 2D chemical depiction, and protein interaction network built for B.Sc. Chemistry students." />
+
+  <!-- Scientific Journal Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,500&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="./styles/tokens.css" />
+  <link rel="stylesheet" href="./styles/global.css" />
+
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("dtv_theme_v1");
+        if (saved === "dark" || (!saved && window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches)) {
+          document.documentElement.setAttribute("data-theme", "dark");
+        }
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#app-main">Skip to main content</a>
+
+  <div class="disclaimer-strip">
+    <span><strong>Educational Disclaimer:</strong> For education and research use only. Not medical advice.</span>
+    <span class="univ-pill">JAIN (Deemed-to-be University) &bull; School of Sciences &bull; B.Sc. Chemistry</span>
+  </div>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand-link" href="#/">
+        <div class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polygon points="12 2 20 7 20 17 12 22 4 17 4 7 12 2"/>
+            <circle cx="12" cy="12" r="3" fill="#F2A93B" stroke="#F2A93B"/>
+          </svg>
+        </div>
+        <div>
+          <span class="brand-title">Drug Target Visualizer</span>
+          <span class="brand-sub">Structural Cheminformatics</span>
+        </div>
+      </a>
+
+      <div class="header-search" id="header-search-mount"></div>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a class="nav-link" href="#/" data-route="/">Home</a>
+        <a class="nav-link" href="#/target/P00533" data-route="/target">EGFR</a>
+        <a class="nav-link" href="#/compare?a=P00533&b=P15056" data-route="/compare">Compare</a>
+        <a class="nav-link" href="#/chemistry" data-route="/chemistry">Chem Lab</a>
+        <a class="nav-link" href="#/about" data-route="/about">About</a>
+        <button type="button" class="icon-btn" id="theme-toggle-btn"></button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="app-main" tabindex="-1"></main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        <strong>Drug Target Visualizer</strong> &mdash; Open Scientific Data from UniProtKB, RCSB PDB, AlphaFold DB, ChEMBL, Open Targets, PubChem &amp; STRING.
+      </div>
+      <div>
+        B.Sc. Chemistry Academic Edition &bull; JAIN (Deemed-to-be University), Bengaluru &bull; <a href="#/about">GitHub Pages Hosting Guide</a>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="./js/main.js"></script>
+</body>
+</html>

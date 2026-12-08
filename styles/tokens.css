@@ -1,0 +1,113 @@
+/* Design Tokens — Drug Target Visualizer (Scientific Journal Aesthetic)
+ * Colors encode biochemical information rather than decoration.
+ */
+
+:root {
+  /* Fonts */
+  --font-serif: "Newsreader", Georgia, "Times New Roman", serif;
+  --font-sans: "Public Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  /* Light Theme — Crisp Scientific Journal Paper */
+  --bg-page: #fafaf7;
+  --bg-surface: #ffffff;
+  --bg-subtle: #f2f3ef;
+  --bg-muted: #e8eae4;
+  --bg-elevated: #ffffff;
+
+  --text-primary: #141923;
+  --text-secondary: #475264;
+  --text-muted: #687385;
+  --text-inverse: #f8fafc;
+
+  --border-subtle: #e2e5de;
+  --border-strong: #c8ced6;
+  --border-focus: #1d4ed8;
+
+  /* Information Colors (from Architecture Spec) */
+  --info-protein: #8fa3bf;       /* Protein polymer chains */
+  --info-protein-dark: #4f6b8f;
+  --info-ligand: #e4572e;        /* Bound drugs & ligands (coral) */
+  --info-ligand-soft: rgba(228, 87, 46, 0.12);
+  --info-site: #f2a93b;          /* Binding-site residues <= 5 A (amber) */
+  --info-site-soft: rgba(242, 169, 59, 0.16);
+  --info-approved: #2e8b57;      /* Approved medicines (green) */
+  --info-approved-soft: rgba(46, 139, 87, 0.12);
+
+  /* Accent & Semantic */
+  --accent-primary: #1d4e89;
+  --accent-primary-hover: #163d6c;
+  --accent-primary-soft: rgba(29, 78, 137, 0.09);
+
+  --status-warn-bg: #fef7e6;
+  --status-warn-border: #f0c36d;
+  --status-warn-text: #7a4f01;
+
+  --status-fail-bg: #fdf1ef;
+  --status-fail-border: #efb8ae;
+  --status-fail-text: #992b15;
+
+  /* 3D Canvas keeps dark deep-slate in BOTH themes for maximum contrast */
+  --canvas-3d-bg: #0f1724;
+  --canvas-3d-border: #223047;
+  --canvas-3d-text: #e6edf7;
+
+  /* Shadows & Radius */
+  --shadow-sm: 0 1px 2px rgba(15, 23, 36, 0.05);
+  --shadow-md: 0 6px 20px rgba(15, 23, 36, 0.08);
+  --shadow-lg: 0 18px 42px rgba(15, 23, 36, 0.14);
+
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-pill: 9999px;
+
+  --header-height: 64px;
+  --max-width: 1360px;
+}
+
+[data-theme="dark"] {
+  --bg-page: #0b111b;
+  --bg-surface: #121a27;
+  --bg-subtle: #182233;
+  --bg-muted: #1f2b3f;
+  --bg-elevated: #172132;
+
+  --text-primary: #eef2f7;
+  --text-secondary: #b6c2d3;
+  --text-muted: #8a99af;
+  --text-inverse: #0b111b;
+
+  --border-subtle: #233046;
+  --border-strong: #354764;
+  --border-focus: #60a5fa;
+
+  --info-protein: #8fa3bf;
+  --info-protein-dark: #a6bbd6;
+  --info-ligand: #ef6c45;
+  --info-ligand-soft: rgba(239, 108, 69, 0.18);
+  --info-site: #f5b94e;
+  --info-site-soft: rgba(245, 185, 78, 0.18);
+  --info-approved: #3ea86d;
+  --info-approved-soft: rgba(62, 168, 109, 0.18);
+
+  --accent-primary: #5b9bd5;
+  --accent-primary-hover: #7bb2e4;
+  --accent-primary-soft: rgba(91, 155, 213, 0.14);
+
+  --status-warn-bg: rgba(242, 169, 59, 0.12);
+  --status-warn-border: rgba(242, 169, 59, 0.4);
+  --status-warn-text: #f7c76e;
+
+  --status-fail-bg: rgba(228, 87, 46, 0.14);
+  --status-fail-border: rgba(228, 87, 46, 0.4);
+  --status-fail-text: #f59479;
+
+  --canvas-3d-bg: #0f1724;
+  --canvas-3d-border: #283852;
+  --canvas-3d-text: #e6edf7;
+
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.35);
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.45);
+  --shadow-lg: 0 20px 50px rgba(0, 0, 0, 0.6);
+}

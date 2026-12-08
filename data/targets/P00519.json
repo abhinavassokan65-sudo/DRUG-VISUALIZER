@@ -1,0 +1,2627 @@
+{
+  "generated_at": "2026-12-08T11:59:19Z",
+  "overview": {
+    "uniprot_id": "P00519",
+    "entry_id": "ABL1_HUMAN",
+    "symbol": "ABL1",
+    "synonyms": [
+      "ABL",
+      "JTK7"
+    ],
+    "name": "Tyrosine-protein kinase ABL1",
+    "alt_names": [
+      "Abelson murine leukemia viral oncogene homolog 1",
+      "Abelson tyrosine-protein kinase 1",
+      "Proto-oncogene c-Abl",
+      "p150"
+    ],
+    "organism": "Homo sapiens",
+    "length": 1130,
+    "mass_da": 122873,
+    "function": "Non-receptor tyrosine-protein kinase that plays a role in many key processes linked to cell growth and survival such as cytoskeleton remodeling in response to extracellular stimuli, cell motility and adhesion, receptor endocytosis, autophagy, DNA damage response and apoptosis. Coordinates actin remodeling through tyrosine phosphorylation of proteins controlling cytoskeleton dynamics like WASF3 (involved in branch formation); ANXA1 (involved in membrane anchoring); DBN1, DBNL, CTTN, RAPH1 and ENAH (involved in signaling); or MAPT and PXN (microtubule-binding proteins). Phosphorylation of WASF3 is critical for the stimulation of lamellipodia formation and cell migration. Involved in the regulation of cell adhesion and motility through phosphorylation of key regulators of these processes such as BCAR1, CRK, CRKL, DOK1, EFS or NEDD9 (PubMed:22810897). Phosphorylates multiple receptor tyrosine kinases and more particularly promotes endocytosis of EGFR, facilitates the formation of neuromuscular synapses through MUSK, inhibits PDGFRB-mediated chemotaxis and modulates the endocytosis of activated B-cell receptor complexes. Other substrates which are involved in endocytosis regulation are the caveolin (CAV1) and RIN1. Moreover, ABL1 regulates the CBL family of ubiquitin ligases that drive receptor down-regulation and actin remodeling. Phosphorylation of CBL leads to increased EGFR stability. Involved in late-stage autophagy by regulating positively the trafficking and function of lysosomal components. ABL1 targets to mitochondria in response to oxidative stress and thereby mediates mitochondrial dysfunction and cell death. In response to oxidative stress, phosphorylates serine/threonine kinase PRKD2 at 'Tyr-717' (PubMed:28428613). ABL1 is also translocated in the nucleus where it has DNA-binding activity and is involved in DNA-damage response and apoptosis. Many substrates are known mediators of DNA repair: DDB1, DDB2, ERCC3, ERCC6, RAD9A, RAD51, RAD52 or WRN. Activates the pro-apoptotic pathway when the DNA damage is too severe to be repaired. Phosphorylates TP73, a primary regulator for this type of damage-induced apoptosis. Phosphorylates the caspase CASP9 on 'Tyr-153' and regulates its processing in the apoptotic response to DNA damage. Phosphorylates PSMA7 that leads to an inhibition of proteasomal activity and cell cycle transition blocks. ABL1 also acts as a regulator of multiple pathological signaling cascades during infection. Several known tyrosine-phosphorylated microbial proteins have been identified as ABL1 substrates. This is the case of A36R of Vaccinia virus, Tir (translocated intimin receptor) of pathogenic E.coli and possibly Citrobacter, CagA (cytotoxin-associated gene A) of H.pylori, or AnkA (ankyrin repeat-containing protein A) of A.phagocytophilum. Pathogens can highjack ABL1 kinase signaling to reorganize the host actin cytoskeleton for multiple purposes, like facilitating intracellular movement and host cell exit. Finally, functions as its own regulator through autocatalytic activity as well as through phosphorylation of its inhibitor, ABI1. Regulates T-cell differentiation in a TBX21-dependent manner (By similarity). Positively regulates chemokine-mediated T-cell migration, polarization, and homing to lymph nodes and immune-challenged tissues, potentially via activation of NEDD9/HEF1 and RAP1 (By similarity). Phosphorylates TBX21 on tyrosine residues leading to an enhancement of its transcriptional activator activity (By similarity)",
+    "family": "Belongs to the protein kinase superfamily. Tyr protein kinase family. ABL subfamily",
+    "subcellular_locations": [
+      "Cytoplasm, cytoskeleton",
+      "Nucleus",
+      "Mitochondrion",
+      "Nucleus membrane"
+    ],
+    "ensembl_id": "ENSG00000097007",
+    "chembl_id": "CHEMBL1862",
+    "string_id": "9606.ENSP00000361423",
+    "pdb_count": 85,
+    "pdb_ids": [
+      "1AB2",
+      "1AWO",
+      "1BBZ",
+      "1JU5",
+      "1OPL",
+      "1ZZP",
+      "2ABL",
+      "2E2B",
+      "2F4J",
+      "2FO0",
+      "2G1T",
+      "2G2F",
+      "2G2H",
+      "2G2I",
+      "2GQG",
+      "2HIW",
+      "2HYY",
+      "2HZ0",
+      "2HZ4",
+      "2HZI",
+      "2O88",
+      "2V7A",
+      "3CS9",
+      "3EG0",
+      "3EG1",
+      "3EG2",
+      "3EG3",
+      "3EGU",
+      "3K2M",
+      "3PYY"
+    ],
+    "sites": [
+      {
+        "type": "Active site",
+        "start": 363,
+        "end": 363,
+        "description": "Proton acceptor",
+        "ligand": ""
+      },
+      {
+        "type": "Binding site",
+        "start": 248,
+        "end": 256,
+        "description": "",
+        "ligand": "ATP"
+      },
+      {
+        "type": "Binding site",
+        "start": 271,
+        "end": 271,
+        "description": "",
+        "ligand": "ATP"
+      },
+      {
+        "type": "Binding site",
+        "start": 316,
+        "end": 322,
+        "description": "",
+        "ligand": "ATP"
+      }
+    ],
+    "domains": [
+      {
+        "type": "Domain",
+        "start": 61,
+        "end": 121,
+        "description": "SH3"
+      },
+      {
+        "type": "Domain",
+        "start": 127,
+        "end": 217,
+        "description": "SH2"
+      },
+      {
+        "type": "Domain",
+        "start": 242,
+        "end": 493,
+        "description": "Protein kinase"
+      },
+      {
+        "type": "Region",
+        "start": 1,
+        "end": 60,
+        "description": "CAP"
+      },
+      {
+        "type": "Region",
+        "start": 518,
+        "end": 996,
+        "description": "Disordered"
+      },
+      {
+        "type": "Region",
+        "start": 869,
+        "end": 968,
+        "description": "DNA-binding"
+      },
+      {
+        "type": "Region",
+        "start": 953,
+        "end": 1130,
+        "description": "F-actin-binding"
+      }
+    ]
+  },
+  "structures": [
+    {
+      "pdb_id": "2HYY",
+      "title": "Human Abl kinase domain in complex with imatinib (STI571, Glivec)",
+      "method": "X-ray",
+      "resolution": 2.4,
+      "release_date": "2007-01-16",
+      "ligands": [
+        {
+          "comp_id": "STI",
+          "name": "4-(4-METHYL-PIPERAZIN-1-YLMETHYL)-N-[4-METHYL-3-(4-PYRIDIN-3-YL-PYRIMIDIN-2-YLAMINO)-PHENYL]-BENZAMIDE",
+          "formula": "C29 H31 N7 O",
+          "mw": 493.603,
+          "smiles": "Cc1ccc(cc1Nc2nccc(n2)c3cccnc3)NC(=O)c4ccc(cc4)CN5CCN(CC5)C",
+          "inchikey": "KTUFNOKKBVMGRW-UHFFFAOYSA-N"
+        }
+      ],
+      "cif_url": "https://files.rcsb.org/download/2HYY.cif"
+    },
+    {
+      "pdb_id": "2G1T",
+      "title": "A Src-like Inactive Conformation in the Abl Tyrosine Kinase Domain",
+      "method": "X-ray",
+      "resolution": 1.8,
+      "release_date": "2006-05-23",
+      "ligands": [
+        {
+          "comp_id": "112",
+          "name": "THIOPHOSPHORIC ACID O-((ADENOSYL-PHOSPHO)PHOSPHO)-S-ACETAMIDYL-DIESTER",
+          "formula": "C12 H19 N6 O13 P3 S",
+          "mw": 580.298,
+          "smiles": "c1nc(c2c(n1)n(cn2)[C@H]3[C@@H]([C@@H]([C@H](O3)CO[P@](=O)(O)O[P@](=O)(O)O[P@@](=O)(O)SCC(=O)N)O)O)N",
+          "inchikey": "ZAOVTTQZIXCKOL-JJNLEZRASA-N"
+        }
+      ],
+      "cif_url": "https://files.rcsb.org/download/2G1T.cif"
+    },
+    {
+      "pdb_id": "2F4J",
+      "title": "Structure of the Kinase Domain of an Imatinib-Resistant Abl Mutant in Complex with the Aurora Kinase Inhibitor VX-680",
+      "method": "X-ray",
+      "resolution": 1.91,
+      "release_date": "2006-01-24",
+      "ligands": [
+        {
+          "comp_id": "VX6",
+          "name": "N-[4-({4-(4-methylpiperazin-1-yl)-6-[(5-methyl-1H-pyrazol-3-yl)amino]pyrimidin-2-yl}sulfanyl)phenyl]cyclopropanecarboxamide",
+          "formula": "C23 H28 N8 O S",
+          "mw": 464.586,
+          "smiles": "Cc1cc(n[nH]1)Nc2cc(nc(n2)Sc3ccc(cc3)NC(=O)C4CC4)N5CCN(CC5)C",
+          "inchikey": "GCIKSSRWRFVXBI-UHFFFAOYSA-N"
+        }
+      ],
+      "cif_url": "https://files.rcsb.org/download/2F4J.cif"
+    },
+    {
+      "pdb_id": "2G2H",
+      "title": "A Src-like Inactive Conformation in the Abl Tyrosine Kinase Domain",
+      "method": "X-ray",
+      "resolution": 2.0,
+      "release_date": "2006-05-23",
+      "ligands": [
+        {
+          "comp_id": "P16",
+          "name": "6-(2,6-DICHLOROPHENYL)-2-{[3-(HYDROXYMETHYL)PHENYL]AMINO}-8-METHYLPYRIDO[2,3-D]PYRIMIDIN-7(8H)-ONE",
+          "formula": "C21 H16 Cl2 N4 O2",
+          "mw": 427.283,
+          "smiles": "CN1c2c(cnc(n2)Nc3cccc(c3)CO)C=C(C1=O)c4c(cccc4Cl)Cl",
+          "inchikey": "ZIQFYVPVJZEOFS-UHFFFAOYSA-N"
+        }
+      ],
+      "cif_url": "https://files.rcsb.org/download/2G2H.cif"
+    },
+    {
+      "pdb_id": "2HZ0",
+      "title": "Abl kinase domain in complex with NVP-AEG082",
+      "method": "X-ray",
+      "resolution": 2.1,
+      "release_date": "2007-01-16",
+      "ligands": [
+        {
+          "comp_id": "GIN",
+          "name": "2-{[(6-OXO-1,6-DIHYDROPYRIDIN-3-YL)METHYL]AMINO}-N-[4-PROPYL-3-(TRIFLUOROMETHYL)PHENYL]BENZAMIDE",
+          "formula": "C23 H22 F3 N3 O2",
+          "mw": 429.435,
+          "smiles": "CCCc1ccc(cc1C(F)(F)F)NC(=O)c2ccccc2NCC3=CNC(=O)C=C3",
+          "inchikey": "SHSORWZDEKFFLP-UHFFFAOYSA-N"
+        }
+      ],
+      "cif_url": "https://files.rcsb.org/download/2HZ0.cif"
+    },
+    {
+      "pdb_id": "2E2B",
+      "title": "Crystal structure of the c-Abl kinase domain in complex with INNO-406",
+      "method": "X-ray",
+      "resolution": 2.2,
+      "release_date": "2007-05-22",
+      "ligands": [
+        {
+          "comp_id": "406",
+          "name": "N-[3-(4,5'-BIPYRIMIDIN-2-YLAMINO)-4-METHYLPHENYL]-4-{[(3S)-3-(DIMETHYLAMINO)PYRROLIDIN-1-YL]METHYL}-3-(TRIFLUOROMETHYL)\nBENZAMIDE",
+          "formula": "C30 H31 F3 N8 O",
+          "mw": 576.615,
+          "smiles": "Cc1ccc(cc1Nc2nccc(n2)c3cncnc3)NC(=O)c4ccc(c(c4)C(F)(F)F)C[N@@]5CC[C@@H](C5)N(C)C",
+          "inchikey": "ZGBAJMQHJDFTQJ-DEOSSOPVSA-N"
+        }
+      ],
+      "cif_url": "https://files.rcsb.org/download/2E2B.cif"
+    },
+    {
+      "pdb_id": "2HIW",
+      "title": "Crystal Structure of Inactive Conformation Abl Kinase Catalytic Domain Complexed with Type II Inhibitor",
+      "method": "X-ray",
+      "resolution": 2.2,
+      "release_date": "2006-08-22",
+      "ligands": [
+        {
+          "comp_id": "7MP",
+          "name": "7-AMINO-1-METHYL-3-(2-METHYL-5-{[3-(TRIFLUOROMETHYL)BENZOYL]AMINO}PHENYL)-2-OXO-2,3-DIHYDROPYRIMIDO[4,5-D]PYRIMIDIN-1-IUM",
+          "formula": "C22 H18 F3 N6 O2",
+          "mw": 455.413,
+          "smiles": "Cc1ccc(cc1N2C=C3C=NC(=NC3=[N+](C2=O)C)N)NC(=O)c4cccc(c4)C(F)(F)F",
+          "inchikey": "SQOIIWIQKKMCCG-UHFFFAOYSA-O"
+        }
+      ],
+      "cif_url": "https://files.rcsb.org/download/2HIW.cif"
+    },
+    {
+      "pdb_id": "2FO0",
+      "title": "Organization of the SH3-SH2 Unit in Active and Inactive Forms of the c-Abl Tyrosine Kinase",
+      "method": "X-ray",
+      "resolution": 2.27,
+      "release_date": "2006-03-21",
+      "ligands": [
+        {
+          "comp_id": "MYR",
+          "name": "MYRISTIC ACID",
+          "formula": "C14 H28 O2",
+          "mw": 228.371,
+          "smiles": "CCCCCCCCCCCCCC(=O)O",
+          "inchikey": "TUNFSRHWOTWDNC-UHFFFAOYSA-N"
+        },
+        {
+          "comp_id": "P16",
+          "name": "6-(2,6-DICHLOROPHENYL)-2-{[3-(HYDROXYMETHYL)PHENYL]AMINO}-8-METHYLPYRIDO[2,3-D]PYRIMIDIN-7(8H)-ONE",
+          "formula": "C21 H16 Cl2 N4 O2",
+          "mw": 427.283,
+          "smiles": "CN1c2c(cnc(n2)Nc3cccc(c3)CO)C=C(C1=O)c4c(cccc4Cl)Cl",
+          "inchikey": "ZIQFYVPVJZEOFS-UHFFFAOYSA-N"
+        }
+      ],
+      "cif_url": "https://files.rcsb.org/download/2FO0.cif"
+    },
+    {
+      "pdb_id": "2GQG",
+      "title": "X-ray Crystal Structure of Dasatinib (BMS-354825) Bound to Activated ABL Kinase Domain",
+      "method": "X-ray",
+      "resolution": 2.4,
+      "release_date": "2006-11-21",
+      "ligands": [
+        {
+          "comp_id": "1N1",
+          "name": "N-(2-CHLORO-6-METHYLPHENYL)-2-({6-[4-(2-HYDROXYETHYL)PIPERAZIN-1-YL]-2-METHYLPYRIMIDIN-4-YL}AMINO)-1,3-THIAZOLE-5-CARBOXAMIDE",
+          "formula": "C22 H26 Cl N7 O2 S",
+          "mw": 488.006,
+          "smiles": "Cc1cccc(c1NC(=O)c2cnc(s2)Nc3cc(nc(n3)C)N4CCN(CC4)CCO)Cl",
+          "inchikey": "ZBNZXTGUTAYRHI-UHFFFAOYSA-N"
+        }
+      ],
+      "cif_url": "https://files.rcsb.org/download/2GQG.cif"
+    },
+    {
+      "pdb_id": "2G2F",
+      "title": "A Src-like Inactive Conformation in the Abl Tyrosine Kinase Domain",
+      "method": "X-ray",
+      "resolution": 2.7,
+      "release_date": "2006-05-23",
+      "ligands": [
+        {
+          "comp_id": "AGS",
+          "name": "PHOSPHOTHIOPHOSPHORIC ACID-ADENYLATE ESTER",
+          "formula": "C10 H16 N5 O12 P3 S",
+          "mw": 523.247,
+          "smiles": "c1nc(c2c(n1)n(cn2)[C@H]3[C@@H]([C@@H]([C@H](O3)COP(=O)(O)OP(=O)(O)OP(=S)(O)O)O)O)N",
+          "inchikey": "NLTUCYMLOPLUHL-KQYNXXCUSA-N"
+        },
+        {
+          "comp_id": "112",
+          "name": "THIOPHOSPHORIC ACID O-((ADENOSYL-PHOSPHO)PHOSPHO)-S-ACETAMIDYL-DIESTER",
+          "formula": "C12 H19 N6 O13 P3 S",
+          "mw": 580.298,
+          "smiles": "c1nc(c2c(n1)n(cn2)[C@H]3[C@@H]([C@@H]([C@H](O3)CO[P@](=O)(O)O[P@](=O)(O)O[P@@](=O)(O)SCC(=O)N)O)O)N",
+          "inchikey": "ZAOVTTQZIXCKOL-JJNLEZRASA-N"
+        }
+      ],
+      "cif_url": "https://files.rcsb.org/download/2G2F.cif"
+    },
+    {
+      "pdb_id": "2G2I",
+      "title": "A Src-like Inactive Conformation in the Abl Tyrosine Kinase Domain",
+      "method": "X-ray",
+      "resolution": 3.12,
+      "release_date": "2006-05-23",
+      "ligands": [
+        {
+          "comp_id": "ADP",
+          "name": "ADENOSINE-5'-DIPHOSPHATE",
+          "formula": "C10 H15 N5 O10 P2",
+          "mw": 427.201,
+          "smiles": "c1nc(c2c(n1)n(cn2)[C@H]3[C@@H]([C@@H]([C@H](O3)CO[P@](=O)(O)OP(=O)(O)O)O)O)N",
+          "inchikey": "XTWYTFMLZFPYCI-KQYNXXCUSA-N"
+        }
+      ],
+      "cif_url": "https://files.rcsb.org/download/2G2I.cif"
+    },
+    {
+      "pdb_id": "1OPL",
+      "title": "Structural basis for the auto-inhibition of c-Abl tyrosine kinase",
+      "method": "X-ray",
+      "resolution": 3.42,
+      "release_date": "2003-04-08",
+      "ligands": [
+        {
+          "comp_id": "MYR",
+          "name": "MYRISTIC ACID",
+          "formula": "C14 H28 O2",
+          "mw": 228.371,
+          "smiles": "CCCCCCCCCCCCCC(=O)O",
+          "inchikey": "TUNFSRHWOTWDNC-UHFFFAOYSA-N"
+        },
+        {
+          "comp_id": "P16",
+          "name": "6-(2,6-DICHLOROPHENYL)-2-{[3-(HYDROXYMETHYL)PHENYL]AMINO}-8-METHYLPYRIDO[2,3-D]PYRIMIDIN-7(8H)-ONE",
+          "formula": "C21 H16 Cl2 N4 O2",
+          "mw": 427.283,
+          "smiles": "CN1c2c(cnc(n2)Nc3cccc(c3)CO)C=C(C1=O)c4c(cccc4Cl)Cl",
+          "inchikey": "ZIQFYVPVJZEOFS-UHFFFAOYSA-N"
+        }
+      ],
+      "cif_url": "https://files.rcsb.org/download/1OPL.cif"
+    },
+    {
+      "pdb_id": "1BBZ",
+      "title": "CRYSTAL STRUCTURE OF THE ABL-SH3 DOMAIN COMPLEXED WITH A DESIGNED HIGH-AFFINITY PEPTIDE LIGAND: IMPLICATIONS FOR SH3-LIGAND INTERACTIONS",
+      "method": "X-ray",
+      "resolution": 1.65,
+      "release_date": "1998-11-25",
+      "ligands": [],
+      "cif_url": "https://files.rcsb.org/download/1BBZ.cif"
+    },
+    {
+      "pdb_id": "2ABL",
+      "title": "SH3-SH2 DOMAIN FRAGMENT OF HUMAN BCR-ABL TYROSINE KINASE",
+      "method": "X-ray",
+      "resolution": 2.5,
+      "release_date": "1997-09-04",
+      "ligands": [],
+      "cif_url": "https://files.rcsb.org/download/2ABL.cif"
+    },
+    {
+      "pdb_id": "1AB2",
+      "title": "THREE-DIMENSIONAL SOLUTION STRUCTURE OF THE SRC HOMOLOGY 2 DOMAIN OF C-ABL",
+      "method": "NMR",
+      "resolution": null,
+      "release_date": "1994-01-31",
+      "ligands": [],
+      "cif_url": "https://files.rcsb.org/download/1AB2.cif"
+    },
+    {
+      "pdb_id": "1AWO",
+      "title": "THE SOLUTION NMR STRUCTURE OF ABL SH3 AND ITS RELATIONSHIP TO SH2 IN THE SH(32) CONSTRUCT, 20 STRUCTURES",
+      "method": "NMR",
+      "resolution": null,
+      "release_date": "1998-01-28",
+      "ligands": [],
+      "cif_url": "https://files.rcsb.org/download/1AWO.cif"
+    },
+    {
+      "pdb_id": "1JU5",
+      "title": "Ternary complex of an Crk SH2 domain, Crk-derived phophopeptide, and Abl SH3 domain by NMR spectroscopy",
+      "method": "NMR",
+      "resolution": null,
+      "release_date": "2002-11-06",
+      "ligands": [],
+      "cif_url": "https://files.rcsb.org/download/1JU5.cif"
+    },
+    {
+      "pdb_id": "1ZZP",
+      "title": "Solution structure of the F-actin binding domain of Bcr-Abl/c-Abl",
+      "method": "NMR",
+      "resolution": null,
+      "release_date": "2005-08-30",
+      "ligands": [],
+      "cif_url": "https://files.rcsb.org/download/1ZZP.cif"
+    }
+  ],
+  "alphafold": {
+    "entry_id": "AF-P00519-F1",
+    "latest_version": 6,
+    "cif_url": "https://alphafold.ebi.ac.uk/files/AF-P00519-F1-model_v6.cif",
+    "pdb_url": "https://alphafold.ebi.ac.uk/files/AF-P00519-F1-model_v6.pdb",
+    "pae_image_url": "https://alphafold.ebi.ac.uk/files/AF-P00519-F1-predicted_aligned_error_v6.png",
+    "global_plddt": 63.38,
+    "model_created_date": "2025-08-01T00:00:00Z"
+  },
+  "drugs": [
+    {
+      "chembl_id": "CHEMBL4208229",
+      "name": "ASCIMINIB",
+      "molecule_type": "Small molecule",
+      "mechanism": "Tyrosine-protein kinase ABL inhibitor",
+      "action_type": "INHIBITOR",
+      "max_phase": 4.0,
+      "first_approval": null,
+      "synonyms": [],
+      "source_type": "Open Targets + PubChem",
+      "pchembl": null,
+      "smiles": "C1CN(CC1O)C2=C(C=C(C=N2)C(=O)NC3=CC=C(C=C3)OC(F)(F)Cl)C4=CC=NN4",
+      "inchikey": "VOVZXURTCKPRDQ-CQSZACIVSA-N",
+      "formula": "C20H18ClF2N5O3",
+      "mw": 449.8,
+      "alogp": 3.0,
+      "hbd": 3,
+      "hba": 8,
+      "psa": 103.0,
+      "rtb": 6,
+      "pubchem_cid": 72165228,
+      "lipinski": {
+        "passes": true,
+        "violations": 0,
+        "checks": [
+          {
+            "rule": "MW <= 500 Da",
+            "value": 449.8,
+            "pass": true,
+            "unit": "Da"
+          },
+          {
+            "rule": "LogP <= 5",
+            "value": 3.0,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Donors <= 5",
+            "value": 3.0,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Acceptors <= 10",
+            "value": 8.0,
+            "pass": true,
+            "unit": ""
+          }
+        ],
+        "veber_passes": true
+      }
+    },
+    {
+      "chembl_id": "CHEMBL4297220",
+      "name": "ASCIMINIB HYDROCHLORIDE",
+      "molecule_type": "Small molecule",
+      "mechanism": "Bcr/Abl fusion protein inhibitor",
+      "action_type": "INHIBITOR",
+      "max_phase": 4.0,
+      "first_approval": null,
+      "synonyms": [],
+      "source_type": "Open Targets + PubChem",
+      "pchembl": null,
+      "smiles": "C1CN(CC1O)C2=C(C=C(C=N2)C(=O)NC3=CC=C(C=C3)OC(F)(F)Cl)C4=CC=NN4.Cl",
+      "inchikey": "HGCOOPLEWPBLOY-PFEQFJNWSA-N",
+      "formula": "C20H19Cl2F2N5O3",
+      "mw": 486.3,
+      "alogp": null,
+      "hbd": 4,
+      "hba": 8,
+      "psa": 103.0,
+      "rtb": 6,
+      "pubchem_cid": 133082086,
+      "lipinski": {
+        "passes": true,
+        "violations": 0,
+        "checks": [
+          {
+            "rule": "MW <= 500 Da",
+            "value": 486.3,
+            "pass": true,
+            "unit": "Da"
+          },
+          {
+            "rule": "LogP <= 5",
+            "value": null,
+            "pass": null,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Donors <= 5",
+            "value": 4.0,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Acceptors <= 10",
+            "value": 8.0,
+            "pass": true,
+            "unit": ""
+          }
+        ],
+        "veber_passes": true
+      }
+    },
+    {
+      "chembl_id": "CHEMBL288441",
+      "name": "BOSUTINIB",
+      "molecule_type": "Small molecule",
+      "mechanism": "Tyrosine-protein kinase ABL inhibitor",
+      "action_type": "INHIBITOR",
+      "max_phase": 4.0,
+      "first_approval": null,
+      "synonyms": [],
+      "source_type": "Open Targets + PubChem",
+      "pchembl": null,
+      "smiles": "CN1CCN(CC1)CCCOC2=C(C=C3C(=C2)N=CC(=C3NC4=CC(=C(C=C4Cl)Cl)OC)C#N)OC",
+      "inchikey": "UBPYILGKFZZVDX-UHFFFAOYSA-N",
+      "formula": "C26H29Cl2N5O3",
+      "mw": 530.4,
+      "alogp": 5.4,
+      "hbd": 1,
+      "hba": 8,
+      "psa": 82.9,
+      "rtb": 9,
+      "pubchem_cid": 5328940,
+      "lipinski": {
+        "passes": false,
+        "violations": 2,
+        "checks": [
+          {
+            "rule": "MW <= 500 Da",
+            "value": 530.4,
+            "pass": false,
+            "unit": "Da"
+          },
+          {
+            "rule": "LogP <= 5",
+            "value": 5.4,
+            "pass": false,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Donors <= 5",
+            "value": 1.0,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Acceptors <= 10",
+            "value": 8.0,
+            "pass": true,
+            "unit": ""
+          }
+        ],
+        "veber_passes": true
+      }
+    },
+    {
+      "chembl_id": "CHEMBL2095206",
+      "name": "BOSUTINIB MONOHYDRATE",
+      "molecule_type": "Small molecule",
+      "mechanism": "Bcr/Abl fusion protein inhibitor",
+      "action_type": "INHIBITOR",
+      "max_phase": 4.0,
+      "first_approval": null,
+      "synonyms": [],
+      "source_type": "Open Targets + PubChem",
+      "pchembl": null,
+      "smiles": "CN1CCN(CC1)CCCOC2=C(C=C3C(=C2)N=CC(=C3NC4=CC(=C(C=C4Cl)Cl)OC)C#N)OC.O",
+      "inchikey": "BXPOSPOKHGNMEP-UHFFFAOYSA-N",
+      "formula": "C26H31Cl2N5O4",
+      "mw": 548.5,
+      "alogp": null,
+      "hbd": 2,
+      "hba": 9,
+      "psa": 83.9,
+      "rtb": 9,
+      "pubchem_cid": 11990828,
+      "lipinski": {
+        "passes": true,
+        "violations": 1,
+        "checks": [
+          {
+            "rule": "MW <= 500 Da",
+            "value": 548.5,
+            "pass": false,
+            "unit": "Da"
+          },
+          {
+            "rule": "LogP <= 5",
+            "value": null,
+            "pass": null,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Donors <= 5",
+            "value": 2.0,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Acceptors <= 10",
+            "value": 9.0,
+            "pass": true,
+            "unit": ""
+          }
+        ],
+        "veber_passes": true
+      }
+    },
+    {
+      "chembl_id": "CHEMBL5416410",
+      "name": "DASATINIB",
+      "molecule_type": "Small molecule",
+      "mechanism": "Bcr/Abl fusion protein inhibitor",
+      "action_type": "INHIBITOR",
+      "max_phase": 4.0,
+      "first_approval": null,
+      "synonyms": [],
+      "source_type": "Open Targets + PubChem",
+      "pchembl": null,
+      "smiles": "CC1=C(C(=CC=C1)Cl)NC(=O)C2=CN=C(S2)NC3=CC(=NC(=N3)C)N4CCN(CC4)CCO",
+      "inchikey": "ZBNZXTGUTAYRHI-UHFFFAOYSA-N",
+      "formula": "C22H26ClN7O2S",
+      "mw": 488.0,
+      "alogp": 3.6,
+      "hbd": 3,
+      "hba": 9,
+      "psa": 135.0,
+      "rtb": 7,
+      "pubchem_cid": 3062316,
+      "lipinski": {
+        "passes": true,
+        "violations": 0,
+        "checks": [
+          {
+            "rule": "MW <= 500 Da",
+            "value": 488.0,
+            "pass": true,
+            "unit": "Da"
+          },
+          {
+            "rule": "LogP <= 5",
+            "value": 3.6,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Donors <= 5",
+            "value": 3.0,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Acceptors <= 10",
+            "value": 9.0,
+            "pass": true,
+            "unit": ""
+          }
+        ],
+        "veber_passes": true
+      }
+    },
+    {
+      "chembl_id": "CHEMBL1421",
+      "name": "DASATINIB ANHYDROUS",
+      "molecule_type": "Small molecule",
+      "mechanism": "Tyrosine-protein kinase ABL inhibitor",
+      "action_type": "INHIBITOR",
+      "max_phase": 4.0,
+      "first_approval": null,
+      "synonyms": [],
+      "source_type": "Open Targets + PubChem",
+      "pchembl": null,
+      "smiles": "CC1=C(C(=CC=C1)Cl)NC(=O)C2=CN=C(S2)NC3=CC(=NC(=N3)C)N4CCN(CC4)CCO",
+      "inchikey": "ZBNZXTGUTAYRHI-UHFFFAOYSA-N",
+      "formula": "C22H26ClN7O2S",
+      "mw": 488.0,
+      "alogp": 3.6,
+      "hbd": 3,
+      "hba": 9,
+      "psa": 135.0,
+      "rtb": 7,
+      "pubchem_cid": 3062316,
+      "lipinski": {
+        "passes": true,
+        "violations": 0,
+        "checks": [
+          {
+            "rule": "MW <= 500 Da",
+            "value": 488.0,
+            "pass": true,
+            "unit": "Da"
+          },
+          {
+            "rule": "LogP <= 5",
+            "value": 3.6,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Donors <= 5",
+            "value": 3.0,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Acceptors <= 10",
+            "value": 9.0,
+            "pass": true,
+            "unit": ""
+          }
+        ],
+        "veber_passes": true
+      }
+    },
+    {
+      "chembl_id": "CHEMBL3545413",
+      "name": "FLUMATINIB",
+      "molecule_type": "Small molecule",
+      "mechanism": "Tyrosine-protein kinase ABL inhibitor",
+      "action_type": "INHIBITOR",
+      "max_phase": 4.0,
+      "first_approval": null,
+      "synonyms": [],
+      "source_type": "Open Targets + PubChem",
+      "pchembl": null,
+      "smiles": "CC1=C(C=C(C=N1)NC(=O)C2=CC(=C(C=C2)CN3CCN(CC3)C)C(F)(F)F)NC4=NC=CC(=N4)C5=CN=CC=C5",
+      "inchikey": "BJCJYEYYYGBROF-UHFFFAOYSA-N",
+      "formula": "C29H29F3N8O",
+      "mw": 562.6,
+      "alogp": 3.4,
+      "hbd": 2,
+      "hba": 11,
+      "psa": 99.2,
+      "rtb": 7,
+      "pubchem_cid": 46848036,
+      "lipinski": {
+        "passes": false,
+        "violations": 2,
+        "checks": [
+          {
+            "rule": "MW <= 500 Da",
+            "value": 562.6,
+            "pass": false,
+            "unit": "Da"
+          },
+          {
+            "rule": "LogP <= 5",
+            "value": 3.4,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Donors <= 5",
+            "value": 2.0,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Acceptors <= 10",
+            "value": 11.0,
+            "pass": false,
+            "unit": ""
+          }
+        ],
+        "veber_passes": true
+      }
+    },
+    {
+      "chembl_id": "CHEMBL941",
+      "name": "IMATINIB",
+      "molecule_type": "Small molecule",
+      "mechanism": "Tyrosine-protein kinase ABL inhibitor",
+      "action_type": "INHIBITOR",
+      "max_phase": 4.0,
+      "first_approval": null,
+      "synonyms": [],
+      "source_type": "Open Targets + PubChem",
+      "pchembl": null,
+      "lipinski": {
+        "passes": null,
+        "violations": null,
+        "checks": [
+          {
+            "rule": "MW <= 500 Da",
+            "value": null,
+            "pass": null,
+            "unit": "Da"
+          },
+          {
+            "rule": "LogP <= 5",
+            "value": null,
+            "pass": null,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Donors <= 5",
+            "value": null,
+            "pass": null,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Acceptors <= 10",
+            "value": null,
+            "pass": null,
+            "unit": ""
+          }
+        ],
+        "veber_passes": null
+      }
+    },
+    {
+      "chembl_id": "CHEMBL1642",
+      "name": "IMATINIB MESYLATE",
+      "molecule_type": "Small molecule",
+      "mechanism": "Tyrosine-protein kinase ABL inhibitor",
+      "action_type": "INHIBITOR",
+      "max_phase": 4.0,
+      "first_approval": null,
+      "synonyms": [],
+      "source_type": "Open Targets + PubChem",
+      "pchembl": null,
+      "smiles": "CC1=C(C=C(C=C1)NC(=O)C2=CC=C(C=C2)CN3CCN(CC3)C)NC4=NC=CC(=N4)C5=CN=CC=C5.CS(=O)(=O)O",
+      "inchikey": "YLMAHDNUQAMNNX-UHFFFAOYSA-N",
+      "formula": "C30H35N7O4S",
+      "mw": 589.7,
+      "alogp": null,
+      "hbd": 3,
+      "hba": 10,
+      "psa": 149.0,
+      "rtb": 7,
+      "pubchem_cid": 123596,
+      "lipinski": {
+        "passes": true,
+        "violations": 1,
+        "checks": [
+          {
+            "rule": "MW <= 500 Da",
+            "value": 589.7,
+            "pass": false,
+            "unit": "Da"
+          },
+          {
+            "rule": "LogP <= 5",
+            "value": null,
+            "pass": null,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Donors <= 5",
+            "value": 3.0,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Acceptors <= 10",
+            "value": 10.0,
+            "pass": true,
+            "unit": ""
+          }
+        ],
+        "veber_passes": false
+      }
+    },
+    {
+      "chembl_id": "CHEMBL255863",
+      "name": "NILOTINIB",
+      "molecule_type": "Small molecule",
+      "mechanism": "Tyrosine-protein kinase ABL inhibitor",
+      "action_type": "INHIBITOR",
+      "max_phase": 4.0,
+      "first_approval": null,
+      "synonyms": [],
+      "source_type": "Open Targets + PubChem",
+      "pchembl": null,
+      "smiles": "CC1=C(C=C(C=C1)C(=O)NC2=CC(=CC(=C2)C(F)(F)F)N3C=C(N=C3)C)NC4=NC=CC(=N4)C5=CN=CC=C5",
+      "inchikey": "HHZIURLSWUIHRB-UHFFFAOYSA-N",
+      "formula": "C28H22F3N7O",
+      "mw": 529.5,
+      "alogp": 4.9,
+      "hbd": 2,
+      "hba": 9,
+      "psa": 97.6,
+      "rtb": 6,
+      "pubchem_cid": 644241,
+      "lipinski": {
+        "passes": true,
+        "violations": 1,
+        "checks": [
+          {
+            "rule": "MW <= 500 Da",
+            "value": 529.5,
+            "pass": false,
+            "unit": "Da"
+          },
+          {
+            "rule": "LogP <= 5",
+            "value": 4.9,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Donors <= 5",
+            "value": 2.0,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Acceptors <= 10",
+            "value": 9.0,
+            "pass": true,
+            "unit": ""
+          }
+        ],
+        "veber_passes": true
+      }
+    },
+    {
+      "chembl_id": "CHEMBL1201740",
+      "name": "NILOTINIB HYDROCHLORIDE MONOHYDRATE",
+      "molecule_type": "Small molecule",
+      "mechanism": "Tyrosine-protein kinase ABL inhibitor",
+      "action_type": "INHIBITOR",
+      "max_phase": 4.0,
+      "first_approval": null,
+      "synonyms": [],
+      "source_type": "Open Targets + PubChem",
+      "pchembl": null,
+      "smiles": "CC1=C(C=C(C=C1)C(=O)NC2=CC(=CC(=C2)C(F)(F)F)N3C=C(N=C3)C)NC4=NC=CC(=N4)C5=CN=CC=C5.O.Cl",
+      "inchikey": "YCBPQSYLYYBPDW-UHFFFAOYSA-N",
+      "formula": "C28H25ClF3N7O2",
+      "mw": 584.0,
+      "alogp": null,
+      "hbd": 4,
+      "hba": 10,
+      "psa": 98.6,
+      "rtb": 6,
+      "pubchem_cid": 16757572,
+      "lipinski": {
+        "passes": true,
+        "violations": 1,
+        "checks": [
+          {
+            "rule": "MW <= 500 Da",
+            "value": 584.0,
+            "pass": false,
+            "unit": "Da"
+          },
+          {
+            "rule": "LogP <= 5",
+            "value": null,
+            "pass": null,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Donors <= 5",
+            "value": 4.0,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Acceptors <= 10",
+            "value": 10.0,
+            "pass": true,
+            "unit": ""
+          }
+        ],
+        "veber_passes": true
+      }
+    },
+    {
+      "chembl_id": "CHEMBL1171837",
+      "name": "PONATINIB",
+      "molecule_type": "Small molecule",
+      "mechanism": "Bcr/Abl fusion protein inhibitor",
+      "action_type": "INHIBITOR",
+      "max_phase": 4.0,
+      "first_approval": null,
+      "synonyms": [],
+      "source_type": "Open Targets + PubChem",
+      "pchembl": null,
+      "smiles": "CC1=C(C=C(C=C1)C(=O)NC2=CC(=C(C=C2)CN3CCN(CC3)C)C(F)(F)F)C#CC4=CN=C5N4N=CC=C5",
+      "inchikey": "PHXJVRSECIGDHY-UHFFFAOYSA-N",
+      "formula": "C29H27F3N6O",
+      "mw": 532.6,
+      "alogp": 4.1,
+      "hbd": 1,
+      "hba": 8,
+      "psa": 65.8,
+      "rtb": 6,
+      "pubchem_cid": 24826799,
+      "lipinski": {
+        "passes": true,
+        "violations": 1,
+        "checks": [
+          {
+            "rule": "MW <= 500 Da",
+            "value": 532.6,
+            "pass": false,
+            "unit": "Da"
+          },
+          {
+            "rule": "LogP <= 5",
+            "value": 4.1,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Donors <= 5",
+            "value": 1.0,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Acceptors <= 10",
+            "value": 8.0,
+            "pass": true,
+            "unit": ""
+          }
+        ],
+        "veber_passes": true
+      }
+    },
+    {
+      "chembl_id": "CHEMBL2105708",
+      "name": "PONATINIB HYDROCHLORIDE",
+      "molecule_type": "Small molecule",
+      "mechanism": "Bcr/Abl fusion protein inhibitor",
+      "action_type": "INHIBITOR",
+      "max_phase": 4.0,
+      "first_approval": null,
+      "synonyms": [],
+      "source_type": "Open Targets + PubChem",
+      "pchembl": null,
+      "smiles": "CC1=C(C=C(C=C1)C(=O)NC2=CC(=C(C=C2)CN3CCN(CC3)C)C(F)(F)F)C#CC4=CN=C5N4N=CC=C5.Cl",
+      "inchikey": "BWTNNZPNKQIADY-UHFFFAOYSA-N",
+      "formula": "C29H28ClF3N6O",
+      "mw": 569.0,
+      "alogp": null,
+      "hbd": 2,
+      "hba": 8,
+      "psa": 65.8,
+      "rtb": 6,
+      "pubchem_cid": 46908927,
+      "lipinski": {
+        "passes": true,
+        "violations": 1,
+        "checks": [
+          {
+            "rule": "MW <= 500 Da",
+            "value": 569.0,
+            "pass": false,
+            "unit": "Da"
+          },
+          {
+            "rule": "LogP <= 5",
+            "value": null,
+            "pass": null,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Donors <= 5",
+            "value": 2.0,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Acceptors <= 10",
+            "value": 8.0,
+            "pass": true,
+            "unit": ""
+          }
+        ],
+        "veber_passes": true
+      }
+    },
+    {
+      "chembl_id": "CHEMBL1946170",
+      "name": "REGORAFENIB",
+      "molecule_type": "Small molecule",
+      "mechanism": "Tyrosine-protein kinase ABL inhibitor",
+      "action_type": "INHIBITOR",
+      "max_phase": 4.0,
+      "first_approval": null,
+      "synonyms": [],
+      "source_type": "Open Targets + PubChem",
+      "pchembl": null,
+      "smiles": "CNC(=O)C1=NC=CC(=C1)OC2=CC(=C(C=C2)NC(=O)NC3=CC(=C(C=C3)Cl)C(F)(F)F)F",
+      "inchikey": "FNHKPVJBJVTLMP-UHFFFAOYSA-N",
+      "formula": "C21H15ClF4N4O3",
+      "mw": 482.8,
+      "alogp": 4.2,
+      "hbd": 3,
+      "hba": 8,
+      "psa": 92.4,
+      "rtb": 5,
+      "pubchem_cid": 11167602,
+      "lipinski": {
+        "passes": true,
+        "violations": 0,
+        "checks": [
+          {
+            "rule": "MW <= 500 Da",
+            "value": 482.8,
+            "pass": true,
+            "unit": "Da"
+          },
+          {
+            "rule": "LogP <= 5",
+            "value": 4.2,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Donors <= 5",
+            "value": 3.0,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Acceptors <= 10",
+            "value": 8.0,
+            "pass": true,
+            "unit": ""
+          }
+        ],
+        "veber_passes": true
+      }
+    },
+    {
+      "chembl_id": "CHEMBL3948730",
+      "name": "UMBRALISIB",
+      "molecule_type": "Small molecule",
+      "mechanism": "PI3-kinase p110-delta subunit inhibitor",
+      "action_type": "INHIBITOR",
+      "max_phase": 4.0,
+      "first_approval": null,
+      "synonyms": [],
+      "source_type": "Open Targets + PubChem",
+      "pchembl": null,
+      "smiles": "CC(C)OC1=C(C=C(C=C1)C2=NN(C3=NC=NC(=C23)N)C(C)C4=C(C(=O)C5=C(O4)C=CC(=C5)F)C6=CC(=CC=C6)F)F",
+      "inchikey": "IUVCFHHAEHNCFT-INIZCTEOSA-N",
+      "formula": "C31H24F3N5O3",
+      "mw": 571.5,
+      "alogp": 5.8,
+      "hbd": 1,
+      "hba": 10,
+      "psa": 105.0,
+      "rtb": 6,
+      "pubchem_cid": 72950888,
+      "lipinski": {
+        "passes": false,
+        "violations": 2,
+        "checks": [
+          {
+            "rule": "MW <= 500 Da",
+            "value": 571.5,
+            "pass": false,
+            "unit": "Da"
+          },
+          {
+            "rule": "LogP <= 5",
+            "value": 5.8,
+            "pass": false,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Donors <= 5",
+            "value": 1.0,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Acceptors <= 10",
+            "value": 10.0,
+            "pass": true,
+            "unit": ""
+          }
+        ],
+        "veber_passes": true
+      }
+    },
+    {
+      "chembl_id": "CHEMBL3989869",
+      "name": "UMBRALISIB TOSYLATE",
+      "molecule_type": "Small molecule",
+      "mechanism": "PI3-kinase p110-delta subunit inhibitor",
+      "action_type": "INHIBITOR",
+      "max_phase": 4.0,
+      "first_approval": null,
+      "synonyms": [],
+      "source_type": "Open Targets + PubChem",
+      "pchembl": null,
+      "smiles": "CC1=CC=C(C=C1)S(=O)(=O)O.CC(C)OC1=C(C=C(C=C1)C2=NN(C3=NC=NC(=C23)N)C(C)C4=C(C(=O)C5=C(O4)C=CC(=C5)F)C6=CC(=CC=C6)F)F",
+      "inchikey": "KYJWUPZPSXZEPG-NTISSMGPSA-N",
+      "formula": "C38H32F3N5O6S",
+      "mw": 743.8,
+      "alogp": null,
+      "hbd": 2,
+      "hba": 13,
+      "psa": 168.0,
+      "rtb": 7,
+      "pubchem_cid": 86707828,
+      "lipinski": {
+        "passes": false,
+        "violations": 2,
+        "checks": [
+          {
+            "rule": "MW <= 500 Da",
+            "value": 743.8,
+            "pass": false,
+            "unit": "Da"
+          },
+          {
+            "rule": "LogP <= 5",
+            "value": null,
+            "pass": null,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Donors <= 5",
+            "value": 2.0,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Acceptors <= 10",
+            "value": 13.0,
+            "pass": false,
+            "unit": ""
+          }
+        ],
+        "veber_passes": false
+      }
+    },
+    {
+      "chembl_id": "CHEMBL495727",
+      "name": "AT-9283",
+      "molecule_type": "Small molecule",
+      "mechanism": "Tyrosine-protein kinase ABL inhibitor",
+      "action_type": "INHIBITOR",
+      "max_phase": 3.0,
+      "first_approval": null,
+      "synonyms": [],
+      "source_type": "Open Targets + PubChem",
+      "pchembl": null,
+      "smiles": "C1CC1NC(=O)NC2=C(NN=C2)C3=NC4=C(N3)C=C(C=C4)CN5CCOCC5",
+      "inchikey": "LOLPPWBBNUVNQZ-UHFFFAOYSA-N",
+      "formula": "C19H23N7O2",
+      "mw": 381.4,
+      "alogp": 0.5,
+      "hbd": 4,
+      "hba": 5,
+      "psa": 111.0,
+      "rtb": 5,
+      "pubchem_cid": 135398495,
+      "lipinski": {
+        "passes": true,
+        "violations": 0,
+        "checks": [
+          {
+            "rule": "MW <= 500 Da",
+            "value": 381.4,
+            "pass": true,
+            "unit": "Da"
+          },
+          {
+            "rule": "LogP <= 5",
+            "value": 0.5,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Donors <= 5",
+            "value": 4.0,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Acceptors <= 10",
+            "value": 5.0,
+            "pass": true,
+            "unit": ""
+          }
+        ],
+        "veber_passes": true
+      }
+    },
+    {
+      "chembl_id": "CHEMBL2316582",
+      "name": "OLVEREMBATINIB",
+      "molecule_type": "Small molecule",
+      "mechanism": "Bcr/Abl fusion protein inhibitor",
+      "action_type": "INHIBITOR",
+      "max_phase": 3.0,
+      "first_approval": null,
+      "synonyms": [],
+      "source_type": "Open Targets + PubChem",
+      "pchembl": null,
+      "smiles": "CC1=C(C=C(C=C1)C(=O)NC2=CC(=C(C=C2)CN3CCN(CC3)C)C(F)(F)F)C#CC4=CC5=C(NN=C5)N=C4",
+      "inchikey": "TZKBVRDEOITLRB-UHFFFAOYSA-N",
+      "formula": "C29H27F3N6O",
+      "mw": 532.6,
+      "alogp": 4.6,
+      "hbd": 2,
+      "hba": 8,
+      "psa": 77.2,
+      "rtb": 6,
+      "pubchem_cid": 51038269,
+      "lipinski": {
+        "passes": true,
+        "violations": 1,
+        "checks": [
+          {
+            "rule": "MW <= 500 Da",
+            "value": 532.6,
+            "pass": false,
+            "unit": "Da"
+          },
+          {
+            "rule": "LogP <= 5",
+            "value": 4.6,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Donors <= 5",
+            "value": 2.0,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Acceptors <= 10",
+            "value": 8.0,
+            "pass": true,
+            "unit": ""
+          }
+        ],
+        "veber_passes": true
+      }
+    },
+    {
+      "chembl_id": "CHEMBL4297524",
+      "name": "RADOTINIB",
+      "molecule_type": "Small molecule",
+      "mechanism": "Bcr/Abl fusion protein inhibitor",
+      "action_type": "INHIBITOR",
+      "max_phase": 3.0,
+      "first_approval": null,
+      "synonyms": [],
+      "source_type": "Open Targets + PubChem",
+      "pchembl": null,
+      "smiles": "CC1=C(C=C(C=C1)C(=O)NC2=CC(=CC(=C2)C(F)(F)F)N3C=C(N=C3)C)NC4=NC=CC(=N4)C5=NC=CN=C5",
+      "inchikey": "DUPWHXBITIZIKZ-UHFFFAOYSA-N",
+      "formula": "C27H21F3N8O",
+      "mw": 530.5,
+      "alogp": 3.9,
+      "hbd": 2,
+      "hba": 10,
+      "psa": 111.0,
+      "rtb": 6,
+      "pubchem_cid": 16063245,
+      "lipinski": {
+        "passes": true,
+        "violations": 1,
+        "checks": [
+          {
+            "rule": "MW <= 500 Da",
+            "value": 530.5,
+            "pass": false,
+            "unit": "Da"
+          },
+          {
+            "rule": "LogP <= 5",
+            "value": 3.9,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Donors <= 5",
+            "value": 2.0,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Acceptors <= 10",
+            "value": 10.0,
+            "pass": true,
+            "unit": ""
+          }
+        ],
+        "veber_passes": true
+      }
+    },
+    {
+      "chembl_id": "CHEMBL3678958",
+      "name": "RUSERONTINIB",
+      "molecule_type": "Small molecule",
+      "mechanism": "Epidermal growth factor receptor erbB1 inhibitor",
+      "action_type": "INHIBITOR",
+      "max_phase": 3.0,
+      "first_approval": null,
+      "synonyms": [],
+      "source_type": "Open Targets + PubChem",
+      "pchembl": null,
+      "smiles": "CC(C)N1C2=NC(=NC=C2N=C1NC3=CN=CC=C3)NC4=CC=C(C=C4)N5CCN(CC5)C",
+      "inchikey": "WSOHOUHPUOAXIN-UHFFFAOYSA-N",
+      "formula": "C24H29N9",
+      "mw": 443.5,
+      "alogp": 3.4,
+      "hbd": 2,
+      "hba": 8,
+      "psa": 87.0,
+      "rtb": 6,
+      "pubchem_cid": 54760385,
+      "lipinski": {
+        "passes": true,
+        "violations": 0,
+        "checks": [
+          {
+            "rule": "MW <= 500 Da",
+            "value": 443.5,
+            "pass": true,
+            "unit": "Da"
+          },
+          {
+            "rule": "LogP <= 5",
+            "value": 3.4,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Donors <= 5",
+            "value": 2.0,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Acceptors <= 10",
+            "value": 8.0,
+            "pass": true,
+            "unit": ""
+          }
+        ],
+        "veber_passes": true
+      }
+    },
+    {
+      "chembl_id": "CHEMBL217092",
+      "name": "SARACATINIB",
+      "molecule_type": "Small molecule",
+      "mechanism": "Tyrosine-protein kinase ABL inhibitor",
+      "action_type": "INHIBITOR",
+      "max_phase": 3.0,
+      "first_approval": null,
+      "synonyms": [],
+      "source_type": "Open Targets + PubChem",
+      "pchembl": null,
+      "smiles": "CN1CCN(CC1)CCOC2=CC3=C(C(=C2)OC4CCOCC4)C(=NC=N3)NC5=C(C=CC6=C5OCO6)Cl",
+      "inchikey": "OUKYUETWWIPKQR-UHFFFAOYSA-N",
+      "formula": "C27H32ClN5O5",
+      "mw": 542.0,
+      "alogp": 4.1,
+      "hbd": 1,
+      "hba": 10,
+      "psa": 90.4,
+      "rtb": 8,
+      "pubchem_cid": 10302451,
+      "lipinski": {
+        "passes": true,
+        "violations": 1,
+        "checks": [
+          {
+            "rule": "MW <= 500 Da",
+            "value": 542.0,
+            "pass": false,
+            "unit": "Da"
+          },
+          {
+            "rule": "LogP <= 5",
+            "value": 4.1,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Donors <= 5",
+            "value": 1.0,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Acceptors <= 10",
+            "value": 10.0,
+            "pass": true,
+            "unit": ""
+          }
+        ],
+        "veber_passes": true
+      }
+    },
+    {
+      "chembl_id": "CHEMBL206834",
+      "name": "BAFETINIB",
+      "molecule_type": "Small molecule",
+      "mechanism": "Tyrosine-protein kinase ABL inhibitor",
+      "action_type": "INHIBITOR",
+      "max_phase": 2.0,
+      "first_approval": null,
+      "synonyms": [],
+      "source_type": "Open Targets + PubChem",
+      "pchembl": null,
+      "lipinski": {
+        "passes": null,
+        "violations": null,
+        "checks": [
+          {
+            "rule": "MW <= 500 Da",
+            "value": null,
+            "pass": null,
+            "unit": "Da"
+          },
+          {
+            "rule": "LogP <= 5",
+            "value": null,
+            "pass": null,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Donors <= 5",
+            "value": null,
+            "pass": null,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Acceptors <= 10",
+            "value": null,
+            "pass": null,
+            "unit": ""
+          }
+        ],
+        "veber_passes": null
+      }
+    },
+    {
+      "chembl_id": "CHEMBL1738757",
+      "name": "REBASTINIB",
+      "molecule_type": "Small molecule",
+      "mechanism": "Tyrosine-protein kinase ABL inhibitor",
+      "action_type": "INHIBITOR",
+      "max_phase": 2.0,
+      "first_approval": null,
+      "synonyms": [],
+      "source_type": "Open Targets + PubChem",
+      "pchembl": null,
+      "smiles": "CC(C)(C)C1=NN(C(=C1)NC(=O)NC2=C(C=C(C=C2)OC3=CC(=NC=C3)C(=O)NC)F)C4=CC5=C(C=C4)N=CC=C5",
+      "inchikey": "WVXNSAVVKYZVOE-UHFFFAOYSA-N",
+      "formula": "C30H28FN7O3",
+      "mw": 553.6,
+      "alogp": 4.9,
+      "hbd": 3,
+      "hba": 7,
+      "psa": 123.0,
+      "rtb": 7,
+      "pubchem_cid": 25066467,
+      "lipinski": {
+        "passes": true,
+        "violations": 1,
+        "checks": [
+          {
+            "rule": "MW <= 500 Da",
+            "value": 553.6,
+            "pass": false,
+            "unit": "Da"
+          },
+          {
+            "rule": "LogP <= 5",
+            "value": 4.9,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Donors <= 5",
+            "value": 3.0,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Acceptors <= 10",
+            "value": 7.0,
+            "pass": true,
+            "unit": ""
+          }
+        ],
+        "veber_passes": true
+      }
+    },
+    {
+      "chembl_id": "CHEMBL4130229",
+      "name": "VODOBATINIB",
+      "molecule_type": "Small molecule",
+      "mechanism": "Tyrosine-protein kinase ABL inhibitor",
+      "action_type": "INHIBITOR",
+      "max_phase": 2.0,
+      "first_approval": null,
+      "synonyms": [],
+      "source_type": "Open Targets + PubChem",
+      "pchembl": null,
+      "smiles": "CC1=C(C(=CC=C1)Cl)C(=O)NNC(=O)C2=CC(=C(C=C2)C)C#CC3=CC4=CC=CC=C4N=C3",
+      "inchikey": "ZQOBVMHBVWNVBG-UHFFFAOYSA-N",
+      "formula": "C27H20ClN3O2",
+      "mw": 453.9,
+      "alogp": 6.0,
+      "hbd": 2,
+      "hba": 3,
+      "psa": 71.1,
+      "rtb": 4,
+      "pubchem_cid": 89884852,
+      "lipinski": {
+        "passes": true,
+        "violations": 1,
+        "checks": [
+          {
+            "rule": "MW <= 500 Da",
+            "value": 453.9,
+            "pass": true,
+            "unit": "Da"
+          },
+          {
+            "rule": "LogP <= 5",
+            "value": 6.0,
+            "pass": false,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Donors <= 5",
+            "value": 2.0,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Acceptors <= 10",
+            "value": 3.0,
+            "pass": true,
+            "unit": ""
+          }
+        ],
+        "veber_passes": true
+      }
+    },
+    {
+      "chembl_id": "CHEMBL5314408",
+      "name": "AZD-0424",
+      "molecule_type": "Small molecule",
+      "mechanism": "Tyrosine-protein kinase ABL inhibitor",
+      "action_type": "INHIBITOR",
+      "max_phase": 1.0,
+      "first_approval": null,
+      "synonyms": [],
+      "source_type": "Open Targets + PubChem",
+      "pchembl": null,
+      "smiles": "CC(C)OC1=CC(=CC2=C1C(=NC=N2)NC3=C4C(=NC=C3Cl)OCO4)OCCN5CCN(CC5)C(=O)C",
+      "inchikey": "MVWATCATLSSVBH-UHFFFAOYSA-N",
+      "formula": "C25H29ClN6O5",
+      "mw": 529.0,
+      "alogp": 3.2,
+      "hbd": 1,
+      "hba": 10,
+      "psa": 111.0,
+      "rtb": 8,
+      "pubchem_cid": 9893171,
+      "lipinski": {
+        "passes": true,
+        "violations": 1,
+        "checks": [
+          {
+            "rule": "MW <= 500 Da",
+            "value": 529.0,
+            "pass": false,
+            "unit": "Da"
+          },
+          {
+            "rule": "LogP <= 5",
+            "value": 3.2,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Donors <= 5",
+            "value": 1.0,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Acceptors <= 10",
+            "value": 10.0,
+            "pass": true,
+            "unit": ""
+          }
+        ],
+        "veber_passes": true
+      }
+    },
+    {
+      "chembl_id": "CHEMBL1908397",
+      "name": "KW-2449",
+      "molecule_type": "Small molecule",
+      "mechanism": "Serine/threonine-protein kinase Aurora-A inhibitor",
+      "action_type": "INHIBITOR",
+      "max_phase": 1.0,
+      "first_approval": null,
+      "synonyms": [],
+      "source_type": "Open Targets + PubChem",
+      "pchembl": null,
+      "smiles": "C1CN(CCN1)C(=O)C2=CC=C(C=C2)C=CC3=NNC4=CC=CC=C43",
+      "inchikey": "YYLKKYCXAOBSRM-JXMROGBWSA-N",
+      "formula": "C20H20N4O",
+      "mw": 332.4,
+      "alogp": 2.7,
+      "hbd": 2,
+      "hba": 3,
+      "psa": 61.0,
+      "rtb": 3,
+      "pubchem_cid": 11427553,
+      "lipinski": {
+        "passes": true,
+        "violations": 0,
+        "checks": [
+          {
+            "rule": "MW <= 500 Da",
+            "value": 332.4,
+            "pass": true,
+            "unit": "Da"
+          },
+          {
+            "rule": "LogP <= 5",
+            "value": 2.7,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Donors <= 5",
+            "value": 2.0,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Acceptors <= 10",
+            "value": 3.0,
+            "pass": true,
+            "unit": ""
+          }
+        ],
+        "veber_passes": true
+      }
+    },
+    {
+      "chembl_id": "CHEMBL3545085",
+      "name": "XL-228",
+      "molecule_type": "Small molecule",
+      "mechanism": "Tyrosine-protein kinase ABL inhibitor",
+      "action_type": "INHIBITOR",
+      "max_phase": 1.0,
+      "first_approval": null,
+      "synonyms": [],
+      "source_type": "Open Targets + PubChem",
+      "pchembl": null,
+      "smiles": "CC(C)C1=NOC(=C1)CNC2=NC(=CC(=N2)N3CCN(CC3)C)NC4=NNC(=C4)C5CC5",
+      "inchikey": "ALKJNCZNEOTEMP-UHFFFAOYSA-N",
+      "formula": "C22H31N9O",
+      "mw": 437.5,
+      "alogp": 3.0,
+      "hbd": 3,
+      "hba": 9,
+      "psa": 111.0,
+      "rtb": 8,
+      "pubchem_cid": 59757974,
+      "lipinski": {
+        "passes": true,
+        "violations": 0,
+        "checks": [
+          {
+            "rule": "MW <= 500 Da",
+            "value": 437.5,
+            "pass": true,
+            "unit": "Da"
+          },
+          {
+            "rule": "LogP <= 5",
+            "value": 3.0,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Donors <= 5",
+            "value": 3.0,
+            "pass": true,
+            "unit": ""
+          },
+          {
+            "rule": "H-Bond Acceptors <= 10",
+            "value": 9.0,
+            "pass": true,
+            "unit": ""
+          }
+        ],
+        "veber_passes": true
+      }
+    }
+  ],
+  "drug_source_mode": "opentargets_pubchem",
+  "diseases": [
+    {
+      "disease_id": "MONDO_0011996",
+      "name": "chronic myeloid leukemia",
+      "score": 0.826,
+      "therapeutic_areas": [
+        "genetic, familial or congenital disease",
+        "musculoskeletal or connective tissue disease"
+      ],
+      "evidence": [
+        {
+          "type": "literature",
+          "score": 0.996
+        },
+        {
+          "type": "clinical",
+          "score": 0.994
+        },
+        {
+          "type": "affected_pathway",
+          "score": 0.967
+        },
+        {
+          "type": "genetic_association",
+          "score": 0.863
+        }
+      ]
+    },
+    {
+      "disease_id": "MONDO_0060532",
+      "name": "congenital heart defects and skeletal malformations syndrome",
+      "score": 0.801,
+      "therapeutic_areas": [
+        "genetic, familial or congenital disease"
+      ],
+      "evidence": [
+        {
+          "type": "genetic_association",
+          "score": 0.853
+        },
+        {
+          "type": "genetic_literature",
+          "score": 0.843
+        },
+        {
+          "type": "literature",
+          "score": 0.196
+        }
+      ]
+    },
+    {
+      "disease_id": "MONDO_0004967",
+      "name": "acute lymphoblastic leukemia",
+      "score": 0.715,
+      "therapeutic_areas": [
+        "hematologic disorder",
+        "cancer or benign tumor"
+      ],
+      "evidence": [
+        {
+          "type": "literature",
+          "score": 0.99
+        },
+        {
+          "type": "clinical",
+          "score": 0.962
+        },
+        {
+          "type": "affected_pathway",
+          "score": 0.907
+        },
+        {
+          "type": "somatic_mutation",
+          "score": 0.608
+        }
+      ]
+    },
+    {
+      "disease_id": "MONDO_0005070",
+      "name": "neoplasm",
+      "score": 0.624,
+      "therapeutic_areas": [
+        "cancer or benign tumor"
+      ],
+      "evidence": [
+        {
+          "type": "clinical",
+          "score": 0.931
+        },
+        {
+          "type": "literature",
+          "score": 0.868
+        },
+        {
+          "type": "somatic_mutation",
+          "score": 0.304
+        }
+      ]
+    },
+    {
+      "disease_id": "MONDO_0011719",
+      "name": "gastrointestinal stromal tumor",
+      "score": 0.589,
+      "therapeutic_areas": [
+        "genetic, familial or congenital disease",
+        "gastrointestinal disease"
+      ],
+      "evidence": [
+        {
+          "type": "clinical",
+          "score": 0.935
+        },
+        {
+          "type": "literature",
+          "score": 0.654
+        }
+      ]
+    },
+    {
+      "disease_id": "MONDO_0005575",
+      "name": "colorectal cancer",
+      "score": 0.573,
+      "therapeutic_areas": [
+        "gastrointestinal disease",
+        "cancer or benign tumor"
+      ],
+      "evidence": [
+        {
+          "type": "clinical",
+          "score": 0.937
+        },
+        {
+          "type": "literature",
+          "score": 0.13
+        }
+      ]
+    },
+    {
+      "disease_id": "MONDO_0015691",
+      "name": "hypereosinophilic syndrome",
+      "score": 0.569,
+      "therapeutic_areas": [
+        "hematologic disorder",
+        "immune system disorder"
+      ],
+      "evidence": [
+        {
+          "type": "clinical",
+          "score": 0.915
+        },
+        {
+          "type": "animal_model",
+          "score": 0.366
+        },
+        {
+          "type": "literature",
+          "score": 0.119
+        }
+      ]
+    },
+    {
+      "disease_id": "MONDO_0011934",
+      "name": "dermatofibrosarcoma protuberans",
+      "score": 0.564,
+      "therapeutic_areas": [
+        "integumentary system disorder",
+        "cancer or benign tumor"
+      ],
+      "evidence": [
+        {
+          "type": "clinical",
+          "score": 0.925
+        },
+        {
+          "type": "literature",
+          "score": 0.038
+        }
+      ]
+    },
+    {
+      "disease_id": "MONDO_0020077",
+      "name": "myelodysplastic/myeloproliferative disease",
+      "score": 0.552,
+      "therapeutic_areas": [
+        "hematologic disorder",
+        "cancer or benign tumor"
+      ],
+      "evidence": [
+        {
+          "type": "clinical",
+          "score": 0.907
+        },
+        {
+          "type": "literature",
+          "score": 0.018
+        }
+      ]
+    },
+    {
+      "disease_id": "MONDO_0018906",
+      "name": "follicular lymphoma",
+      "score": 0.525,
+      "therapeutic_areas": [
+        "hematologic disorder",
+        "immune system disorder"
+      ],
+      "evidence": [
+        {
+          "type": "clinical",
+          "score": 0.861
+        },
+        {
+          "type": "literature",
+          "score": 0.044
+        }
+      ]
+    },
+    {
+      "disease_id": "MONDO_0005559",
+      "name": "neurodegenerative disease",
+      "score": 0.502,
+      "therapeutic_areas": [
+        "nervous system disorder"
+      ],
+      "evidence": [
+        {
+          "type": "affected_pathway",
+          "score": 0.816
+        },
+        {
+          "type": "literature",
+          "score": 0.168
+        }
+      ]
+    },
+    {
+      "disease_id": "HP_0000924",
+      "name": "Abnormality of the skeletal system",
+      "score": 0.497,
+      "therapeutic_areas": [
+        "phenotype"
+      ],
+      "evidence": [
+        {
+          "type": "genetic_association",
+          "score": 0.818
+        }
+      ]
+    },
+    {
+      "disease_id": "MONDO_0004643",
+      "name": "myeloid leukemia",
+      "score": 0.483,
+      "therapeutic_areas": [
+        "immune system disorder",
+        "hematologic disorder"
+      ],
+      "evidence": [
+        {
+          "type": "clinical",
+          "score": 0.781
+        },
+        {
+          "type": "literature",
+          "score": 0.266
+        }
+      ]
+    },
+    {
+      "disease_id": "MONDO_0017604",
+      "name": "marginal zone lymphoma",
+      "score": 0.475,
+      "therapeutic_areas": [
+        "hematologic disorder",
+        "cancer or benign tumor"
+      ],
+      "evidence": [
+        {
+          "type": "clinical",
+          "score": 0.781
+        },
+        {
+          "type": "literature",
+          "score": 0.012
+        }
+      ]
+    },
+    {
+      "disease_id": "MONDO_0004963",
+      "name": "T-cell acute lymphoblastic leukemia",
+      "score": 0.463,
+      "therapeutic_areas": [
+        "hematologic disorder",
+        "immune system disorder"
+      ],
+      "evidence": [
+        {
+          "type": "somatic_mutation",
+          "score": 0.608
+        },
+        {
+          "type": "clinical",
+          "score": 0.597
+        },
+        {
+          "type": "literature",
+          "score": 0.232
+        }
+      ]
+    }
+  ],
+  "network": {
+    "center": "ABL1",
+    "uniprot_id": "P00519",
+    "partners": [
+      {
+        "symbol": "CBL",
+        "string_id": "9606.ENSP00000264033",
+        "score": 0.999,
+        "escore": 0.999,
+        "dscore": 0.9,
+        "tscore": 0.48,
+        "uniprot_id": "P22681"
+      },
+      {
+        "symbol": "ATM",
+        "string_id": "9606.ENSP00000278616",
+        "score": 0.999,
+        "escore": 0.999,
+        "dscore": 0.75,
+        "tscore": 0.606,
+        "uniprot_id": "Q13315"
+      },
+      {
+        "symbol": "ABI2",
+        "string_id": "9606.ENSP00000295851",
+        "score": 0.999,
+        "escore": 0.999,
+        "dscore": 0.4,
+        "tscore": 0.476,
+        "uniprot_id": "Q9NYB9"
+      },
+      {
+        "symbol": "CRK",
+        "string_id": "9606.ENSP00000300574",
+        "score": 0.999,
+        "escore": 0.999,
+        "dscore": 0.9,
+        "tscore": 0.591,
+        "uniprot_id": "P46108"
+      },
+      {
+        "symbol": "BCR",
+        "string_id": "9606.ENSP00000303507",
+        "score": 0.999,
+        "escore": 0.975,
+        "dscore": 0.9,
+        "tscore": 0.974,
+        "uniprot_id": "P11274"
+      },
+      {
+        "symbol": "YWHAG",
+        "string_id": "9606.ENSP00000306330",
+        "score": 0.999,
+        "escore": 0.999,
+        "dscore": 0.0,
+        "tscore": 0.114,
+        "uniprot_id": "P61981"
+      },
+      {
+        "symbol": "RIN1",
+        "string_id": "9606.ENSP00000310406",
+        "score": 0.999,
+        "escore": 0.999,
+        "dscore": 0.9,
+        "tscore": 0.553,
+        "uniprot_id": "Q13671"
+      },
+      {
+        "symbol": "CRKL",
+        "string_id": "9606.ENSP00000346300",
+        "score": 0.999,
+        "escore": 0.999,
+        "dscore": 0.9,
+        "tscore": 0.701,
+        "uniprot_id": "P46109"
+      },
+      {
+        "symbol": "ABI1",
+        "string_id": "9606.ENSP00000365312",
+        "score": 0.999,
+        "escore": 0.999,
+        "dscore": 0.4,
+        "tscore": 0.744,
+        "uniprot_id": "Q8IZP0"
+      },
+      {
+        "symbol": "GRB2",
+        "string_id": "9606.ENSP00000376345",
+        "score": 0.999,
+        "escore": 0.999,
+        "dscore": 0.9,
+        "tscore": 0.307,
+        "uniprot_id": "P62993"
+      },
+      {
+        "symbol": "SHC1",
+        "string_id": "9606.ENSP00000401303",
+        "score": 0.999,
+        "escore": 0.999,
+        "dscore": 0.9,
+        "tscore": 0.23,
+        "uniprot_id": "P29353"
+      },
+      {
+        "symbol": "RB1",
+        "string_id": "9606.ENSP00000267163",
+        "score": 0.998,
+        "escore": 0.976,
+        "dscore": 0.9,
+        "tscore": 0.308,
+        "uniprot_id": "P06400"
+      },
+      {
+        "symbol": "DOK1",
+        "string_id": "9606.ENSP00000233668",
+        "score": 0.997,
+        "escore": 0.993,
+        "dscore": 0.0,
+        "tscore": 0.666,
+        "uniprot_id": "Q99704"
+      },
+      {
+        "symbol": "PIK3R1",
+        "string_id": "9606.ENSP00000428056",
+        "score": 0.997,
+        "escore": 0.996,
+        "dscore": 0.0,
+        "tscore": 0.269,
+        "uniprot_id": "P27986"
+      },
+      {
+        "symbol": "TP73",
+        "string_id": "9606.ENSP00000367545",
+        "score": 0.995,
+        "escore": 0.993,
+        "dscore": 0.0,
+        "tscore": 0.315,
+        "uniprot_id": "O15350"
+      },
+      {
+        "symbol": "ABL2",
+        "string_id": "9606.ENSP00000427562",
+        "score": 0.995,
+        "escore": 0.81,
+        "dscore": 0.9,
+        "tscore": 0.279,
+        "uniprot_id": "P42684"
+      },
+      {
+        "symbol": "HSP90AA1",
+        "string_id": "9606.ENSP00000335153",
+        "score": 0.993,
+        "escore": 0.982,
+        "dscore": 0.0,
+        "tscore": 0.656,
+        "uniprot_id": "P07900"
+      },
+      {
+        "symbol": "EGFR",
+        "string_id": "9606.ENSP00000275493",
+        "score": 0.992,
+        "escore": 0.989,
+        "dscore": 0.0,
+        "tscore": 0.326,
+        "uniprot_id": "P00533"
+      },
+      {
+        "symbol": "STAT5B",
+        "string_id": "9606.ENSP00000293328",
+        "score": 0.988,
+        "escore": 0.622,
+        "dscore": 0.9,
+        "tscore": 0.703,
+        "uniprot_id": "P51692"
+      },
+      {
+        "symbol": "SRC",
+        "string_id": "9606.ENSP00000362680",
+        "score": 0.988,
+        "escore": 0.831,
+        "dscore": 0.9,
+        "tscore": 0.337,
+        "uniprot_id": "P12931"
+      },
+      {
+        "symbol": "NCK1",
+        "string_id": "9606.ENSP00000417273",
+        "score": 0.984,
+        "escore": 0.982,
+        "dscore": 0.0,
+        "tscore": 0.166,
+        "uniprot_id": "P16333"
+      },
+      {
+        "symbol": "STAT5A",
+        "string_id": "9606.ENSP00000341208",
+        "score": 0.982,
+        "escore": 0.457,
+        "dscore": 0.9,
+        "tscore": 0.701,
+        "uniprot_id": "P42229"
+      },
+      {
+        "symbol": "NTRK1",
+        "string_id": "9606.ENSP00000431418",
+        "score": 0.982,
+        "escore": 0.802,
+        "dscore": 0.9,
+        "tscore": 0.205,
+        "uniprot_id": "P04629"
+      },
+      {
+        "symbol": "TP53",
+        "string_id": "9606.ENSP00000269305",
+        "score": 0.979,
+        "escore": 0.925,
+        "dscore": 0.0,
+        "tscore": 0.722,
+        "uniprot_id": "P04637"
+      },
+      {
+        "symbol": "INPPL1",
+        "string_id": "9606.ENSP00000298229",
+        "score": 0.976,
+        "escore": 0.97,
+        "dscore": 0.0,
+        "tscore": 0.164,
+        "uniprot_id": "O15357"
+      },
+      {
+        "symbol": "ROBO1",
+        "string_id": "9606.ENSP00000420321",
+        "score": 0.976,
+        "escore": 0.723,
+        "dscore": 0.9,
+        "tscore": 0.184,
+        "uniprot_id": null
+      },
+      {
+        "symbol": "ENAH",
+        "string_id": "9606.ENSP00000355809",
+        "score": 0.971,
+        "escore": 0.54,
+        "dscore": 0.9,
+        "tscore": 0.422,
+        "uniprot_id": null
+      },
+      {
+        "symbol": "YWHAZ",
+        "string_id": "9606.ENSP00000379287",
+        "score": 0.969,
+        "escore": 0.963,
+        "dscore": 0.0,
+        "tscore": 0.209,
+        "uniprot_id": null
+      },
+      {
+        "symbol": "MDM2",
+        "string_id": "9606.ENSP00000258149",
+        "score": 0.963,
+        "escore": 0.918,
+        "dscore": 0.0,
+        "tscore": 0.569,
+        "uniprot_id": null
+      },
+      {
+        "symbol": "YWHAH",
+        "string_id": "9606.ENSP00000248975",
+        "score": 0.96,
+        "escore": 0.958,
+        "dscore": 0.0,
+        "tscore": 0.102,
+        "uniprot_id": null
+      },
+      {
+        "symbol": "EVPL",
+        "string_id": "9606.ENSP00000465630",
+        "score": 0.958,
+        "escore": 0.0,
+        "dscore": 0.0,
+        "tscore": 0.958,
+        "uniprot_id": null
+      },
+      {
+        "symbol": "EPHB2",
+        "string_id": "9606.ENSP00000383053",
+        "score": 0.957,
+        "escore": 0.526,
+        "dscore": 0.9,
+        "tscore": 0.146,
+        "uniprot_id": null
+      },
+      {
+        "symbol": "YWHAB",
+        "string_id": "9606.ENSP00000361930",
+        "score": 0.955,
+        "escore": 0.95,
+        "dscore": 0.0,
+        "tscore": 0.15,
+        "uniprot_id": null
+      },
+      {
+        "symbol": "CTNNB1",
+        "string_id": "9606.ENSP00000495360",
+        "score": 0.955,
+        "escore": 0.802,
+        "dscore": 0.5,
+        "tscore": 0.575,
+        "uniprot_id": null
+      },
+      {
+        "symbol": "YAP1",
+        "string_id": "9606.ENSP00000478927",
+        "score": 0.954,
+        "escore": 0.732,
+        "dscore": 0.75,
+        "tscore": 0.348,
+        "uniprot_id": null
+      },
+      {
+        "symbol": "PPARG",
+        "string_id": "9606.ENSP00000287820",
+        "score": 0.949,
+        "escore": 0.326,
+        "dscore": 0.9,
+        "tscore": 0.314,
+        "uniprot_id": null
+      },
+      {
+        "symbol": "EPHA3",
+        "string_id": "9606.ENSP00000337451",
+        "score": 0.949,
+        "escore": 0.456,
+        "dscore": 0.9,
+        "tscore": 0.15,
+        "uniprot_id": null
+      },
+      {
+        "symbol": "STUB1",
+        "string_id": "9606.ENSP00000219548",
+        "score": 0.947,
+        "escore": 0.918,
+        "dscore": 0.0,
+        "tscore": 0.387,
+        "uniprot_id": null
+      },
+      {
+        "symbol": "RAD51",
+        "string_id": "9606.ENSP00000493712",
+        "score": 0.946,
+        "escore": 0.917,
+        "dscore": 0.0,
+        "tscore": 0.387,
+        "uniprot_id": null
+      },
+      {
+        "symbol": "BRCA1",
+        "string_id": "9606.ENSP00000418960",
+        "score": 0.945,
+        "escore": 0.794,
+        "dscore": 0.5,
+        "tscore": 0.509,
+        "uniprot_id": null
+      },
+      {
+        "symbol": "CDK5",
+        "string_id": "9606.ENSP00000419782",
+        "score": 0.941,
+        "escore": 0.623,
+        "dscore": 0.8,
+        "tscore": 0.282,
+        "uniprot_id": null
+      },
+      {
+        "symbol": "RAD52",
+        "string_id": "9606.ENSP00000351284",
+        "score": 0.94,
+        "escore": 0.687,
+        "dscore": 0.75,
+        "tscore": 0.295,
+        "uniprot_id": null
+      },
+      {
+        "symbol": "SORBS2",
+        "string_id": "9606.ENSP00000347852",
+        "score": 0.937,
+        "escore": 0.918,
+        "dscore": 0.0,
+        "tscore": 0.266,
+        "uniprot_id": null
+      },
+      {
+        "symbol": "PRKD1",
+        "string_id": "9606.ENSP00000390535",
+        "score": 0.935,
+        "escore": 0.306,
+        "dscore": 0.9,
+        "tscore": 0.118,
+        "uniprot_id": null
+      },
+      {
+        "symbol": "YWHAE",
+        "string_id": "9606.ENSP00000264335",
+        "score": 0.933,
+        "escore": 0.922,
+        "dscore": 0.0,
+        "tscore": 0.169,
+        "uniprot_id": null
+      },
+      {
+        "symbol": "ROBO2",
+        "string_id": "9606.ENSP00000417335",
+        "score": 0.932,
+        "escore": 0.255,
+        "dscore": 0.9,
+        "tscore": 0.139,
+        "uniprot_id": null
+      },
+      {
+        "symbol": "RAC2",
+        "string_id": "9606.ENSP00000249071",
+        "score": 0.929,
+        "escore": 0.055,
+        "dscore": 0.9,
+        "tscore": 0.315,
+        "uniprot_id": null
+      },
+      {
+        "symbol": "FYN",
+        "string_id": "9606.ENSP00000346671",
+        "score": 0.927,
+        "escore": 0.108,
+        "dscore": 0.9,
+        "tscore": 0.202,
+        "uniprot_id": null
+      },
+      {
+        "symbol": "PIK3R2",
+        "string_id": "9606.ENSP00000222254",
+        "score": 0.924,
+        "escore": 0.902,
+        "dscore": 0.0,
+        "tscore": 0.216,
+        "uniprot_id": null
+      },
+      {
+        "symbol": "MSH5",
+        "string_id": "9606.ENSP00000364855",
+        "score": 0.924,
+        "escore": 0.917,
+        "dscore": 0.0,
+        "tscore": 0.112,
+        "uniprot_id": null
+      }
+    ]
+  },
+  "tag": "BCR-ABL Kinase \u2022 Imatinib structure-based design"
+}
